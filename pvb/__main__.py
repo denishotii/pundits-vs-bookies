@@ -7,6 +7,9 @@
     python -m pvb match                       # 5. previews -> games and odds -> data/processed/matched_*.csv
     python -m pvb features                    # 6. text features -> data/processed/features.csv (needs step 5)
     python -m pvb analyse                     # 7. the tests -> tables and charts in results/
+
+    python -m pvb kalshi-prices               # part 2: Kalshi prices per game -> data/processed/kalshi_*.csv
+                                              #   (needs step 5 and the Kalshi history in data/raw/kalshi/)
 """
 
 import argparse
@@ -118,6 +121,18 @@ def cmd_match(args) -> None:
             print(f"{sport}: {len(results[sport])} previews matched to a game -> {path}")
 
 
+def cmd_kalshi_prices(args) -> None:
+    from .kalshi_prices import PRICES_CSV, build
+
+    sports = [args.sport] if args.sport else list(config.SPORTS)
+    try:
+        tables = build(sports)
+    except FileNotFoundError as exc:  # no Kalshi history or no matched tables yet
+        sys.exit(str(exc))
+    for sport, table in tables.items():
+        print(f"{sport}: {len(table)} previews linked to Kalshi prices -> {PRICES_CSV[sport]}")
+
+
 def cmd_analyse(args) -> None:
     from .analysis import RESULTS, run
 
@@ -169,6 +184,11 @@ def main(argv=None) -> None:
 
     p = sub.add_parser("analyse", parents=[common], help="run the tests -> tables and charts in results/")
     p.set_defaults(func=cmd_analyse)
+
+    p = sub.add_parser("kalshi-prices", parents=[common],
+                       help="Kalshi prices at publication and kick-off -> data/processed/kalshi_*.csv (run match first)")
+    p.add_argument("--sport", choices=config.SPORTS, help="only this sport (default: both)")
+    p.set_defaults(func=cmd_kalshi_prices)
 
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,

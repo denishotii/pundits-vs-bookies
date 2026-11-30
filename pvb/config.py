@@ -19,6 +19,7 @@ PROCESSED = ROOT / "data" / "processed"
 SPORTSMOLE_RAW = RAW / "sportsmole"
 ODDS_RAW = RAW / "odds"
 POLYMARKET_RAW = RAW / "polymarket"
+KALSHI_RAW = RAW / "kalshi"  # Kalshi's hourly price history (pvb/kalshi.py), read by pvb/kalshi_prices.py
 
 # Sources -------------------------------------------------------------------
 

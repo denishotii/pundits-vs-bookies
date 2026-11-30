@@ -9,8 +9,9 @@ Most of this folder stays on your own computer. Git ignores it, apart from this 
 | `raw/odds/tennis/` | tennis-data.co.uk files, one per year and tour (`2025_ATP.xlsx`) | `python -m pvb odds tennis` | No |
 | `raw/dictionaries/` | `inqtabs.txt`, the Harvard IV dictionary (General Inquirer) | Download by hand from [inquirer.sites.fas.harvard.edu](https://inquirer.sites.fas.harvard.edu/inqtabs.txt) | No |
 | `raw/polymarket/` | Polymarket tennis prices (part 2) | `pvb/polymarket.py` (to do: it downloads but doesn't save yet) | No |
+| `raw/kalshi/` | Kalshi's markets and hourly prices (part 2): `kalshi_markets_football.csv`, `kalshi_hourly_football.csv` and the same for tennis. The hourly football file is 181 MB, too big for GitHub | `python -m pvb kalshi` (being ported; until then unzip `kalshi_history_csvs.zip` from the [history release](https://github.com/BemanZayed/kalshi-sports-edge/releases/tag/v1.0.0-history)) | No |
 | `interim/` | `preview_urls.csv` and `previews.csv` (one row per preview, with the full text) | `urls`, `parse` | No |
-| `processed/` | `picks.csv`, `matched_football.csv`, `matched_tennis.csv`, `features.csv`, `dictionary_review.csv`: the tables used in the analysis, with no article text | `parse`, `match`, `features` | Yes |
+| `processed/` | `picks.csv`, `matched_football.csv`, `matched_tennis.csv`, `features.csv`, `dictionary_review.csv`, `kalshi_football.csv`, `kalshi_tennis.csv`: the tables used in the analysis, with no article text | `parse`, `match`, `features`, `kalshi-prices` | Yes |
 
 Rules:
 
@@ -43,3 +44,16 @@ One row per preview that was matched to a game. They join to `picks.csv` and `fe
 - `nb_home_vs_draw`, `nb_away_vs_draw` (football), `nb_a_vs_b` (tennis): Naive Bayes log odds, such as log P(home win) − log P(draw), given the words. Empty for previews that weren't matched to a game, because the model learns from results.
 
 `dictionary_review.csv` is the review behind the tone dictionary: every Harvard IV word (and every word we added) found in at least 1% of the previews before the 2025/26 season, with Harvard's sign, ours, and the reason for any change.
+
+## The Kalshi tables (part 2)
+
+`kalshi_football.csv` and `kalshi_tennis.csv` have one row per matched preview whose game has a Kalshi market with a price before kick-off: 2,808 football games (2025/26 and 2026/27 up to the study end) and 217 tennis matches (2026). They join to the matched tables on `article_id`. How the games are linked is explained in `pvb/kalshi_prices.py`.
+
+- `event_ticker`: Kalshi's ID for the game. `kalshi_kickoff`: Kalshi's start time (UTC), from its schedule.
+- `pub_home`, `pub_draw`, `pub_away` (tennis: `pub_a`, `pub_b`): the price of each outcome when the preview came out, from 0 to 1. A price of 0.62 says the market puts the outcome at about 62%. It is the midpoint of the best bid and ask in the last hourly candle closed by then, and empty if one side of the book was empty, or if the market wasn't open yet.
+- `ko_*`: the same just before kick-off (the earlier of Kalshi's and football-data's kick-off time).
+- `pub_max_spread`, `ko_max_spread`: the widest bid-ask spread among the outcomes, empty if any outcome had no quote. Filter on it, e.g. `<= 0.05`, to keep games where every outcome had a tight price.
+- `pub_age_hours`, `ko_age_hours`: how old the oldest candle used was. Usually under an hour; a few football markets have gaps of up to two days.
+- `volume_pub_to_ko`: contracts traded in all the game's markets between the two moments.
+
+Kalshi's settled result agrees with ours for every linked game. Games before Kalshi listed a league (the Championship until October 2025) have no row.

@@ -27,6 +27,8 @@ The full plan, with scope, strategy and timeline, is in [docs/plan.md](docs/plan
 | 6. Text features | `python -m pvb features` | `data/processed/features.csv` | Working |
 | 7. Analysis: the three tests | `python -m pvb analyse` | `results/` (tables and charts) | Working |
 | Part 2: Polymarket prices | `pvb/polymarket.py` | | Downloads work, analysis to do |
+| Part 2: Kalshi price history | `python -m pvb kalshi` | `data/raw/kalshi/` | Being ported; for now unzip the [history release](https://github.com/BemanZayed/kalshi-sports-edge/releases/tag/v1.0.0-history) there |
+| Part 2: Kalshi prices per game | `python -m pvb kalshi-prices` (after step 5) | `data/processed/kalshi_football.csv`, `kalshi_tennis.csv` | Working |
 
 ## Getting started
 
@@ -77,6 +79,7 @@ The full scrape takes about 25 hours, so the tables the analysis needs are alrea
 | `features.csv` | preview | Numbers measured from the text: tone towards each side, absence words, hedging words, Naive Bayes log odds |
 | `dictionary_review.csv` | word | The review behind the tone dictionary: how often each word appears, and why we kept or dropped it |
 | `matched_football.csv`, `matched_tennis.csv` | game | The pick, the odds and the result side by side |
+| `kalshi_football.csv`, `kalshi_tennis.csv` | game | Kalshi's prices when the preview came out and just before kick-off, 2025/26 on (part 2) |
 
 The matched tables already hold the odds, so the analysis (step 7) needs nothing else. To redo the matching (step 6), first download the odds with `python -m pvb odds football` and `python -m pvb odds tennis` (about a minute), then run `python -m pvb match`. The study ends on 14 November 2026 (`STUDY_END` in `pvb/config.py`), the last day in the tennis files we downloaded, so the matching gives the same tables even after tennis-data adds newer matches.
 
@@ -101,6 +104,7 @@ pundits-vs-bookies/
 │   ├── features.py       text features: tone per side, absences, Naive Bayes
 │   ├── sentiment.py      the tone dictionary: Harvard IV adapted to sport
 │   ├── polymarket.py     part 2: Polymarket tennis prices
+│   ├── kalshi_prices.py  part 2: Kalshi prices at publication and kick-off, per game
 │   └── analysis.py       the three tests -> results/
 ├── tests/                tests, no internet needed
 ├── results/              tables and charts from `python -m pvb analyse`
