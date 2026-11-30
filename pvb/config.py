@@ -28,6 +28,7 @@ FOOTBALL_DATA_CSV = "https://www.football-data.co.uk/mmz4281/{season}/{league}.c
 TENNIS_DATA_INDEX = "https://www.tennis-data.co.uk/alldata.php"
 POLYMARKET_GAMMA = "https://gamma-api.polymarket.com"
 POLYMARKET_CLOB = "https://clob.polymarket.com"
+KALSHI_API = "https://external-api.kalshi.com/trade-api/v2"  
 HARVARD_IV = "https://inquirer.sites.fas.harvard.edu/inqtabs.txt"  # the sentiment dictionary (pvb/sentiment.py)
 
 # Scope (see docs/plan.md) ----------------------------------------------------
@@ -43,6 +44,13 @@ LEAGUES = {
     "I1": "Serie A",
     "F1": "Ligue 1",
 }
+
+KALSHI_FOOTBALL_SERIES = (
+    "KXEPLGAME", "KXEFLCHAMPIONSHIPGAME", "KXBUNDESLIGAGAME",
+    "KXLALIGAGAME", "KXSERIEAGAME", "KXLIGUE1GAME",
+)
+KALSHI_TENNIS_SERIES = ("KXATPMATCH", "KXWTAMATCH")
+KALSHI_SERIES = KALSHI_FOOTBALL_SERIES + KALSHI_TENNIS_SERIES
 
 # Seasons written the football-data way: "2122" = 2021/22
 FOOTBALL_SEASONS = ("2122", "2223", "2324", "2425", "2526", "2627")  # 2026/27 up to STUDY_END
@@ -61,5 +69,6 @@ SPLITS = {
 # Polite scraping -------------------------------------------------------------
 
 REQUEST_DELAY = float(os.getenv("PVB_DELAY", "2.0"))  # seconds between requests to one site
+KALSHI_DELAY = float(os.getenv("PVB_KALSHI_DELAY", "1.5"))  
 CONTACT = os.getenv("PVB_CONTACT", "student research project, KU Eichstaett-Ingolstadt")
 USER_AGENT = f"pundits-vs-bookies/0.1 ({CONTACT})"
