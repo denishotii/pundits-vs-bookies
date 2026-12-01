@@ -8,11 +8,13 @@
     python -m pvb features                    # 6. text features -> data/processed/features.csv (needs step 5)
     python -m pvb analyse                     # 7. the tests -> tables and charts in results/
 
+    python -m pvb kalshi                      # part 2: download Kalshi history, build the four CSVs in data/raw/kalshi/
     python -m pvb kalshi-prices               # part 2: Kalshi prices per game -> data/processed/kalshi_*.csv
                                               #   (needs step 5 and the Kalshi history in data/raw/kalshi/)
 """
 
 import argparse
+import datetime  
 import logging
 import re
 import sys
@@ -37,6 +39,15 @@ def season_code(text: str) -> str:
     """football-data season codes: '2526' = 2025/26."""
     if not re.fullmatch(r"\d{2}(\d{2})", text) or int(text[2:]) != (int(text[:2]) + 1) % 100:
         raise argparse.ArgumentTypeError(f"expected a season like 2526 (= 2025/26), got {text!r}")
+    return text
+
+
+def iso_date(text: str) -> str:  
+    """'2026-01-01' -> '2026-01-01' (checked)."""
+    try:
+        datetime.date.fromisoformat(text)
+    except ValueError:
+        raise argparse.ArgumentTypeError(f"expected a date like 2026-01-01, got {text!r}") from None
     return text
 
 
@@ -121,6 +132,34 @@ def cmd_match(args) -> None:
             print(f"{sport}: {len(results[sport])} previews matched to a game -> {path}")
 
 
+def cmd_kalshi(args) -> None:  
+    from . import kalshi
+    from .http import PoliteSession
+
+    steps = [args.step] if args.step else ["download", "build"]
+    if "download" in steps:
+        session = PoliteSession(delay=args.delay)
+        if not session.allowed(config.KALSHI_API + "/markets"):
+            sys.exit("robots.txt for the Kalshi API disallows this or could not be read. Ask the team before changing that.")
+        errors = kalshi.download(session, args.series, args.limit_events, args.interval)
+        print(f"raw files in {kalshi.raw_dir()}; {len(errors)} items could not be fetched" + (f": {errors[:5]}" if errors else ""))
+    if "build" in steps:
+        if not (kalshi.raw_dir() / "markets").exists():
+            sys.exit("No Kalshi downloads yet. Run `python -m pvb kalshi download` first.")
+        window = {}
+        if args.football_from:
+            window["football"] = f"{args.football_from}T00:00:00Z"
+        if args.tennis_from:
+            window["tennis"] = f"{args.tennis_from}T00:00:00Z"
+        report = kalshi.build(window)
+        for sport, stats in report["stats"].items():
+            print(f"{sport}: {stats['markets_written']} markets, {stats['rows']} hourly rows, "
+                  f"{stats['events_excluded']} events left out, {stats['no_candles']} markets without candles")
+        print(f"tables -> {report['out_dir']}")
+        if report["problems"]:
+            sys.exit(f"{report['problems']} problems found (duplicates, crossed quotes, missing candles or roles). See the stats above.")
+
+
 def cmd_kalshi_prices(args) -> None:
     from .kalshi_prices import PRICES_CSV, build
 
@@ -184,6 +223,17 @@ def main(argv=None) -> None:
 
     p = sub.add_parser("analyse", parents=[common], help="run the tests -> tables and charts in results/")
     p.set_defaults(func=cmd_analyse)
+
+    p = sub.add_parser("kalshi", parents=[common],  
+                       help="Kalshi price history: download raw JSON and build the four CSVs in data/raw/kalshi/")
+    p.add_argument("step", nargs="?", choices=["download", "build"], help="only this step (default: both)")
+    p.add_argument("--series", nargs="+", choices=config.KALSHI_SERIES, help="download only these series")
+    p.add_argument("--limit-events", type=int, help="download at most this many events per tier (good for testing)")
+    p.add_argument("--interval", type=int, default=60, choices=[1, 60, 1440], help="candle length in minutes")
+    p.add_argument("--delay", type=float, default=config.KALSHI_DELAY, help="seconds between requests")
+    p.add_argument("--football-from", type=iso_date, help="first close date to build, default 2025-07-01")
+    p.add_argument("--tennis-from", type=iso_date, help="first close date to build, default 2026-01-01")
+    p.set_defaults(func=cmd_kalshi)
 
     p = sub.add_parser("kalshi-prices", parents=[common],
                        help="Kalshi prices at publication and kick-off -> data/processed/kalshi_*.csv (run match first)")
