@@ -11,7 +11,7 @@ Every Sports Mole preview ends with a prediction, such as "We say: Brighton & Ho
 - If the text adds information beyond the odds, the market missed something.
 - If it doesn't, the market already knows what the pundits know.
 
-Both answers are a result. Part 2 asks whether Polymarket, a prediction market, overreacts when a tennis favourite loses the first set.
+Both answers are a result. Part 2 asks whether the price on Kalshi, a prediction market, moves towards the pick once a preview is out.
 
 The full plan, with scope, strategy and timeline, is in [docs/plan.md](docs/plan.md).
 
@@ -26,9 +26,9 @@ The full plan, with scope, strategy and timeline, is in [docs/plan.md](docs/plan
 | 5. Match previews to games | `python -m pvb match` | `data/processed/matched_football.csv`, `matched_tennis.csv` | Working |
 | 6. Text features | `python -m pvb features` | `data/processed/features.csv` | Working |
 | 7. Analysis: the three tests | `python -m pvb analyse` | `results/` (tables and charts) | Working |
-| Part 2: Polymarket prices | `pvb/polymarket.py` | | Downloads work, analysis to do |
-| Part 2: Kalshi price history | `python -m pvb kalshi` | `data/raw/kalshi/` | Being ported; for now unzip the [history release](https://github.com/BemanZayed/kalshi-sports-edge/releases/tag/v1.0.0-history) there |
+| Part 2: Kalshi price history | `python -m pvb kalshi` | `data/raw/kalshi/` | Working (takes hours) |
 | Part 2: Kalshi prices per game | `python -m pvb kalshi-prices` (after step 5) | `data/processed/kalshi_football.csv`, `kalshi_tennis.csv` | Working |
+| Part 2: the Kalshi tests | `python -m pvb kalshi-analyse` | `results/kalshi_*` | Ready; run once the group agrees on the rules in [docs/plan.md](docs/plan.md#part-2-the-kalshi-tests) |
 
 ## Getting started
 
@@ -79,7 +79,7 @@ The full scrape takes about 25 hours, so the tables the analysis needs are alrea
 | `features.csv` | preview | Numbers measured from the text: tone towards each side, absence words, hedging words, Naive Bayes log odds |
 | `dictionary_review.csv` | word | The review behind the tone dictionary: how often each word appears, and why we kept or dropped it |
 | `matched_football.csv`, `matched_tennis.csv` | game | The pick, the odds and the result side by side |
-| `kalshi_football.csv`, `kalshi_tennis.csv` | game | Kalshi's prices when the preview came out and just before kick-off, 2025/26 on (part 2) |
+| `kalshi_football.csv`, `kalshi_tennis.csv` | game | Kalshi's prices around the time the preview came out and just before kick-off, 2025/26 on (part 2) |
 
 The matched tables already hold the odds, so the analysis (step 7) needs nothing else. To redo the matching (step 6), first download the odds with `python -m pvb odds football` and `python -m pvb odds tennis` (about a minute), then run `python -m pvb match`. The study ends on 14 November 2026 (`STUDY_END` in `pvb/config.py`), the last day in the tennis files we downloaded, so the matching gives the same tables even after tennis-data adds newer matches.
 
@@ -103,8 +103,10 @@ pundits-vs-bookies/
 │   ├── matching.py       previews -> games and odds
 │   ├── features.py       text features: tone per side, absences, Naive Bayes
 │   ├── sentiment.py      the tone dictionary: Harvard IV adapted to sport
-│   ├── polymarket.py     part 2: Polymarket tennis prices
-│   ├── kalshi_prices.py  part 2: Kalshi prices at publication and kick-off, per game
+│   ├── kalshi.py         part 2: download Kalshi's hourly prices
+│   ├── kalshi_prices.py  part 2: Kalshi prices around publication and kick-off, per game
+│   ├── kalshi_analysis.py  part 2: the three Kalshi tests -> results/
+│   ├── polymarket.py     an earlier idea for part 2, not used
 │   └── analysis.py       the three tests -> results/
 ├── tests/                tests, no internet needed
 ├── results/              tables and charts from `python -m pvb analyse`
@@ -127,7 +129,7 @@ pundits-vs-bookies/
 | Scraper | `sportsmole.py`, `parse.py` | `previews.csv` | |
 | Odds and matching | `odds.py`, `matching.py` | `matched_*.csv` | |
 | Text analysis | `features.py`, `sentiment.py` | `features.csv` | |
-| Part 2 (Polymarket) | `polymarket.py` | Part 2 results | |
+| Part 2 (Kalshi) | `kalshi.py`, `kalshi_prices.py`, `kalshi_analysis.py` | `kalshi_*.csv`, part 2 results | |
 | Analysis and writing | `analysis.py`, proposal, slides | Proposal and slides | |
 
 ## Working together

@@ -1,13 +1,15 @@
-"""Kalshi prices for our games: when each preview came out, and just before kick-off.
+"""Kalshi prices for our games: around the time each preview came out, and just before kick-off.
 
 Kalshi is a prediction market. Each outcome of a game (home win, draw, away win;
 or one player winning) is a contract that pays $1 if it happens, so a price of
 0.62 says the market puts it at about 62%. `python -m pvb kalshi` downloads
 Kalshi's hourly price history into data/raw/kalshi/ (pvb/kalshi.py). This module
-links that history to our matched games and keeps two moments per game:
+links that history to our matched games and keeps four moments per game:
 
-- pub: the preview's publish time
-- ko:  kick-off. Kalshi and football-data disagree on it for a few games
+- pre:  24 hours before the preview came out
+- pub:  the preview's publish time
+- post: 24 hours after it came out, or kick-off if that is sooner
+- ko:   kick-off. Kalshi and football-data disagree on it for a few games
        (by up to 3 hours), so we take the earlier of the two.
 
 At each moment we use the last hourly candle that closed at or before it, so
@@ -66,6 +68,8 @@ TEAM_ALIASES = {
 FOOTBALL_DAYS = 3
 TENNIS_DAYS = 2
 OUTCOMES = {"football": ("home", "draw", "away"), "tennis": ("a", "b")}
+MOMENTS = ("pre", "pub", "post", "ko")
+WINDOW = pd.Timedelta(hours=24)  # pre and post lie this far from the publish time
 
 
 # Linking -----------------------------------------------------------------------
@@ -174,7 +178,7 @@ def game_prices(links: pd.DataFrame, outcome_markets: dict[str, str], hourly: pd
     """One row per linked game: the price of each outcome, the widest spread and the candle age at each moment.
 
     `outcome_markets` names, for each outcome, the column of `links` that holds its market
-    ticker. `moments` maps "pub" and "ko" to a time for each row of `links`.
+    ticker. `moments` maps each moment's name ("pub" and "ko" at least) to a time for each row of `links`.
     """
     outcomes = pd.concat([
         pd.DataFrame({"article_id": links["article_id"], "outcome": outcome, "market_ticker": links[column],
@@ -247,7 +251,8 @@ def build_sport(sport: str) -> pd.DataFrame:
         outcome_markets = {"a": "market_a", "b": "market_b"}
         ko = links["kalshi_kickoff"]
     published = links["article_id"].map(games.set_index("article_id")["published"])
-    table = game_prices(links, outcome_markets, hourly, {"pub": published, "ko": ko})
+    post = pd.concat([published + WINDOW, ko], axis=1).min(axis=1)
+    table = game_prices(links, outcome_markets, hourly, {"pre": published - WINDOW, "pub": published, "post": post, "ko": ko})
     in_play_only = table["ko_age_hours"].isna()  # no candle before kick-off: the market opened in play
     if in_play_only.any():
         log.info("%s: %d games dropped because Kalshi's market opened only after kick-off", sport, in_play_only.sum())
@@ -260,10 +265,9 @@ def build(sports=config.SPORTS) -> dict[str, pd.DataFrame]:
     tables = {}
     for sport in sports:
         table = build_sport(sport)
-        prices = [c for c in table.columns if c.endswith(OUTCOMES[sport]) or c.endswith("_max_spread")]
-        table[prices] = table[prices].round(4)
-        table[["pub_age_hours", "ko_age_hours", "volume_pub_to_ko"]] = (
-            table[["pub_age_hours", "ko_age_hours", "volume_pub_to_ko"]].round(2))
+        prices = [f"{m}_{c}" for m in MOMENTS for c in (*OUTCOMES[sport], "max_spread")]
+        others = [f"{m}_age_hours" for m in MOMENTS] + ["volume_pub_to_ko"]
+        table = table.round({**dict.fromkeys(prices, 4), **dict.fromkeys(others, 2)})
         config.PROCESSED.mkdir(parents=True, exist_ok=True)
         table.to_csv(PRICES_CSV[sport], index=False)
         tables[sport] = table

@@ -11,6 +11,7 @@
     python -m pvb kalshi                      # part 2: download Kalshi history, build the four CSVs in data/raw/kalshi/
     python -m pvb kalshi-prices               # part 2: Kalshi prices per game -> data/processed/kalshi_*.csv
                                               #   (needs step 5 and the Kalshi history in data/raw/kalshi/)
+    python -m pvb kalshi-analyse              # part 2: the Kalshi tests -> results/kalshi_* (rules in docs/plan.md)
 """
 
 import argparse
@@ -173,11 +174,24 @@ def cmd_kalshi_prices(args) -> None:
 
 
 def cmd_analyse(args) -> None:
-    from .analysis import RESULTS, run
+    from .analysis import run
+
+    show_results(run)
+
+
+def cmd_kalshi_analyse(args) -> None:
+    from .kalshi_analysis import run
+
+    show_results(run)
+
+
+def show_results(run) -> None:
+    """Run the tests, print their tables and say where they were saved."""
+    from .analysis import RESULTS
 
     try:
         tables = run()
-    except FileNotFoundError as exc:  # no matched tables yet
+    except FileNotFoundError as exc:  # no matched tables or Kalshi prices yet
         sys.exit(str(exc))
     with pd.option_context("display.width", 200, "display.max_columns", 20, "display.max_rows", 200):
         for name, table in tables.items():
@@ -239,6 +253,10 @@ def main(argv=None) -> None:
                        help="Kalshi prices at publication and kick-off -> data/processed/kalshi_*.csv (run match first)")
     p.add_argument("--sport", choices=config.SPORTS, help="only this sport (default: both)")
     p.set_defaults(func=cmd_kalshi_prices)
+
+    p = sub.add_parser("kalshi-analyse", parents=[common],
+                       help="run the Kalshi tests -> results/kalshi_* (run kalshi-prices first; rules in docs/plan.md)")
+    p.set_defaults(func=cmd_kalshi_analyse)
 
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,

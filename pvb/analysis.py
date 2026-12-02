@@ -178,15 +178,18 @@ def models(sport: str) -> dict[str, list[str]]:
     return found
 
 
-def fit_and_predict(games: pd.DataFrame, sport: str, columns: list[str]) -> np.ndarray:
+def fit_and_predict(games: pd.DataFrame, sport: str, columns: list[str], market: np.ndarray | None = None) -> np.ndarray:
     """Fit on the training seasons only, then give each game's outcome probabilities.
 
-    The inputs are the log market probabilities plus `columns`. The regression
+    The inputs are the log market probabilities (the closing odds, unless `market`
+    gives others, such as Kalshi's) plus `columns`. The regression
     has no penalty, so it is the plain (multinomial) logit from econometrics.
     It is solved to a tight tolerance, so the result doesn't depend on where the
     solver stops; the scaler only helps the solver and doesn't change the predictions.
     """
-    X = np.column_stack([np.log(implied_probabilities(odds(games, sport))), games[columns].to_numpy(float)])
+    if market is None:
+        market = implied_probabilities(odds(games, sport))
+    X = np.column_stack([np.log(market), games[columns].to_numpy(float)])
     train = (games["sample"] == "train").to_numpy()
     model = make_pipeline(StandardScaler(), LogisticRegression(C=np.inf, tol=1e-10, max_iter=10_000))
     model.fit(X[train], games["y"].to_numpy()[train])
@@ -236,7 +239,7 @@ def text_measures(games: pd.DataFrame, sport: str) -> pd.DataFrame:
     that lines up with both, yet adds nothing in test 1, knows only what the odds
     know. Every measure points towards side a (the home team): above 0 favours a,
     except absence_diff, where more absences for a should mean below 0. Only the
-    training seasons, so that the test seasons are looked at once, in test 1.
+    training seasons, so it can't be tuned to the test seasons.
     """
     games = games[games["sample"] == "train"]
     market = implied_probabilities(odds(games, sport))
@@ -290,14 +293,7 @@ def odds_movement(games: pd.DataFrame, bands: int = 10) -> pd.DataFrame:
     games = games.dropna(subset=[f"early_odds_{o}" for o in OUTCOMES["football"]]).reset_index(drop=True)
     early, closing = implied_probabilities(odds(games, "football", "early_odds")), implied_probabilities(odds(games, "football"))
     n = len(games)
-    outcomes = pd.DataFrame({
-        "game": np.repeat(np.arange(n), 3),
-        "outcome": np.tile([0, 1, 2], n),
-        "early": early.ravel(),
-        "move": 100 * (closing - early).ravel(),
-        "picked": (np.eye(3)[games["pick"]] == 1).ravel(),
-    })
-    outcomes["band"] = outcomes.groupby("outcome")["early"].transform(lambda p: pd.qcut(p, bands, labels=False))
+    outcomes = outcome_moves(early, closing, games["pick"].to_numpy(), bands)
 
     before = (games["published"] < early_odds_time(games["kickoff"])).to_numpy()
     groups = {
@@ -318,6 +314,24 @@ def odds_movement(games: pd.DataFrame, bands: int = 10) -> pd.DataFrame:
             "pick_gained": (moves > 0).mean(), "pick_lost": (moves < 0).mean(),
         })
     return pd.DataFrame(rows)
+
+
+def outcome_moves(start: np.ndarray, end: np.ndarray, pick: np.ndarray, bands: int = 10) -> pd.DataFrame:
+    """One row per game and outcome: how far its probability moved (in points), and whether it was picked.
+
+    `band` splits each kind of outcome into equal groups by its starting probability.
+    """
+    n = len(start)
+    outcomes = pd.DataFrame({
+        "game": np.repeat(np.arange(n), 3),
+        "outcome": np.tile([0, 1, 2], n),
+        "start": start.ravel(),
+        "move": 100 * (end - start).ravel(),
+        "picked": (np.eye(3)[pick] == 1).ravel(),
+    })
+    outcomes["band"] = outcomes.groupby("outcome")["start"].transform(
+        lambda p: pd.qcut(p, bands, labels=False, duplicates="drop"))
+    return outcomes
 
 
 def picked_effect(outcomes: pd.DataFrame) -> dict:

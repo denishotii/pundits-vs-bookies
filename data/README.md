@@ -8,8 +8,7 @@ Most of this folder stays on your own computer. Git ignores it, apart from this 
 | `raw/odds/football/` | football-data.co.uk CSVs, one per season and league (`2526_E0.csv`) | `python -m pvb odds football` | No |
 | `raw/odds/tennis/` | tennis-data.co.uk files, one per year and tour (`2025_ATP.xlsx`) | `python -m pvb odds tennis` | No |
 | `raw/dictionaries/` | `inqtabs.txt`, the Harvard IV dictionary (General Inquirer) | Download by hand from [inquirer.sites.fas.harvard.edu](https://inquirer.sites.fas.harvard.edu/inqtabs.txt) | No |
-| `raw/polymarket/` | Polymarket tennis prices (part 2) | `pvb/polymarket.py` (to do: it downloads but doesn't save yet) | No |
-| `raw/kalshi/` | Kalshi's markets and hourly prices (part 2): `kalshi_markets_football.csv`, `kalshi_hourly_football.csv` and the same for tennis. The hourly football file is 181 MB, too big for GitHub | `python -m pvb kalshi` (being ported; until then unzip `kalshi_history_csvs.zip` from the [history release](https://github.com/BemanZayed/kalshi-sports-edge/releases/tag/v1.0.0-history)) | No |
+| `raw/kalshi/` | Kalshi's markets and hourly prices (part 2): `kalshi_markets_football.csv`, `kalshi_hourly_football.csv` and the same for tennis. The hourly football file is 181 MB, too big for GitHub | `python -m pvb kalshi` (takes hours) | No |
 | `interim/` | `preview_urls.csv` and `previews.csv` (one row per preview, with the full text) | `urls`, `parse` | No |
 | `processed/` | `picks.csv`, `matched_football.csv`, `matched_tennis.csv`, `features.csv`, `dictionary_review.csv`, `kalshi_football.csv`, `kalshi_tennis.csv`: the tables used in the analysis, with no article text | `parse`, `match`, `features`, `kalshi-prices` | Yes |
 
@@ -51,9 +50,10 @@ One row per preview that was matched to a game. They join to `picks.csv` and `fe
 
 - `event_ticker`: Kalshi's ID for the game. `kalshi_kickoff`: Kalshi's start time (UTC), from its schedule.
 - `pub_home`, `pub_draw`, `pub_away` (tennis: `pub_a`, `pub_b`): the price of each outcome when the preview came out, from 0 to 1. A price of 0.62 says the market puts the outcome at about 62%. It is the midpoint of the best bid and ask in the last hourly candle closed by then, and empty if one side of the book was empty, or if the market wasn't open yet.
+- `pre_*`, `post_*`: the same 24 hours before the preview came out, and 24 hours after it (or at kick-off, if that is sooner).
 - `ko_*`: the same just before kick-off (the earlier of Kalshi's and football-data's kick-off time).
-- `pub_max_spread`, `ko_max_spread`: the widest bid-ask spread among the outcomes, empty if any outcome had no quote. Filter on it, e.g. `<= 0.05`, to keep games where every outcome had a tight price.
-- `pub_age_hours`, `ko_age_hours`: how old the oldest candle used was. Usually under an hour; a few football markets have gaps of up to two days.
+- `*_max_spread`: the widest bid-ask spread among the outcomes, empty if any outcome had no quote. Filter on it, e.g. `<= 0.05`, to keep games where every outcome had a tight price.
+- `*_age_hours`: how old the oldest candle used was. Usually under an hour, but Kalshi's history has gaps: at publication it is over 2 hours for about 5% of the football games with a tight price, and up to 54 hours. The tests use prices at most 2 hours old.
 - `volume_pub_to_ko`: contracts traded in all the game's markets between the two moments.
 
 Kalshi's settled result agrees with ours for every linked game. Games before Kalshi listed a league (the Championship until October 2025) have no row.

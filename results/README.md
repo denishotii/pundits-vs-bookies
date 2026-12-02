@@ -2,7 +2,7 @@
 
 Made by `python -m pvb analyse` (code in `pvb/analysis.py`) from the tables in `data/processed/` alone. Don't edit these files by hand; run the command again. A test fails if they don't match a fresh run.
 
-The models learn from football 2021/22 to 2024/25 and tennis 2024 to 2025. They are tested once on football 2025/26 and tennis 2026 (`test`). The same football model is then checked on 2026/27 up to 14 November 2026 (`check`).
+The models learn from football 2021/22 to 2024/25 and tennis 2024 to 2025. They are tested on football 2025/26 and tennis 2026 (`test`). No model ever learns from these seasons, but we did see their results several times while building the text features. The same football model is then checked on 2026/27 up to 14 November 2026 (`check`).
 
 Every interval is a 95% interval. A p-value tests whether the mean is 0.
 
@@ -28,7 +28,7 @@ Each model predicts the probability of each result (home, draw, away; or player 
 
 ## `text_measures.csv` (checks for test 1)
 
-Do the text measures pick up anything at all? This table gives the correlation of each measure with the odds and with the result, with 95% intervals. It uses the training seasons only, so that the test seasons are looked at once, in test 1.
+Do the text measures pick up anything at all? This table gives the correlation of each measure with the odds and with the result, with 95% intervals. It uses the training seasons only, so it can't be tuned to the test seasons.
 
 - Each measure points towards side a (the home team, or player a): `pick` is +1 if the pick is a, −1 if b, 0 for a draw; `tone_diff` is the tone about a minus the tone about b; `naive_bayes` is the Naive Bayes log P(a wins) − log P(b wins); `absence_diff` is the absence words about a minus those about b.
 - `corr_odds` is the correlation with the market's probability for a minus that for b. `corr_result` is the correlation with the result: +1 if a won, −1 if b won, 0 for a draw.
@@ -56,3 +56,12 @@ The backtest stakes 1 on each bet on the test and check seasons, at the average 
 - `long_shots`: the main rows leave out bets on long shots, meaning average odds above 10. Their best quotes are the least reliable (51 where the average is 23.5), and a few of them can decide the result. The `included` rows keep them.
 
 The best odds are the highest quote from any bookmaker, stale quotes included, so treat them as an optimistic upper bound. Retired tennis matches count as played, although bookmakers' rules on retirements differ. With few bets, the intervals are wide.
+
+## Part 2: the Kalshi tests (`kalshi_*`, not run yet)
+
+`python -m pvb kalshi-analyse` will write these. The rules are in [docs/plan.md](../docs/plan.md#part-2-the-kalshi-tests), and the code is in `pvb/kalshi_analysis.py`.
+
+- `kalshi_reaction.csv` and `.png`: did Kalshi's price move towards the pick? `excess_pp` means the same as in `odds_movement.csv`. One row per window: the first 24 hours after publication (the main test), publication to kick-off, and the 24 hours before publication (the placebo).
+- `kalshi_text.csv`: test 1 with Kalshi's last price in place of the closing odds. `change_vs_kalshi` below 0, with the whole interval below 0, means the pick or the text knows something Kalshi's price doesn't.
+- `kalshi_vs_bookmakers.csv`: the scores of Kalshi's last price and of the closing odds on the same games. `log_loss_difference` below 0 means Kalshi was better.
+- `kalshi_calibration.csv`: per band of probabilities, how often the outcomes happened (`happened`) and what the market said (`predicted`). `gap` is the difference.
