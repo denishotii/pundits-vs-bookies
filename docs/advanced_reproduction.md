@@ -2,10 +2,10 @@
 
 ## Environment and private inputs
 
-Use Python 3.11 and the project virtual environment. Base packages are in
-`requirements.txt`. For exact Phase 08 verification, use the versions recorded in
-`results/advanced/final/frozen_models.json`, including NumPy, pandas, SciPy,
-scikit-learn, threadpoolctl and tzdata. Optional Phase 05–07 replays use
+Use CPython 3.11.9 and follow the [README environment setup](../README.md#getting-started)
+to install `requirements.txt` with `constraints-research.txt`. The Phase 08
+verifier checks the exact package versions, settings and freeze fingerprint.
+Optional Phase 05–07 replays use
 `requirements-contextual.txt` and `requirements-nonlinear.txt`. Contextual
 replays need the pinned MiniLM checkpoint in the local cache.
 
@@ -69,13 +69,38 @@ Earlier article versions, exact odds capture and result-release times, and
 human verification of team attribution remain outstanding. The November 2026
 download verifies the supplied snapshot and its recorded metadata.
 
+## Artifact availability
+
+GitHub contains the source and protocols for all phases, the Phase 08 freeze,
+aggregate bookmaker-only development results and the Phase 09 integrity report.
+Bookmaker-only aggregate tables and summaries can be reviewed for separate
+publication when they contain only cohort-level results. The Phase 08 historical
+manifest in `results/advanced/final/evaluation/` combines bookmaker evaluation
+with approval details and stays local.
+
+The following artifacts stay local while the research group confirms Kalshi
+redistribution permission:
+
+- Executed notebook and standalone HTML in `notebooks/advanced_ml_research.ipynb`
+  and `notebooks/advanced_ml_research.html`.
+- Curated aggregate snapshot in `results/advanced/hybrid/notebook_aggregates.json`.
+- Phase 10 comparative report and historical tables in
+  `results/advanced/kalshi/comparative_report.md` and `results/advanced/kalshi/evaluation/`.
+- Phase 11 hybrid report and historical tables in `results/advanced/hybrid/report.md`
+  and `results/advanced/hybrid/evaluation/`.
+
+Authorized group members and examiners can ask the research group for the
+appropriate files through its existing private handover channel. Scoring
+approval and redistribution permission are separate. Raw articles, raw HTML,
+row-level research outputs, and approvals remain private.
+
 ## Phase 11 hybrid benchmarks and notebook
 
 The walkthrough runs entirely from the curated local aggregate
 `results/advanced/hybrid/notebook_aggregates.json`. Alongside the notebook,
 this is the only research result file needed to execute the narrative cells
-in a fresh checkout. Use Python 3.11 with pandas and matplotlib from
-`requirements.txt`. A Jupyter Python kernel can run the cells interactively.
+in a fresh checkout. Use the environment above. A Jupyter Python kernel can
+run the cells interactively.
 The following repository command executes every Python cell and writes
 the Jupyter outputs and standalone HTML without needing a Jupyter install.
 
@@ -87,9 +112,7 @@ the Jupyter outputs and standalone HTML without needing a Jupyter install.
 With the earlier aggregate reports available locally, refresh the snapshot
 after a new approved result with
 `.\.venv\Scripts\python.exe -m pvb.advanced.research_notebook --refresh-aggregates`.
-Keep the notebook, HTML and snapshot local until the research group confirms
-the applicable Kalshi distribution permission. The report links to
-repository-relative implementations and result files.
+The report links to repository-relative implementations and result files.
 
 Use a new directory when replaying Phase 11 alongside saved results. The
 existing freeze, original feature export, archived previews and existing
@@ -131,5 +154,5 @@ A freshly fitted development manifest has its own binding.
 The original group Kalshi protocol remains pending separate group approval.
 Its execution instructions are in the [Phase 10 protocol](advanced_kalshi_protocol.md).
 
-See the [protocol](advanced_hybrid_protocol.md) and
-[hybrid report](../results/advanced/hybrid/report.md) for cohort and inference details.
+See the [protocol](advanced_hybrid_protocol.md) and the local hybrid report
+for cohort and inference details.

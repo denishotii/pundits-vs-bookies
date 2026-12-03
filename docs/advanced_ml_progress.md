@@ -131,17 +131,17 @@ The early cohort is conditional on estimated pre-snapshot article availability.
 ## Phase 10 historical evaluation complete
 
 - `kalshi_experiments` binds matched kickoff transfer and Phase 08/10 approvals separately from the original group protocol.
-  Original cohorts scored 2,130/676, A+B+C 1,804/536 and fresh quotes 1,181/345.
-- Raw Kalshi minus bookmaker log loss was −0.000805/−0.003189. The check-season advantage weakened with fresher quotes.
-  F3 minus F2 intervals spanned zero and no extended contrast passed Holm. See `results/advanced/kalshi/comparative_report.md`.
+- The comparative report and historical results are available through authorized private handover.
 
 ## Phase 11 authorized historical evaluation complete
 
 - `hybrid_experiments` scored the approved no-tone hybrids and fixed-weight pools under the verified Phase 11 binding.
-- Both raw pools beat raw bookmaker in 2627 after Holm. Raw Kalshi scored below both raw pools in both original cohorts.
-  At 15 minutes the 14-day intervals for the 2627 bookmaker contrast crossed zero. No no-tone Denis increment passed Holm.
-- The executed aggregate-only notebook and standalone HTML include the historical metrics, robustness checks and calibration.
-  Tests passed 371 with one skipped. See `results/advanced/hybrid/report.md` for the scores and reproduction guide.
-- The final presentation adds an executive summary, a method comparison and plain-language statistical guidance.
-  Regenerate from the saved snapshot with `python -m pvb.advanced.research_notebook`.
+- The hybrid report, executed notebook, standalone HTML and snapshot are local. Regenerate the presentation
+  from the saved snapshot with `python -m pvb.advanced.research_notebook`.
 - Harvard IV tone remains pending the original dictionary. The original Kalshi group protocol still needs independent confirmation.
+
+## Integration preparation
+
+- CI installs the base requirements with `constraints-research.txt` on CPython 3.11.9 and checks the Phase 08 freeze before pytest.
+- Windows and clean Ubuntu 24.04 passed `pip check` and the freeze check. Pytest passed 373 with 1 skipped on Windows and 372 with 2 skipped on Ubuntu.
+- The [reproduction guide](advanced_reproduction.md) lists the available artifacts. Confirm redistribution permission before sharing the local Kalshi outputs.
