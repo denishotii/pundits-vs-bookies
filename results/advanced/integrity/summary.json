@@ -1,0 +1,4636 @@
+{
+  "archive": {
+    "dates_without_html": 0,
+    "download_status": {
+      "200": 5,
+      "saved": 44943
+    },
+    "fetch_max_utc": "2026-11-22T03:25:28+00:00",
+    "fetch_min_utc": "2026-11-16T20:26:00+00:00",
+    "historical_inputs_unchanged": true,
+    "historical_inventory": {
+      "rows": 44948,
+      "unique_ids": 44948
+    },
+    "historical_previews": {
+      "bytes": 201667189,
+      "path": "data/interim/previews.csv",
+      "sha256": "bcb8e4004022c67b99828774169e65f49f5c7db39729e9d4458fdb756fecb25f"
+    },
+    "historical_without_html": 0,
+    "html_directory": "sportsmole_archive/data/raw/sportsmole",
+    "html_files": 44948,
+    "html_id_and_sha256_tree": "684f8c2a452513ca3dd0f35a084a52942f73a2db6e030cd0b40b2635aaea960f",
+    "html_missing_from_manifest": 0,
+    "html_without_dates": 0,
+    "html_without_historical": 0,
+    "html_without_urls": 0,
+    "invalid_manifest_url_id": 0,
+    "invalid_sitemap_url_id_or_sport": 0,
+    "manifest": {
+      "rows": 44948,
+      "unique_ids": 44948
+    },
+    "manifest_fetch_invalid_or_without_offset": 0,
+    "manifest_sitemap_url_mismatch": 0,
+    "manifest_unique_urls": 44948,
+    "manifest_without_html": 0,
+    "matched_fixtures": {
+      "bytes": 2134710,
+      "path": "data/processed/matched_football.csv",
+      "sha256": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9"
+    },
+    "matched_without_html": 0,
+    "page_dates": {
+      "rows": 44948,
+      "unique_ids": 44948
+    },
+    "preview_urls": {
+      "rows": 44948,
+      "unique_ids": 44948
+    },
+    "resave_indicator_values": {
+      "false": 8972,
+      "true": 35976
+    },
+    "resaves_by_utc_day": {
+      "2025-06-04": 32356,
+      "2025-11-25": 3620
+    },
+    "runtime_seconds": 223.225,
+    "sidecar_fingerprints": {
+      "README_raw_pages.txt": {
+        "bytes": 2959,
+        "path": "sportsmole_archive/data/README_raw_pages.txt",
+        "sha256": "58a0f01caca0196b7b6b10b4ec7fca5baa30d752b84af3dfeb4805c3b13a4e94"
+      },
+      "manifest.csv": {
+        "bytes": 7439227,
+        "path": "sportsmole_archive/data/raw/sportsmole/manifest.csv",
+        "sha256": "6a133ceb7748acb174c5c52b6f59f99a21b85d0d19f8ad06d47bb891ec251e7d"
+      },
+      "page_dates.csv": {
+        "bytes": 2795795,
+        "path": "sportsmole_archive/data/interim/page_dates.csv",
+        "sha256": "9813194b2d56a9bd54122aac8c4ee3e3052f42cdf6ead35f8f8fb4749791599b"
+      },
+      "preview_urls.csv": {
+        "bytes": 6583277,
+        "path": "sportsmole_archive/data/interim/preview_urls.csv",
+        "sha256": "ed4e41a66924de56f1e04e25316a3828101756eff417c54f4fec6ac36a6e8eea"
+      }
+    },
+    "sitemap_unique_urls": 44948,
+    "sport_counts": {
+      "football": 43974,
+      "tennis": 974
+    },
+    "streaming_counts": {
+      "byte_identical_duplicate_html": 0,
+      "html_bytes": 7402396619,
+      "parsed": 44948,
+      "processed_rows": 44948,
+      "zip_crc_and_size_match": 44948
+    },
+    "urls_without_html": 0,
+    "workers": 12,
+    "zip": {
+      "bytes": 1623766182,
+      "duplicate_member_names": 0,
+      "extracted_html_without_members": 0,
+      "html_members": 44948,
+      "members_without_extracted_html": 0,
+      "path": "sportsmole_raw_pages.zip",
+      "sha256": "6ce2639254afbfd575a390464cbee1e7bc35ed48591487e926cec2b0537c1f36",
+      "sidecar_byte_matches": {
+        "data/README_raw_pages.txt": true,
+        "data/interim/page_dates.csv": true,
+        "data/interim/preview_urls.csv": true,
+        "data/raw/sportsmole/manifest.csv": true
+      },
+      "supplied_prefix_matches": true,
+      "supplied_sha256_prefix": "6ce26392",
+      "unexpected_members": 0
+    }
+  },
+  "archive_and_matched": {
+    "archive_all": {
+      "fetched_vs_modified": {
+        "after": 44948
+      },
+      "fetched_vs_published": {
+        "after": 44948
+      },
+      "html_vs_page_dates/dateModified": {
+        "same": 44948
+      },
+      "html_vs_page_dates/datePublished": {
+        "same": 44948
+      },
+      "metadata_status": {
+        "unverifiable": 7,
+        "verified": 44941
+      },
+      "modified_vs_published": {
+        "after": 42894,
+        "before": 7,
+        "same": 2047
+      }
+    },
+    "archive_unmatched": {
+      "fetched_vs_modified": {
+        "after": 32645
+      },
+      "fetched_vs_published": {
+        "after": 32645
+      },
+      "html_vs_page_dates/dateModified": {
+        "same": 32645
+      },
+      "html_vs_page_dates/datePublished": {
+        "same": 32645
+      },
+      "metadata_status": {
+        "unverifiable": 6,
+        "verified": 32639
+      },
+      "modified_vs_published": {
+        "after": 31018,
+        "before": 6,
+        "same": 1621
+      }
+    },
+    "football": {
+      "archive_content": {
+        "no_evidence": 43643,
+        "suspicious": 331
+      },
+      "archive_review_fields": {
+        "text_intro": 27,
+        "text_preview": 270,
+        "text_team_news": 5,
+        "text_verdict": 30
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 133,
+        "post_match_update_or_report": 3,
+        "result_language_with_score": 196
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 12303
+      },
+      "canonical": {
+        "exact_sidecar_url": 43974
+      },
+      "coverage": {
+        "parsed": 43974
+      },
+      "derived_pick_discrepancy": {
+        "unchanged_verdict": 13
+      },
+      "derived_side_discrepancy": {
+        "unchanged_title_and_url": 14
+      },
+      "historical_content": {
+        "no_evidence": 43643,
+        "suspicious": 331
+      },
+      "historical_review_fields": {
+        "text_intro": 27,
+        "text_preview": 270,
+        "text_team_news": 5,
+        "text_verdict": 30
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 133,
+        "post_match_update_or_report": 3,
+        "result_language_with_score": 196
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 43974
+      },
+      "primary_sections_and_sides": {
+        "different": 14,
+        "same": 43960
+      },
+      "reproduction/article_id": {
+        "exact": 43974
+      },
+      "reproduction/author": {
+        "exact": 43974
+      },
+      "reproduction/pick_away_goals": {
+        "added": 13,
+        "exact": 43961
+      },
+      "reproduction/pick_home_goals": {
+        "added": 13,
+        "exact": 43961
+      },
+      "reproduction/pick_result": {
+        "added": 13,
+        "exact": 43961
+      },
+      "reproduction/pick_sets": {
+        "exact": 43974
+      },
+      "reproduction/pick_text": {
+        "exact": 43974
+      },
+      "reproduction/pick_winner": {
+        "exact": 43974
+      },
+      "reproduction/published": {
+        "exact": 43974
+      },
+      "reproduction/side_a": {
+        "added": 6,
+        "changed": 8,
+        "exact": 43960
+      },
+      "reproduction/side_b": {
+        "added": 6,
+        "changed": 5,
+        "exact": 43963
+      },
+      "reproduction/sport": {
+        "exact": 43974
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 43974
+      },
+      "reproduction/text_intro": {
+        "exact": 43974
+      },
+      "reproduction/text_other": {
+        "exact": 43974
+      },
+      "reproduction/text_preview": {
+        "exact": 43974
+      },
+      "reproduction/text_team_news": {
+        "exact": 43974
+      },
+      "reproduction/text_verdict": {
+        "exact": 43974
+      },
+      "reproduction/title": {
+        "exact": 43974
+      },
+      "reproduction/url": {
+        "exact": 43974
+      },
+      "reproduction/word_count": {
+        "exact": 43974
+      },
+      "reproduction_rows": {
+        "different": 27,
+        "exact": 43947
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 43974,
+        "meta:article:modified_time": 43974,
+        "time:itemprop": 42071
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 43974,
+        "meta:article:published_time": 43974,
+        "time:itemprop": 43974
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 43974
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 43974
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 43974
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 43974
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 43974
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 43974
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 43974
+      },
+      "widget_pages": {
+        "current_match_widget": 43385,
+        "goal_incident_icons": 40130,
+        "half_time_marker": 42975,
+        "historical_form_lists": 38658,
+        "historical_form_lists_with_paragraphs": 32658,
+        "incident_icons": 42325,
+        "terminal_and_two_numeric_team_scores": 42405,
+        "terminal_state": 42405,
+        "two_numeric_team_scores": 43137,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "matched/2122": {
+      "archive_content": {
+        "no_evidence": 2340,
+        "suspicious": 36
+      },
+      "archive_review_fields": {
+        "text_preview": 33,
+        "text_verdict": 3
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 9,
+        "result_language_with_score": 27
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 2376
+      },
+      "canonical": {
+        "exact_sidecar_url": 2376
+      },
+      "coverage": {
+        "parsed": 2376
+      },
+      "fetched_vs_modified": {
+        "after": 2376
+      },
+      "fetched_vs_published": {
+        "after": 2376
+      },
+      "historical_content": {
+        "no_evidence": 2340,
+        "suspicious": 36
+      },
+      "historical_review_fields": {
+        "text_preview": 33,
+        "text_verdict": 3
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 9,
+        "result_language_with_score": 27
+      },
+      "historical_structurally_confirmed_fields": {},
+      "html_vs_page_dates/dateModified": {
+        "same": 2376
+      },
+      "html_vs_page_dates/datePublished": {
+        "same": 2376
+      },
+      "metadata_status": {
+        "verified": 2376
+      },
+      "modified_vs_published": {
+        "after": 2376
+      },
+      "normalized_text_sha256": {
+        "same": 2376
+      },
+      "primary_sections_and_sides": {
+        "same": 2376
+      },
+      "reproduction/article_id": {
+        "exact": 2376
+      },
+      "reproduction/author": {
+        "exact": 2376
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 2376
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 2376
+      },
+      "reproduction/pick_result": {
+        "exact": 2376
+      },
+      "reproduction/pick_sets": {
+        "exact": 2376
+      },
+      "reproduction/pick_text": {
+        "exact": 2376
+      },
+      "reproduction/pick_winner": {
+        "exact": 2376
+      },
+      "reproduction/published": {
+        "exact": 2376
+      },
+      "reproduction/side_a": {
+        "exact": 2376
+      },
+      "reproduction/side_b": {
+        "exact": 2376
+      },
+      "reproduction/sport": {
+        "exact": 2376
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 2376
+      },
+      "reproduction/text_intro": {
+        "exact": 2376
+      },
+      "reproduction/text_other": {
+        "exact": 2376
+      },
+      "reproduction/text_preview": {
+        "exact": 2376
+      },
+      "reproduction/text_team_news": {
+        "exact": 2376
+      },
+      "reproduction/text_verdict": {
+        "exact": 2376
+      },
+      "reproduction/title": {
+        "exact": 2376
+      },
+      "reproduction/url": {
+        "exact": 2376
+      },
+      "reproduction/word_count": {
+        "exact": 2376
+      },
+      "reproduction_rows": {
+        "exact": 2376
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 2376,
+        "meta:article:modified_time": 2376,
+        "time:itemprop": 2376
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 2376,
+        "meta:article:published_time": 2376,
+        "time:itemprop": 2376
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 2376
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 2376
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 2376
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 2376
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 2376
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 2376
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 2376
+      },
+      "widget_pages": {
+        "current_match_widget": 2376,
+        "goal_incident_icons": 2204,
+        "half_time_marker": 2376,
+        "historical_form_lists": 2371,
+        "historical_form_lists_with_paragraphs": 2371,
+        "incident_icons": 2371,
+        "terminal_and_two_numeric_team_scores": 2375,
+        "terminal_state": 2375,
+        "two_numeric_team_scores": 2376,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "matched/2223": {
+      "archive_content": {
+        "no_evidence": 2350,
+        "suspicious": 27
+      },
+      "archive_review_fields": {
+        "text_intro": 1,
+        "text_preview": 25,
+        "text_verdict": 1
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 5,
+        "result_language_with_score": 22
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 2377
+      },
+      "canonical": {
+        "exact_sidecar_url": 2377
+      },
+      "coverage": {
+        "parsed": 2377
+      },
+      "derived_pick_discrepancy": {
+        "unchanged_verdict": 1
+      },
+      "fetched_vs_modified": {
+        "after": 2377
+      },
+      "fetched_vs_published": {
+        "after": 2377
+      },
+      "historical_content": {
+        "no_evidence": 2350,
+        "suspicious": 27
+      },
+      "historical_review_fields": {
+        "text_intro": 1,
+        "text_preview": 25,
+        "text_verdict": 1
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 5,
+        "result_language_with_score": 22
+      },
+      "historical_structurally_confirmed_fields": {},
+      "html_vs_page_dates/dateModified": {
+        "same": 2377
+      },
+      "html_vs_page_dates/datePublished": {
+        "same": 2377
+      },
+      "metadata_status": {
+        "verified": 2377
+      },
+      "modified_vs_published": {
+        "after": 2377
+      },
+      "normalized_text_sha256": {
+        "same": 2377
+      },
+      "primary_sections_and_sides": {
+        "same": 2377
+      },
+      "reproduction/article_id": {
+        "exact": 2377
+      },
+      "reproduction/author": {
+        "exact": 2377
+      },
+      "reproduction/pick_away_goals": {
+        "added": 1,
+        "exact": 2376
+      },
+      "reproduction/pick_home_goals": {
+        "added": 1,
+        "exact": 2376
+      },
+      "reproduction/pick_result": {
+        "added": 1,
+        "exact": 2376
+      },
+      "reproduction/pick_sets": {
+        "exact": 2377
+      },
+      "reproduction/pick_text": {
+        "exact": 2377
+      },
+      "reproduction/pick_winner": {
+        "exact": 2377
+      },
+      "reproduction/published": {
+        "exact": 2377
+      },
+      "reproduction/side_a": {
+        "exact": 2377
+      },
+      "reproduction/side_b": {
+        "exact": 2377
+      },
+      "reproduction/sport": {
+        "exact": 2377
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 2377
+      },
+      "reproduction/text_intro": {
+        "exact": 2377
+      },
+      "reproduction/text_other": {
+        "exact": 2377
+      },
+      "reproduction/text_preview": {
+        "exact": 2377
+      },
+      "reproduction/text_team_news": {
+        "exact": 2377
+      },
+      "reproduction/text_verdict": {
+        "exact": 2377
+      },
+      "reproduction/title": {
+        "exact": 2377
+      },
+      "reproduction/url": {
+        "exact": 2377
+      },
+      "reproduction/word_count": {
+        "exact": 2377
+      },
+      "reproduction_rows": {
+        "different": 1,
+        "exact": 2376
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 2377,
+        "meta:article:modified_time": 2377,
+        "time:itemprop": 2377
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 2377,
+        "meta:article:published_time": 2377,
+        "time:itemprop": 2377
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 2377
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 2377
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 2377
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 2377
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 2377
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 2377
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 2377
+      },
+      "widget_pages": {
+        "current_match_widget": 2377,
+        "goal_incident_icons": 2219,
+        "half_time_marker": 2377,
+        "historical_form_lists": 2374,
+        "historical_form_lists_with_paragraphs": 2374,
+        "incident_icons": 2243,
+        "terminal_and_two_numeric_team_scores": 2377,
+        "terminal_state": 2377,
+        "two_numeric_team_scores": 2377,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "matched/2324": {
+      "archive_content": {
+        "no_evidence": 2284,
+        "suspicious": 19
+      },
+      "archive_review_fields": {
+        "text_intro": 1,
+        "text_preview": 15,
+        "text_verdict": 3
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 15
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 2303
+      },
+      "canonical": {
+        "exact_sidecar_url": 2303
+      },
+      "coverage": {
+        "parsed": 2303
+      },
+      "fetched_vs_modified": {
+        "after": 2303
+      },
+      "fetched_vs_published": {
+        "after": 2303
+      },
+      "historical_content": {
+        "no_evidence": 2284,
+        "suspicious": 19
+      },
+      "historical_review_fields": {
+        "text_intro": 1,
+        "text_preview": 15,
+        "text_verdict": 3
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 15
+      },
+      "historical_structurally_confirmed_fields": {},
+      "html_vs_page_dates/dateModified": {
+        "same": 2303
+      },
+      "html_vs_page_dates/datePublished": {
+        "same": 2303
+      },
+      "metadata_status": {
+        "verified": 2303
+      },
+      "modified_vs_published": {
+        "after": 2303
+      },
+      "normalized_text_sha256": {
+        "same": 2303
+      },
+      "primary_sections_and_sides": {
+        "same": 2303
+      },
+      "reproduction/article_id": {
+        "exact": 2303
+      },
+      "reproduction/author": {
+        "exact": 2303
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 2303
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 2303
+      },
+      "reproduction/pick_result": {
+        "exact": 2303
+      },
+      "reproduction/pick_sets": {
+        "exact": 2303
+      },
+      "reproduction/pick_text": {
+        "exact": 2303
+      },
+      "reproduction/pick_winner": {
+        "exact": 2303
+      },
+      "reproduction/published": {
+        "exact": 2303
+      },
+      "reproduction/side_a": {
+        "exact": 2303
+      },
+      "reproduction/side_b": {
+        "exact": 2303
+      },
+      "reproduction/sport": {
+        "exact": 2303
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 2303
+      },
+      "reproduction/text_intro": {
+        "exact": 2303
+      },
+      "reproduction/text_other": {
+        "exact": 2303
+      },
+      "reproduction/text_preview": {
+        "exact": 2303
+      },
+      "reproduction/text_team_news": {
+        "exact": 2303
+      },
+      "reproduction/text_verdict": {
+        "exact": 2303
+      },
+      "reproduction/title": {
+        "exact": 2303
+      },
+      "reproduction/url": {
+        "exact": 2303
+      },
+      "reproduction/word_count": {
+        "exact": 2303
+      },
+      "reproduction_rows": {
+        "exact": 2303
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 2303,
+        "meta:article:modified_time": 2303,
+        "time:itemprop": 2303
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 2303,
+        "meta:article:published_time": 2303,
+        "time:itemprop": 2303
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 2303
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 2303
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 2303
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 2303
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 2303
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 2303
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 2303
+      },
+      "widget_pages": {
+        "current_match_widget": 2303,
+        "goal_incident_icons": 2173,
+        "half_time_marker": 2303,
+        "historical_form_lists": 2301,
+        "historical_form_lists_with_paragraphs": 2301,
+        "incident_icons": 2299,
+        "terminal_and_two_numeric_team_scores": 2303,
+        "terminal_state": 2303,
+        "two_numeric_team_scores": 2303,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "matched/2425": {
+      "archive_content": {
+        "no_evidence": 2283,
+        "suspicious": 17
+      },
+      "archive_review_fields": {
+        "text_intro": 1,
+        "text_preview": 14,
+        "text_verdict": 2
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 13
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 2300
+      },
+      "canonical": {
+        "exact_sidecar_url": 2300
+      },
+      "coverage": {
+        "parsed": 2300
+      },
+      "fetched_vs_modified": {
+        "after": 2300
+      },
+      "fetched_vs_published": {
+        "after": 2300
+      },
+      "historical_content": {
+        "no_evidence": 2283,
+        "suspicious": 17
+      },
+      "historical_review_fields": {
+        "text_intro": 1,
+        "text_preview": 14,
+        "text_verdict": 2
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 13
+      },
+      "historical_structurally_confirmed_fields": {},
+      "html_vs_page_dates/dateModified": {
+        "same": 2300
+      },
+      "html_vs_page_dates/datePublished": {
+        "same": 2300
+      },
+      "metadata_status": {
+        "verified": 2300
+      },
+      "modified_vs_published": {
+        "after": 2300
+      },
+      "normalized_text_sha256": {
+        "same": 2300
+      },
+      "primary_sections_and_sides": {
+        "same": 2300
+      },
+      "reproduction/article_id": {
+        "exact": 2300
+      },
+      "reproduction/author": {
+        "exact": 2300
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 2300
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 2300
+      },
+      "reproduction/pick_result": {
+        "exact": 2300
+      },
+      "reproduction/pick_sets": {
+        "exact": 2300
+      },
+      "reproduction/pick_text": {
+        "exact": 2300
+      },
+      "reproduction/pick_winner": {
+        "exact": 2300
+      },
+      "reproduction/published": {
+        "exact": 2300
+      },
+      "reproduction/side_a": {
+        "exact": 2300
+      },
+      "reproduction/side_b": {
+        "exact": 2300
+      },
+      "reproduction/sport": {
+        "exact": 2300
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 2300
+      },
+      "reproduction/text_intro": {
+        "exact": 2300
+      },
+      "reproduction/text_other": {
+        "exact": 2300
+      },
+      "reproduction/text_preview": {
+        "exact": 2300
+      },
+      "reproduction/text_team_news": {
+        "exact": 2300
+      },
+      "reproduction/text_verdict": {
+        "exact": 2300
+      },
+      "reproduction/title": {
+        "exact": 2300
+      },
+      "reproduction/url": {
+        "exact": 2300
+      },
+      "reproduction/word_count": {
+        "exact": 2300
+      },
+      "reproduction_rows": {
+        "exact": 2300
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 2300,
+        "meta:article:modified_time": 2300,
+        "time:itemprop": 2300
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 2300,
+        "meta:article:published_time": 2300,
+        "time:itemprop": 2300
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 2300
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 2300
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 2300
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 2300
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 2300
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 2300
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 2300
+      },
+      "widget_pages": {
+        "current_match_widget": 2300,
+        "goal_incident_icons": 2167,
+        "half_time_marker": 2300,
+        "historical_form_lists": 2300,
+        "historical_form_lists_with_paragraphs": 2300,
+        "incident_icons": 2297,
+        "terminal_and_two_numeric_team_scores": 2299,
+        "terminal_state": 2299,
+        "two_numeric_team_scores": 2300,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "matched/2526": {
+      "archive_content": {
+        "no_evidence": 2247,
+        "suspicious": 24
+      },
+      "archive_review_fields": {
+        "text_preview": 22,
+        "text_verdict": 2
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 6,
+        "result_language_with_score": 18
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 2271
+      },
+      "canonical": {
+        "exact_sidecar_url": 2271
+      },
+      "coverage": {
+        "parsed": 2271
+      },
+      "fetched_vs_modified": {
+        "after": 2271
+      },
+      "fetched_vs_published": {
+        "after": 2271
+      },
+      "historical_content": {
+        "no_evidence": 2247,
+        "suspicious": 24
+      },
+      "historical_review_fields": {
+        "text_preview": 22,
+        "text_verdict": 2
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 6,
+        "result_language_with_score": 18
+      },
+      "historical_structurally_confirmed_fields": {},
+      "html_vs_page_dates/dateModified": {
+        "same": 2271
+      },
+      "html_vs_page_dates/datePublished": {
+        "same": 2271
+      },
+      "metadata_status": {
+        "unverifiable": 1,
+        "verified": 2270
+      },
+      "modified_vs_published": {
+        "after": 2028,
+        "before": 1,
+        "same": 242
+      },
+      "normalized_text_sha256": {
+        "same": 2271
+      },
+      "primary_sections_and_sides": {
+        "same": 2271
+      },
+      "reproduction/article_id": {
+        "exact": 2271
+      },
+      "reproduction/author": {
+        "exact": 2271
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 2271
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 2271
+      },
+      "reproduction/pick_result": {
+        "exact": 2271
+      },
+      "reproduction/pick_sets": {
+        "exact": 2271
+      },
+      "reproduction/pick_text": {
+        "exact": 2271
+      },
+      "reproduction/pick_winner": {
+        "exact": 2271
+      },
+      "reproduction/published": {
+        "exact": 2271
+      },
+      "reproduction/side_a": {
+        "exact": 2271
+      },
+      "reproduction/side_b": {
+        "exact": 2271
+      },
+      "reproduction/sport": {
+        "exact": 2271
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 2271
+      },
+      "reproduction/text_intro": {
+        "exact": 2271
+      },
+      "reproduction/text_other": {
+        "exact": 2271
+      },
+      "reproduction/text_preview": {
+        "exact": 2271
+      },
+      "reproduction/text_team_news": {
+        "exact": 2271
+      },
+      "reproduction/text_verdict": {
+        "exact": 2271
+      },
+      "reproduction/title": {
+        "exact": 2271
+      },
+      "reproduction/url": {
+        "exact": 2271
+      },
+      "reproduction/word_count": {
+        "exact": 2271
+      },
+      "reproduction_rows": {
+        "exact": 2271
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 2271,
+        "meta:article:modified_time": 2271,
+        "time:itemprop": 2029
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 2271,
+        "meta:article:published_time": 2271,
+        "time:itemprop": 2271
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 2271
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 2271
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 2271
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 2271
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 2271
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 2271
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 2271
+      },
+      "widget_pages": {
+        "current_match_widget": 2238,
+        "goal_incident_icons": 2090,
+        "half_time_marker": 2237,
+        "historical_form_lists": 845,
+        "historical_form_lists_with_paragraphs": 1,
+        "incident_icons": 2236,
+        "terminal_and_two_numeric_team_scores": 2237,
+        "terminal_state": 2237,
+        "two_numeric_team_scores": 2238,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "matched/2627": {
+      "archive_content": {
+        "no_evidence": 671,
+        "suspicious": 5
+      },
+      "archive_review_fields": {
+        "text_preview": 3,
+        "text_verdict": 2
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 2,
+        "result_language_with_score": 3
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 676
+      },
+      "canonical": {
+        "exact_sidecar_url": 676
+      },
+      "coverage": {
+        "parsed": 676
+      },
+      "fetched_vs_modified": {
+        "after": 676
+      },
+      "fetched_vs_published": {
+        "after": 676
+      },
+      "historical_content": {
+        "no_evidence": 671,
+        "suspicious": 5
+      },
+      "historical_review_fields": {
+        "text_preview": 3,
+        "text_verdict": 2
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 2,
+        "result_language_with_score": 3
+      },
+      "historical_structurally_confirmed_fields": {},
+      "html_vs_page_dates/dateModified": {
+        "same": 676
+      },
+      "html_vs_page_dates/datePublished": {
+        "same": 676
+      },
+      "metadata_status": {
+        "verified": 676
+      },
+      "modified_vs_published": {
+        "after": 492,
+        "same": 184
+      },
+      "normalized_text_sha256": {
+        "same": 676
+      },
+      "primary_sections_and_sides": {
+        "same": 676
+      },
+      "reproduction/article_id": {
+        "exact": 676
+      },
+      "reproduction/author": {
+        "exact": 676
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 676
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 676
+      },
+      "reproduction/pick_result": {
+        "exact": 676
+      },
+      "reproduction/pick_sets": {
+        "exact": 676
+      },
+      "reproduction/pick_text": {
+        "exact": 676
+      },
+      "reproduction/pick_winner": {
+        "exact": 676
+      },
+      "reproduction/published": {
+        "exact": 676
+      },
+      "reproduction/side_a": {
+        "exact": 676
+      },
+      "reproduction/side_b": {
+        "exact": 676
+      },
+      "reproduction/sport": {
+        "exact": 676
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 676
+      },
+      "reproduction/text_intro": {
+        "exact": 676
+      },
+      "reproduction/text_other": {
+        "exact": 676
+      },
+      "reproduction/text_preview": {
+        "exact": 676
+      },
+      "reproduction/text_team_news": {
+        "exact": 676
+      },
+      "reproduction/text_verdict": {
+        "exact": 676
+      },
+      "reproduction/title": {
+        "exact": 676
+      },
+      "reproduction/url": {
+        "exact": 676
+      },
+      "reproduction/word_count": {
+        "exact": 676
+      },
+      "reproduction_rows": {
+        "exact": 676
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 676,
+        "meta:article:modified_time": 676,
+        "time:itemprop": 492
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 676,
+        "meta:article:published_time": 676,
+        "time:itemprop": 676
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 676
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 676
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 676
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 676
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 676
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 676
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 676
+      },
+      "widget_pages": {
+        "current_match_widget": 675,
+        "goal_incident_icons": 632,
+        "half_time_marker": 675,
+        "historical_form_lists": 651,
+        "historical_form_lists_with_paragraphs": 0,
+        "incident_icons": 674,
+        "terminal_and_two_numeric_team_scores": 675,
+        "terminal_state": 675,
+        "two_numeric_team_scores": 675,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "tennis": {
+      "canonical": {
+        "exact_sidecar_url": 974
+      },
+      "coverage": {
+        "parsed": 974
+      },
+      "derived_pick_discrepancy": {
+        "unchanged_verdict": 7
+      },
+      "derived_side_discrepancy": {
+        "unchanged_title_and_url": 62
+      },
+      "normalized_text_sha256": {
+        "same": 974
+      },
+      "primary_sections_and_sides": {
+        "different": 62,
+        "same": 912
+      },
+      "reproduction/article_id": {
+        "exact": 974
+      },
+      "reproduction/author": {
+        "exact": 974
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 974
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 974
+      },
+      "reproduction/pick_result": {
+        "exact": 974
+      },
+      "reproduction/pick_sets": {
+        "added": 7,
+        "exact": 967
+      },
+      "reproduction/pick_text": {
+        "exact": 974
+      },
+      "reproduction/pick_winner": {
+        "added": 7,
+        "exact": 967
+      },
+      "reproduction/published": {
+        "exact": 974
+      },
+      "reproduction/side_a": {
+        "added": 55,
+        "changed": 6,
+        "exact": 913
+      },
+      "reproduction/side_b": {
+        "added": 55,
+        "changed": 7,
+        "exact": 912
+      },
+      "reproduction/sport": {
+        "exact": 974
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 974
+      },
+      "reproduction/text_intro": {
+        "exact": 974
+      },
+      "reproduction/text_other": {
+        "exact": 974
+      },
+      "reproduction/text_preview": {
+        "exact": 974
+      },
+      "reproduction/text_team_news": {
+        "exact": 974
+      },
+      "reproduction/text_verdict": {
+        "exact": 974
+      },
+      "reproduction/title": {
+        "exact": 974
+      },
+      "reproduction/url": {
+        "exact": 974
+      },
+      "reproduction/word_count": {
+        "exact": 974
+      },
+      "reproduction_rows": {
+        "different": 69,
+        "exact": 905
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 974,
+        "meta:article:modified_time": 974,
+        "time:itemprop": 830
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 974,
+        "meta:article:published_time": 974,
+        "time:itemprop": 974
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 974
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 974
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 974
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 974
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 974
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 974
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 974
+      },
+      "widget_pages": {
+        "current_match_widget": 33,
+        "goal_incident_icons": 30,
+        "half_time_marker": 33,
+        "historical_form_lists": 2,
+        "historical_form_lists_with_paragraphs": 0,
+        "incident_icons": 33,
+        "terminal_and_two_numeric_team_scores": 33,
+        "terminal_state": 33,
+        "two_numeric_team_scores": 33,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    }
+  },
+  "assumptions": {
+    "availability": "The November 2026 scrape records a later snapshot. Historical article versions and exact odds times are unavailable.",
+    "closing_cutoff": "Scheduled kickoff proxy. Date-only match times retain a full-day uncertainty interval.",
+    "content": "Automated observations are outcome-blind. Historical experimental text is assessed separately from the archive. Only direct result-panel evidence in a historical primary section qualifies for automatic frozen-input confirmation. Verdict evidence requires tracing into the matched numerical pick. Review flags stay unknown.",
+    "coverage": "Feature eligibility reproduces the frozen evaluation input loading without inspecting holdout outcomes. Any missing or invalid outcome would be handled only in a later authorized evaluation.",
+    "early_cutoff": "Tuesday or Friday at 15:00 Europe/London using frozen fixture scheduling.",
+    "potential_modification": "A verified, unflagged modification marker strictly after the market cutoff is a screening proxy. The marker does not demonstrate a substantive edit or establish the historical version.",
+    "resaves": "Supplied site-wide markers stay separate. Known UTC resave days are cross-checked with HTML; indeterminate edit timing stays unknown and resave alone never triggers policy B or C.",
+    "timestamp_order": "Strict nonoverlapping intervals at recorded resolution. Same or overlapping cutoff is uncertain.",
+    "verification": "Resolvable original HTML metadata, explicit offset, agreement with the UTC sidecar and fixture publication when present, and a successful manifest fetch. Verification concerns recorded metadata only."
+  },
+  "attribution_review": {
+    "expected_192_rows": true,
+    "invalid_nonempty_labels": 0,
+    "labeled_by_proposed_class": {},
+    "proposals": {
+      "away": 48,
+      "both": 37,
+      "home": 48,
+      "neither": 59
+    },
+    "recognized_human_labels": 0,
+    "sample_rows": 192,
+    "sample_sha256": "cb13a29d6bedf27a8e5192b6f609dadba27ce41b593a2d07dfafa7fd2cf6a56c",
+    "sampling": "Deterministic stratification by proposal, season and flagged cases from an earlier sample. Metrics are conditional on this reviewed subset and do not estimate population agreement.",
+    "source_identities_verified": true,
+    "status": "unlabeled"
+  },
+  "audit_flag_counts_by_market": {
+    "closing": {
+      "confirmed_outcome_information_contamination": {
+        "no": 12191,
+        "unknown": 112
+      },
+      "metadata_status": {
+        "unverifiable": 1,
+        "verified": 12302
+      },
+      "potential_post_prediction_content_modification": {
+        "no": 2072,
+        "unknown": 9749,
+        "yes": 482
+      },
+      "timestamp_conflict": {
+        "no": 12302,
+        "yes": 1
+      }
+    },
+    "early": {
+      "confirmed_outcome_information_contamination": {
+        "no": 12191,
+        "unknown": 112
+      },
+      "metadata_status": {
+        "unverifiable": 1,
+        "verified": 12302
+      },
+      "potential_post_prediction_content_modification": {
+        "no": 1296,
+        "unknown": 9772,
+        "yes": 1235
+      },
+      "timestamp_conflict": {
+        "no": 12302,
+        "yes": 1
+      }
+    }
+  },
+  "audit_records": 24606,
+  "audit_sha256": "8e3cfd75e56dda49f5322e423536573b1c4e8e00f63bc20aa7b7c40c22e8778d",
+  "cohorts": {
+    "closing/2122": {
+      "categories": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "R": 2376
+      },
+      "category_patterns": {
+        "R": 2376
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 2343,
+        "unknown": 33
+      },
+      "fixtures": 2376,
+      "matched_content": {
+        "no_evidence": 2340,
+        "suspicious": 36
+      },
+      "metadata_status": {
+        "verified": 2376
+      },
+      "modified_vs_cutoff": {
+        "after": 2376
+      },
+      "modified_vs_kickoff": {
+        "after": 2376
+      },
+      "potential_post_prediction_content_modification": {
+        "unknown": 2376
+      },
+      "proposed_remaining": {
+        "A": 2376,
+        "A_and_B": 2376,
+        "A_and_B_and_C": 2376,
+        "A_and_C": 2376
+      },
+      "published_vs_cutoff": {
+        "before": 2376
+      },
+      "site_wide_resave": {
+        "true": 2376
+      },
+      "timestamp_conflict": {
+        "no": 2376
+      },
+      "version_status": {
+        "site_wide_resave": 2376
+      }
+    },
+    "closing/2223": {
+      "categories": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "R": 2376
+      },
+      "category_patterns": {
+        "R": 2376
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 2351,
+        "unknown": 25
+      },
+      "fixtures": 2376,
+      "matched_content": {
+        "no_evidence": 2349,
+        "suspicious": 27
+      },
+      "metadata_status": {
+        "verified": 2376
+      },
+      "modified_vs_cutoff": {
+        "after": 2376
+      },
+      "modified_vs_kickoff": {
+        "after": 2376
+      },
+      "potential_post_prediction_content_modification": {
+        "unknown": 2376
+      },
+      "proposed_remaining": {
+        "A": 2376,
+        "A_and_B": 2376,
+        "A_and_B_and_C": 2376,
+        "A_and_C": 2376
+      },
+      "published_vs_cutoff": {
+        "before": 2376
+      },
+      "site_wide_resave": {
+        "true": 2376
+      },
+      "timestamp_conflict": {
+        "no": 2376
+      },
+      "version_status": {
+        "site_wide_resave": 2376
+      }
+    },
+    "closing/2324": {
+      "categories": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "R": 2303
+      },
+      "category_patterns": {
+        "R": 2303
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 2288,
+        "unknown": 15
+      },
+      "fixtures": 2303,
+      "matched_content": {
+        "no_evidence": 2284,
+        "suspicious": 19
+      },
+      "metadata_status": {
+        "verified": 2303
+      },
+      "modified_vs_cutoff": {
+        "after": 2303
+      },
+      "modified_vs_kickoff": {
+        "after": 2303
+      },
+      "potential_post_prediction_content_modification": {
+        "unknown": 2303
+      },
+      "proposed_remaining": {
+        "A": 2303,
+        "A_and_B": 2303,
+        "A_and_B_and_C": 2303,
+        "A_and_C": 2303
+      },
+      "published_vs_cutoff": {
+        "before": 2303
+      },
+      "site_wide_resave": {
+        "true": 2303
+      },
+      "timestamp_conflict": {
+        "no": 2303
+      },
+      "version_status": {
+        "site_wide_resave": 2303
+      }
+    },
+    "closing/2425": {
+      "categories": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "R": 2300
+      },
+      "category_patterns": {
+        "R": 2300
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 2286,
+        "unknown": 14
+      },
+      "fixtures": 2300,
+      "matched_content": {
+        "no_evidence": 2283,
+        "suspicious": 17
+      },
+      "metadata_status": {
+        "verified": 2300
+      },
+      "modified_vs_cutoff": {
+        "after": 2300
+      },
+      "modified_vs_kickoff": {
+        "after": 2300
+      },
+      "potential_post_prediction_content_modification": {
+        "unknown": 2300
+      },
+      "proposed_remaining": {
+        "A": 2300,
+        "A_and_B": 2300,
+        "A_and_B_and_C": 2300,
+        "A_and_C": 2300
+      },
+      "published_vs_cutoff": {
+        "before": 2300
+      },
+      "site_wide_resave": {
+        "true": 2300
+      },
+      "timestamp_conflict": {
+        "no": 2300
+      },
+      "version_status": {
+        "site_wide_resave": 2300
+      }
+    },
+    "closing/2526": {
+      "categories": {
+        "A": 0,
+        "B": 342,
+        "C": 1,
+        "R": 392
+      },
+      "category_patterns": {
+        "B": 342,
+        "C": 1,
+        "R": 392,
+        "none": 1536
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 2249,
+        "unknown": 22
+      },
+      "fixtures": 2271,
+      "matched_content": {
+        "no_evidence": 2247,
+        "suspicious": 24
+      },
+      "metadata_status": {
+        "unverifiable": 1,
+        "verified": 2270
+      },
+      "modified_vs_cutoff": {
+        "after": 734,
+        "before": 1537
+      },
+      "modified_vs_kickoff": {
+        "after": 734,
+        "before": 1537
+      },
+      "potential_post_prediction_content_modification": {
+        "no": 1536,
+        "unknown": 393,
+        "yes": 342
+      },
+      "proposed_remaining": {
+        "A": 2271,
+        "A_and_B": 1929,
+        "A_and_B_and_C": 1928,
+        "A_and_C": 2270
+      },
+      "published_vs_cutoff": {
+        "before": 2271
+      },
+      "site_wide_resave": {
+        "false": 1879,
+        "true": 392
+      },
+      "timestamp_conflict": {
+        "no": 2270,
+        "yes": 1
+      },
+      "version_status": {
+        "missing_or_conflicting_metadata": 1,
+        "reported_modified_after_kickoff": 342,
+        "reported_modified_before_cutoff": 1536,
+        "site_wide_resave": 392
+      }
+    },
+    "closing/2627": {
+      "categories": {
+        "A": 0,
+        "B": 140,
+        "C": 0,
+        "R": 0
+      },
+      "category_patterns": {
+        "B": 140,
+        "none": 536
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 673,
+        "unknown": 3
+      },
+      "fixtures": 676,
+      "matched_content": {
+        "no_evidence": 671,
+        "suspicious": 5
+      },
+      "metadata_status": {
+        "verified": 676
+      },
+      "modified_vs_cutoff": {
+        "after": 140,
+        "before": 536
+      },
+      "modified_vs_kickoff": {
+        "after": 140,
+        "before": 536
+      },
+      "potential_post_prediction_content_modification": {
+        "no": 536,
+        "yes": 140
+      },
+      "proposed_remaining": {
+        "A": 676,
+        "A_and_B": 536,
+        "A_and_B_and_C": 536,
+        "A_and_C": 676
+      },
+      "published_vs_cutoff": {
+        "before": 676
+      },
+      "site_wide_resave": {
+        "false": 676
+      },
+      "timestamp_conflict": {
+        "no": 676
+      },
+      "version_status": {
+        "reported_modified_after_kickoff": 140,
+        "reported_modified_before_cutoff": 536
+      }
+    },
+    "early/2122": {
+      "categories": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "R": 1880
+      },
+      "category_patterns": {
+        "R": 1880
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 1861,
+        "unknown": 19
+      },
+      "fixtures": 1880,
+      "matched_content": {
+        "no_evidence": 1858,
+        "suspicious": 22
+      },
+      "metadata_status": {
+        "verified": 1880
+      },
+      "modified_vs_cutoff": {
+        "after": 1880
+      },
+      "modified_vs_kickoff": {
+        "after": 1880
+      },
+      "potential_post_prediction_content_modification": {
+        "unknown": 1880
+      },
+      "proposed_remaining": {
+        "A": 1880,
+        "A_and_B": 1880,
+        "A_and_B_and_C": 1880,
+        "A_and_C": 1880
+      },
+      "published_vs_cutoff": {
+        "before": 1880
+      },
+      "site_wide_resave": {
+        "true": 1880
+      },
+      "timestamp_conflict": {
+        "no": 1880
+      },
+      "version_status": {
+        "site_wide_resave": 1880
+      }
+    },
+    "early/2223": {
+      "categories": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "R": 1868
+      },
+      "category_patterns": {
+        "R": 1868
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 1849,
+        "unknown": 19
+      },
+      "fixtures": 1868,
+      "matched_content": {
+        "no_evidence": 1847,
+        "suspicious": 21
+      },
+      "metadata_status": {
+        "verified": 1868
+      },
+      "modified_vs_cutoff": {
+        "after": 1868
+      },
+      "modified_vs_kickoff": {
+        "after": 1868
+      },
+      "potential_post_prediction_content_modification": {
+        "unknown": 1868
+      },
+      "proposed_remaining": {
+        "A": 1868,
+        "A_and_B": 1868,
+        "A_and_B_and_C": 1868,
+        "A_and_C": 1868
+      },
+      "published_vs_cutoff": {
+        "before": 1868
+      },
+      "site_wide_resave": {
+        "true": 1868
+      },
+      "timestamp_conflict": {
+        "no": 1868
+      },
+      "version_status": {
+        "site_wide_resave": 1868
+      }
+    },
+    "early/2324": {
+      "categories": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "R": 1792
+      },
+      "category_patterns": {
+        "R": 1792
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 1778,
+        "unknown": 14
+      },
+      "fixtures": 1792,
+      "matched_content": {
+        "no_evidence": 1775,
+        "suspicious": 17
+      },
+      "metadata_status": {
+        "verified": 1792
+      },
+      "modified_vs_cutoff": {
+        "after": 1792
+      },
+      "modified_vs_kickoff": {
+        "after": 1792
+      },
+      "potential_post_prediction_content_modification": {
+        "unknown": 1792
+      },
+      "proposed_remaining": {
+        "A": 1792,
+        "A_and_B": 1792,
+        "A_and_B_and_C": 1792,
+        "A_and_C": 1792
+      },
+      "published_vs_cutoff": {
+        "before": 1792
+      },
+      "site_wide_resave": {
+        "true": 1792
+      },
+      "timestamp_conflict": {
+        "no": 1792
+      },
+      "version_status": {
+        "site_wide_resave": 1792
+      }
+    },
+    "early/2425": {
+      "categories": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "R": 1824
+      },
+      "category_patterns": {
+        "R": 1824
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 1810,
+        "unknown": 14
+      },
+      "fixtures": 1824,
+      "matched_content": {
+        "no_evidence": 1808,
+        "suspicious": 16
+      },
+      "metadata_status": {
+        "verified": 1824
+      },
+      "modified_vs_cutoff": {
+        "after": 1824
+      },
+      "modified_vs_kickoff": {
+        "after": 1824
+      },
+      "potential_post_prediction_content_modification": {
+        "unknown": 1824
+      },
+      "proposed_remaining": {
+        "A": 1824,
+        "A_and_B": 1824,
+        "A_and_B_and_C": 1824,
+        "A_and_C": 1824
+      },
+      "published_vs_cutoff": {
+        "before": 1824
+      },
+      "site_wide_resave": {
+        "true": 1824
+      },
+      "timestamp_conflict": {
+        "no": 1824
+      },
+      "version_status": {
+        "site_wide_resave": 1824
+      }
+    },
+    "early/2526": {
+      "categories": {
+        "A": 0,
+        "B": 541,
+        "C": 1,
+        "R": 321
+      },
+      "category_patterns": {
+        "B": 541,
+        "C": 1,
+        "R": 321,
+        "none": 921
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 1767,
+        "unknown": 17
+      },
+      "fixtures": 1784,
+      "matched_content": {
+        "no_evidence": 1765,
+        "suspicious": 19
+      },
+      "metadata_status": {
+        "unverifiable": 1,
+        "verified": 1783
+      },
+      "modified_vs_cutoff": {
+        "after": 862,
+        "before": 921,
+        "same": 1
+      },
+      "modified_vs_kickoff": {
+        "after": 583,
+        "before": 1201
+      },
+      "potential_post_prediction_content_modification": {
+        "no": 920,
+        "unknown": 323,
+        "yes": 541
+      },
+      "proposed_remaining": {
+        "A": 1784,
+        "A_and_B": 1243,
+        "A_and_B_and_C": 1242,
+        "A_and_C": 1783
+      },
+      "published_vs_cutoff": {
+        "before": 1784
+      },
+      "site_wide_resave": {
+        "false": 1463,
+        "true": 321
+      },
+      "timestamp_conflict": {
+        "no": 1783,
+        "yes": 1
+      },
+      "version_status": {
+        "missing_or_conflicting_metadata": 1,
+        "modification_at_or_uncertain_at_boundary": 1,
+        "reported_modified_after_early_before_kickoff": 279,
+        "reported_modified_after_kickoff": 262,
+        "reported_modified_before_cutoff": 920,
+        "site_wide_resave": 321
+      }
+    },
+    "early/2627": {
+      "categories": {
+        "A": 0,
+        "B": 173,
+        "C": 0,
+        "R": 0
+      },
+      "category_patterns": {
+        "B": 173,
+        "none": 375
+      },
+      "confirmed_outcome_information_contamination": {
+        "no": 546,
+        "unknown": 2
+      },
+      "fixtures": 548,
+      "matched_content": {
+        "no_evidence": 546,
+        "suspicious": 2
+      },
+      "metadata_status": {
+        "verified": 548
+      },
+      "modified_vs_cutoff": {
+        "after": 173,
+        "before": 375
+      },
+      "modified_vs_kickoff": {
+        "after": 112,
+        "before": 436
+      },
+      "potential_post_prediction_content_modification": {
+        "no": 375,
+        "yes": 173
+      },
+      "proposed_remaining": {
+        "A": 548,
+        "A_and_B": 375,
+        "A_and_B_and_C": 375,
+        "A_and_C": 548
+      },
+      "published_vs_cutoff": {
+        "before": 548
+      },
+      "site_wide_resave": {
+        "false": 548
+      },
+      "timestamp_conflict": {
+        "no": 548
+      },
+      "version_status": {
+        "reported_modified_after_early_before_kickoff": 61,
+        "reported_modified_after_kickoff": 112,
+        "reported_modified_before_cutoff": 375
+      }
+    }
+  },
+  "content_review_queue_articles": 331,
+  "denis_matched_holdouts": {
+    "all_after": 874,
+    "all_before": 2073,
+    "non_resave_after": 482,
+    "non_resave_before": 2073,
+    "site_wide_resave": 392,
+    "total": 2947
+  },
+  "eligible_audit_coverage": {
+    "closing/2122": {
+      "eligible": 2376,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    },
+    "closing/2223": {
+      "eligible": 2376,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    },
+    "closing/2324": {
+      "eligible": 2303,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    },
+    "closing/2425": {
+      "eligible": 2300,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    },
+    "closing/2526": {
+      "eligible": 2271,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    },
+    "closing/2627": {
+      "eligible": 676,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    },
+    "early/2122": {
+      "eligible": 1880,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    },
+    "early/2223": {
+      "eligible": 1868,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    },
+    "early/2324": {
+      "eligible": 1792,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    },
+    "early/2425": {
+      "eligible": 1824,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    },
+    "early/2526": {
+      "eligible": 1784,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    },
+    "early/2627": {
+      "eligible": 548,
+      "eligible_without_processed_evidence": 0,
+      "rows_missing_from_table": 0
+    }
+  },
+  "eligible_content_and_reproduction": {
+    "closing/2122": {
+      "archive_content": {
+        "no_evidence": 2340,
+        "suspicious": 36
+      },
+      "archive_review_fields": {
+        "text_preview": 33,
+        "text_verdict": 3
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 9,
+        "result_language_with_score": 27
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 2376
+      },
+      "canonical": {
+        "exact_sidecar_url": 2376
+      },
+      "coverage": {
+        "parsed": 2376
+      },
+      "historical_content": {
+        "no_evidence": 2340,
+        "suspicious": 36
+      },
+      "historical_review_fields": {
+        "text_preview": 33,
+        "text_verdict": 3
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 9,
+        "result_language_with_score": 27
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 2376
+      },
+      "primary_sections_and_sides": {
+        "same": 2376
+      },
+      "reproduction/article_id": {
+        "exact": 2376
+      },
+      "reproduction/author": {
+        "exact": 2376
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 2376
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 2376
+      },
+      "reproduction/pick_result": {
+        "exact": 2376
+      },
+      "reproduction/pick_sets": {
+        "exact": 2376
+      },
+      "reproduction/pick_text": {
+        "exact": 2376
+      },
+      "reproduction/pick_winner": {
+        "exact": 2376
+      },
+      "reproduction/published": {
+        "exact": 2376
+      },
+      "reproduction/side_a": {
+        "exact": 2376
+      },
+      "reproduction/side_b": {
+        "exact": 2376
+      },
+      "reproduction/sport": {
+        "exact": 2376
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 2376
+      },
+      "reproduction/text_intro": {
+        "exact": 2376
+      },
+      "reproduction/text_other": {
+        "exact": 2376
+      },
+      "reproduction/text_preview": {
+        "exact": 2376
+      },
+      "reproduction/text_team_news": {
+        "exact": 2376
+      },
+      "reproduction/text_verdict": {
+        "exact": 2376
+      },
+      "reproduction/title": {
+        "exact": 2376
+      },
+      "reproduction/url": {
+        "exact": 2376
+      },
+      "reproduction/word_count": {
+        "exact": 2376
+      },
+      "reproduction_rows": {
+        "exact": 2376
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 2376,
+        "meta:article:modified_time": 2376,
+        "time:itemprop": 2376
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 2376,
+        "meta:article:published_time": 2376,
+        "time:itemprop": 2376
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 2376
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 2376
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 2376
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 2376
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 2376
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 2376
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 2376
+      },
+      "widget_pages": {
+        "current_match_widget": 2376,
+        "goal_incident_icons": 2204,
+        "half_time_marker": 2376,
+        "historical_form_lists": 2371,
+        "historical_form_lists_with_paragraphs": 2371,
+        "incident_icons": 2371,
+        "terminal_and_two_numeric_team_scores": 2375,
+        "terminal_state": 2375,
+        "two_numeric_team_scores": 2376,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "closing/2223": {
+      "archive_content": {
+        "no_evidence": 2349,
+        "suspicious": 27
+      },
+      "archive_review_fields": {
+        "text_intro": 1,
+        "text_preview": 25,
+        "text_verdict": 1
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 5,
+        "result_language_with_score": 22
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 2376
+      },
+      "canonical": {
+        "exact_sidecar_url": 2376
+      },
+      "coverage": {
+        "parsed": 2376
+      },
+      "derived_pick_discrepancy": {
+        "unchanged_verdict": 1
+      },
+      "historical_content": {
+        "no_evidence": 2349,
+        "suspicious": 27
+      },
+      "historical_review_fields": {
+        "text_intro": 1,
+        "text_preview": 25,
+        "text_verdict": 1
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 5,
+        "result_language_with_score": 22
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 2376
+      },
+      "primary_sections_and_sides": {
+        "same": 2376
+      },
+      "reproduction/article_id": {
+        "exact": 2376
+      },
+      "reproduction/author": {
+        "exact": 2376
+      },
+      "reproduction/pick_away_goals": {
+        "added": 1,
+        "exact": 2375
+      },
+      "reproduction/pick_home_goals": {
+        "added": 1,
+        "exact": 2375
+      },
+      "reproduction/pick_result": {
+        "added": 1,
+        "exact": 2375
+      },
+      "reproduction/pick_sets": {
+        "exact": 2376
+      },
+      "reproduction/pick_text": {
+        "exact": 2376
+      },
+      "reproduction/pick_winner": {
+        "exact": 2376
+      },
+      "reproduction/published": {
+        "exact": 2376
+      },
+      "reproduction/side_a": {
+        "exact": 2376
+      },
+      "reproduction/side_b": {
+        "exact": 2376
+      },
+      "reproduction/sport": {
+        "exact": 2376
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 2376
+      },
+      "reproduction/text_intro": {
+        "exact": 2376
+      },
+      "reproduction/text_other": {
+        "exact": 2376
+      },
+      "reproduction/text_preview": {
+        "exact": 2376
+      },
+      "reproduction/text_team_news": {
+        "exact": 2376
+      },
+      "reproduction/text_verdict": {
+        "exact": 2376
+      },
+      "reproduction/title": {
+        "exact": 2376
+      },
+      "reproduction/url": {
+        "exact": 2376
+      },
+      "reproduction/word_count": {
+        "exact": 2376
+      },
+      "reproduction_rows": {
+        "different": 1,
+        "exact": 2375
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 2376,
+        "meta:article:modified_time": 2376,
+        "time:itemprop": 2376
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 2376,
+        "meta:article:published_time": 2376,
+        "time:itemprop": 2376
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 2376
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 2376
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 2376
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 2376
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 2376
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 2376
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 2376
+      },
+      "widget_pages": {
+        "current_match_widget": 2376,
+        "goal_incident_icons": 2219,
+        "half_time_marker": 2376,
+        "historical_form_lists": 2373,
+        "historical_form_lists_with_paragraphs": 2373,
+        "incident_icons": 2243,
+        "terminal_and_two_numeric_team_scores": 2376,
+        "terminal_state": 2376,
+        "two_numeric_team_scores": 2376,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "closing/2324": {
+      "archive_content": {
+        "no_evidence": 2284,
+        "suspicious": 19
+      },
+      "archive_review_fields": {
+        "text_intro": 1,
+        "text_preview": 15,
+        "text_verdict": 3
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 15
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 2303
+      },
+      "canonical": {
+        "exact_sidecar_url": 2303
+      },
+      "coverage": {
+        "parsed": 2303
+      },
+      "historical_content": {
+        "no_evidence": 2284,
+        "suspicious": 19
+      },
+      "historical_review_fields": {
+        "text_intro": 1,
+        "text_preview": 15,
+        "text_verdict": 3
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 15
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 2303
+      },
+      "primary_sections_and_sides": {
+        "same": 2303
+      },
+      "reproduction/article_id": {
+        "exact": 2303
+      },
+      "reproduction/author": {
+        "exact": 2303
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 2303
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 2303
+      },
+      "reproduction/pick_result": {
+        "exact": 2303
+      },
+      "reproduction/pick_sets": {
+        "exact": 2303
+      },
+      "reproduction/pick_text": {
+        "exact": 2303
+      },
+      "reproduction/pick_winner": {
+        "exact": 2303
+      },
+      "reproduction/published": {
+        "exact": 2303
+      },
+      "reproduction/side_a": {
+        "exact": 2303
+      },
+      "reproduction/side_b": {
+        "exact": 2303
+      },
+      "reproduction/sport": {
+        "exact": 2303
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 2303
+      },
+      "reproduction/text_intro": {
+        "exact": 2303
+      },
+      "reproduction/text_other": {
+        "exact": 2303
+      },
+      "reproduction/text_preview": {
+        "exact": 2303
+      },
+      "reproduction/text_team_news": {
+        "exact": 2303
+      },
+      "reproduction/text_verdict": {
+        "exact": 2303
+      },
+      "reproduction/title": {
+        "exact": 2303
+      },
+      "reproduction/url": {
+        "exact": 2303
+      },
+      "reproduction/word_count": {
+        "exact": 2303
+      },
+      "reproduction_rows": {
+        "exact": 2303
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 2303,
+        "meta:article:modified_time": 2303,
+        "time:itemprop": 2303
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 2303,
+        "meta:article:published_time": 2303,
+        "time:itemprop": 2303
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 2303
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 2303
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 2303
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 2303
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 2303
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 2303
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 2303
+      },
+      "widget_pages": {
+        "current_match_widget": 2303,
+        "goal_incident_icons": 2173,
+        "half_time_marker": 2303,
+        "historical_form_lists": 2301,
+        "historical_form_lists_with_paragraphs": 2301,
+        "incident_icons": 2299,
+        "terminal_and_two_numeric_team_scores": 2303,
+        "terminal_state": 2303,
+        "two_numeric_team_scores": 2303,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "closing/2425": {
+      "archive_content": {
+        "no_evidence": 2283,
+        "suspicious": 17
+      },
+      "archive_review_fields": {
+        "text_intro": 1,
+        "text_preview": 14,
+        "text_verdict": 2
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 13
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 2300
+      },
+      "canonical": {
+        "exact_sidecar_url": 2300
+      },
+      "coverage": {
+        "parsed": 2300
+      },
+      "historical_content": {
+        "no_evidence": 2283,
+        "suspicious": 17
+      },
+      "historical_review_fields": {
+        "text_intro": 1,
+        "text_preview": 14,
+        "text_verdict": 2
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 13
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 2300
+      },
+      "primary_sections_and_sides": {
+        "same": 2300
+      },
+      "reproduction/article_id": {
+        "exact": 2300
+      },
+      "reproduction/author": {
+        "exact": 2300
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 2300
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 2300
+      },
+      "reproduction/pick_result": {
+        "exact": 2300
+      },
+      "reproduction/pick_sets": {
+        "exact": 2300
+      },
+      "reproduction/pick_text": {
+        "exact": 2300
+      },
+      "reproduction/pick_winner": {
+        "exact": 2300
+      },
+      "reproduction/published": {
+        "exact": 2300
+      },
+      "reproduction/side_a": {
+        "exact": 2300
+      },
+      "reproduction/side_b": {
+        "exact": 2300
+      },
+      "reproduction/sport": {
+        "exact": 2300
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 2300
+      },
+      "reproduction/text_intro": {
+        "exact": 2300
+      },
+      "reproduction/text_other": {
+        "exact": 2300
+      },
+      "reproduction/text_preview": {
+        "exact": 2300
+      },
+      "reproduction/text_team_news": {
+        "exact": 2300
+      },
+      "reproduction/text_verdict": {
+        "exact": 2300
+      },
+      "reproduction/title": {
+        "exact": 2300
+      },
+      "reproduction/url": {
+        "exact": 2300
+      },
+      "reproduction/word_count": {
+        "exact": 2300
+      },
+      "reproduction_rows": {
+        "exact": 2300
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 2300,
+        "meta:article:modified_time": 2300,
+        "time:itemprop": 2300
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 2300,
+        "meta:article:published_time": 2300,
+        "time:itemprop": 2300
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 2300
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 2300
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 2300
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 2300
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 2300
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 2300
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 2300
+      },
+      "widget_pages": {
+        "current_match_widget": 2300,
+        "goal_incident_icons": 2167,
+        "half_time_marker": 2300,
+        "historical_form_lists": 2300,
+        "historical_form_lists_with_paragraphs": 2300,
+        "incident_icons": 2297,
+        "terminal_and_two_numeric_team_scores": 2299,
+        "terminal_state": 2299,
+        "two_numeric_team_scores": 2300,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "closing/2526": {
+      "archive_content": {
+        "no_evidence": 2247,
+        "suspicious": 24
+      },
+      "archive_review_fields": {
+        "text_preview": 22,
+        "text_verdict": 2
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 6,
+        "result_language_with_score": 18
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 2271
+      },
+      "canonical": {
+        "exact_sidecar_url": 2271
+      },
+      "coverage": {
+        "parsed": 2271
+      },
+      "historical_content": {
+        "no_evidence": 2247,
+        "suspicious": 24
+      },
+      "historical_review_fields": {
+        "text_preview": 22,
+        "text_verdict": 2
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 6,
+        "result_language_with_score": 18
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 2271
+      },
+      "primary_sections_and_sides": {
+        "same": 2271
+      },
+      "reproduction/article_id": {
+        "exact": 2271
+      },
+      "reproduction/author": {
+        "exact": 2271
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 2271
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 2271
+      },
+      "reproduction/pick_result": {
+        "exact": 2271
+      },
+      "reproduction/pick_sets": {
+        "exact": 2271
+      },
+      "reproduction/pick_text": {
+        "exact": 2271
+      },
+      "reproduction/pick_winner": {
+        "exact": 2271
+      },
+      "reproduction/published": {
+        "exact": 2271
+      },
+      "reproduction/side_a": {
+        "exact": 2271
+      },
+      "reproduction/side_b": {
+        "exact": 2271
+      },
+      "reproduction/sport": {
+        "exact": 2271
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 2271
+      },
+      "reproduction/text_intro": {
+        "exact": 2271
+      },
+      "reproduction/text_other": {
+        "exact": 2271
+      },
+      "reproduction/text_preview": {
+        "exact": 2271
+      },
+      "reproduction/text_team_news": {
+        "exact": 2271
+      },
+      "reproduction/text_verdict": {
+        "exact": 2271
+      },
+      "reproduction/title": {
+        "exact": 2271
+      },
+      "reproduction/url": {
+        "exact": 2271
+      },
+      "reproduction/word_count": {
+        "exact": 2271
+      },
+      "reproduction_rows": {
+        "exact": 2271
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 2271,
+        "meta:article:modified_time": 2271,
+        "time:itemprop": 2029
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 2271,
+        "meta:article:published_time": 2271,
+        "time:itemprop": 2271
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 2271
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 2271
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 2271
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 2271
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 2271
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 2271
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 2271
+      },
+      "widget_pages": {
+        "current_match_widget": 2238,
+        "goal_incident_icons": 2090,
+        "half_time_marker": 2237,
+        "historical_form_lists": 845,
+        "historical_form_lists_with_paragraphs": 1,
+        "incident_icons": 2236,
+        "terminal_and_two_numeric_team_scores": 2237,
+        "terminal_state": 2237,
+        "two_numeric_team_scores": 2238,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "closing/2627": {
+      "archive_content": {
+        "no_evidence": 671,
+        "suspicious": 5
+      },
+      "archive_review_fields": {
+        "text_preview": 3,
+        "text_verdict": 2
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 2,
+        "result_language_with_score": 3
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 676
+      },
+      "canonical": {
+        "exact_sidecar_url": 676
+      },
+      "coverage": {
+        "parsed": 676
+      },
+      "historical_content": {
+        "no_evidence": 671,
+        "suspicious": 5
+      },
+      "historical_review_fields": {
+        "text_preview": 3,
+        "text_verdict": 2
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 2,
+        "result_language_with_score": 3
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 676
+      },
+      "primary_sections_and_sides": {
+        "same": 676
+      },
+      "reproduction/article_id": {
+        "exact": 676
+      },
+      "reproduction/author": {
+        "exact": 676
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 676
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 676
+      },
+      "reproduction/pick_result": {
+        "exact": 676
+      },
+      "reproduction/pick_sets": {
+        "exact": 676
+      },
+      "reproduction/pick_text": {
+        "exact": 676
+      },
+      "reproduction/pick_winner": {
+        "exact": 676
+      },
+      "reproduction/published": {
+        "exact": 676
+      },
+      "reproduction/side_a": {
+        "exact": 676
+      },
+      "reproduction/side_b": {
+        "exact": 676
+      },
+      "reproduction/sport": {
+        "exact": 676
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 676
+      },
+      "reproduction/text_intro": {
+        "exact": 676
+      },
+      "reproduction/text_other": {
+        "exact": 676
+      },
+      "reproduction/text_preview": {
+        "exact": 676
+      },
+      "reproduction/text_team_news": {
+        "exact": 676
+      },
+      "reproduction/text_verdict": {
+        "exact": 676
+      },
+      "reproduction/title": {
+        "exact": 676
+      },
+      "reproduction/url": {
+        "exact": 676
+      },
+      "reproduction/word_count": {
+        "exact": 676
+      },
+      "reproduction_rows": {
+        "exact": 676
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 676,
+        "meta:article:modified_time": 676,
+        "time:itemprop": 492
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 676,
+        "meta:article:published_time": 676,
+        "time:itemprop": 676
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 676
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 676
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 676
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 676
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 676
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 676
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 676
+      },
+      "widget_pages": {
+        "current_match_widget": 675,
+        "goal_incident_icons": 632,
+        "half_time_marker": 675,
+        "historical_form_lists": 651,
+        "historical_form_lists_with_paragraphs": 0,
+        "incident_icons": 674,
+        "terminal_and_two_numeric_team_scores": 675,
+        "terminal_state": 675,
+        "two_numeric_team_scores": 675,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "early/2122": {
+      "archive_content": {
+        "no_evidence": 1858,
+        "suspicious": 22
+      },
+      "archive_review_fields": {
+        "text_preview": 19,
+        "text_verdict": 3
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 7,
+        "result_language_with_score": 15
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 1880
+      },
+      "canonical": {
+        "exact_sidecar_url": 1880
+      },
+      "coverage": {
+        "parsed": 1880
+      },
+      "historical_content": {
+        "no_evidence": 1858,
+        "suspicious": 22
+      },
+      "historical_review_fields": {
+        "text_preview": 19,
+        "text_verdict": 3
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 7,
+        "result_language_with_score": 15
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 1880
+      },
+      "primary_sections_and_sides": {
+        "same": 1880
+      },
+      "reproduction/article_id": {
+        "exact": 1880
+      },
+      "reproduction/author": {
+        "exact": 1880
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 1880
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 1880
+      },
+      "reproduction/pick_result": {
+        "exact": 1880
+      },
+      "reproduction/pick_sets": {
+        "exact": 1880
+      },
+      "reproduction/pick_text": {
+        "exact": 1880
+      },
+      "reproduction/pick_winner": {
+        "exact": 1880
+      },
+      "reproduction/published": {
+        "exact": 1880
+      },
+      "reproduction/side_a": {
+        "exact": 1880
+      },
+      "reproduction/side_b": {
+        "exact": 1880
+      },
+      "reproduction/sport": {
+        "exact": 1880
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 1880
+      },
+      "reproduction/text_intro": {
+        "exact": 1880
+      },
+      "reproduction/text_other": {
+        "exact": 1880
+      },
+      "reproduction/text_preview": {
+        "exact": 1880
+      },
+      "reproduction/text_team_news": {
+        "exact": 1880
+      },
+      "reproduction/text_verdict": {
+        "exact": 1880
+      },
+      "reproduction/title": {
+        "exact": 1880
+      },
+      "reproduction/url": {
+        "exact": 1880
+      },
+      "reproduction/word_count": {
+        "exact": 1880
+      },
+      "reproduction_rows": {
+        "exact": 1880
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 1880,
+        "meta:article:modified_time": 1880,
+        "time:itemprop": 1880
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 1880,
+        "meta:article:published_time": 1880,
+        "time:itemprop": 1880
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 1880
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 1880
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 1880
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 1880
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 1880
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 1880
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 1880
+      },
+      "widget_pages": {
+        "current_match_widget": 1880,
+        "goal_incident_icons": 1744,
+        "half_time_marker": 1880,
+        "historical_form_lists": 1879,
+        "historical_form_lists_with_paragraphs": 1879,
+        "incident_icons": 1876,
+        "terminal_and_two_numeric_team_scores": 1879,
+        "terminal_state": 1879,
+        "two_numeric_team_scores": 1880,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "early/2223": {
+      "archive_content": {
+        "no_evidence": 1847,
+        "suspicious": 21
+      },
+      "archive_review_fields": {
+        "text_intro": 1,
+        "text_preview": 19,
+        "text_verdict": 1
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 17
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 1868
+      },
+      "canonical": {
+        "exact_sidecar_url": 1868
+      },
+      "coverage": {
+        "parsed": 1868
+      },
+      "derived_pick_discrepancy": {
+        "unchanged_verdict": 1
+      },
+      "historical_content": {
+        "no_evidence": 1847,
+        "suspicious": 21
+      },
+      "historical_review_fields": {
+        "text_intro": 1,
+        "text_preview": 19,
+        "text_verdict": 1
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 17
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 1868
+      },
+      "primary_sections_and_sides": {
+        "same": 1868
+      },
+      "reproduction/article_id": {
+        "exact": 1868
+      },
+      "reproduction/author": {
+        "exact": 1868
+      },
+      "reproduction/pick_away_goals": {
+        "added": 1,
+        "exact": 1867
+      },
+      "reproduction/pick_home_goals": {
+        "added": 1,
+        "exact": 1867
+      },
+      "reproduction/pick_result": {
+        "added": 1,
+        "exact": 1867
+      },
+      "reproduction/pick_sets": {
+        "exact": 1868
+      },
+      "reproduction/pick_text": {
+        "exact": 1868
+      },
+      "reproduction/pick_winner": {
+        "exact": 1868
+      },
+      "reproduction/published": {
+        "exact": 1868
+      },
+      "reproduction/side_a": {
+        "exact": 1868
+      },
+      "reproduction/side_b": {
+        "exact": 1868
+      },
+      "reproduction/sport": {
+        "exact": 1868
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 1868
+      },
+      "reproduction/text_intro": {
+        "exact": 1868
+      },
+      "reproduction/text_other": {
+        "exact": 1868
+      },
+      "reproduction/text_preview": {
+        "exact": 1868
+      },
+      "reproduction/text_team_news": {
+        "exact": 1868
+      },
+      "reproduction/text_verdict": {
+        "exact": 1868
+      },
+      "reproduction/title": {
+        "exact": 1868
+      },
+      "reproduction/url": {
+        "exact": 1868
+      },
+      "reproduction/word_count": {
+        "exact": 1868
+      },
+      "reproduction_rows": {
+        "different": 1,
+        "exact": 1867
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 1868,
+        "meta:article:modified_time": 1868,
+        "time:itemprop": 1868
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 1868,
+        "meta:article:published_time": 1868,
+        "time:itemprop": 1868
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 1868
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 1868
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 1868
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 1868
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 1868
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 1868
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 1868
+      },
+      "widget_pages": {
+        "current_match_widget": 1868,
+        "goal_incident_icons": 1758,
+        "half_time_marker": 1868,
+        "historical_form_lists": 1866,
+        "historical_form_lists_with_paragraphs": 1866,
+        "incident_icons": 1777,
+        "terminal_and_two_numeric_team_scores": 1868,
+        "terminal_state": 1868,
+        "two_numeric_team_scores": 1868,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "early/2324": {
+      "archive_content": {
+        "no_evidence": 1775,
+        "suspicious": 17
+      },
+      "archive_review_fields": {
+        "text_intro": 1,
+        "text_preview": 14,
+        "text_verdict": 2
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 3,
+        "result_language_with_score": 14
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 1792
+      },
+      "canonical": {
+        "exact_sidecar_url": 1792
+      },
+      "coverage": {
+        "parsed": 1792
+      },
+      "historical_content": {
+        "no_evidence": 1775,
+        "suspicious": 17
+      },
+      "historical_review_fields": {
+        "text_intro": 1,
+        "text_preview": 14,
+        "text_verdict": 2
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 3,
+        "result_language_with_score": 14
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 1792
+      },
+      "primary_sections_and_sides": {
+        "same": 1792
+      },
+      "reproduction/article_id": {
+        "exact": 1792
+      },
+      "reproduction/author": {
+        "exact": 1792
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 1792
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 1792
+      },
+      "reproduction/pick_result": {
+        "exact": 1792
+      },
+      "reproduction/pick_sets": {
+        "exact": 1792
+      },
+      "reproduction/pick_text": {
+        "exact": 1792
+      },
+      "reproduction/pick_winner": {
+        "exact": 1792
+      },
+      "reproduction/published": {
+        "exact": 1792
+      },
+      "reproduction/side_a": {
+        "exact": 1792
+      },
+      "reproduction/side_b": {
+        "exact": 1792
+      },
+      "reproduction/sport": {
+        "exact": 1792
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 1792
+      },
+      "reproduction/text_intro": {
+        "exact": 1792
+      },
+      "reproduction/text_other": {
+        "exact": 1792
+      },
+      "reproduction/text_preview": {
+        "exact": 1792
+      },
+      "reproduction/text_team_news": {
+        "exact": 1792
+      },
+      "reproduction/text_verdict": {
+        "exact": 1792
+      },
+      "reproduction/title": {
+        "exact": 1792
+      },
+      "reproduction/url": {
+        "exact": 1792
+      },
+      "reproduction/word_count": {
+        "exact": 1792
+      },
+      "reproduction_rows": {
+        "exact": 1792
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 1792,
+        "meta:article:modified_time": 1792,
+        "time:itemprop": 1792
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 1792,
+        "meta:article:published_time": 1792,
+        "time:itemprop": 1792
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 1792
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 1792
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 1792
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 1792
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 1792
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 1792
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 1792
+      },
+      "widget_pages": {
+        "current_match_widget": 1792,
+        "goal_incident_icons": 1692,
+        "half_time_marker": 1792,
+        "historical_form_lists": 1791,
+        "historical_form_lists_with_paragraphs": 1791,
+        "incident_icons": 1789,
+        "terminal_and_two_numeric_team_scores": 1792,
+        "terminal_state": 1792,
+        "two_numeric_team_scores": 1792,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "early/2425": {
+      "archive_content": {
+        "no_evidence": 1808,
+        "suspicious": 16
+      },
+      "archive_review_fields": {
+        "text_preview": 14,
+        "text_verdict": 2
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 12
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 1824
+      },
+      "canonical": {
+        "exact_sidecar_url": 1824
+      },
+      "coverage": {
+        "parsed": 1824
+      },
+      "historical_content": {
+        "no_evidence": 1808,
+        "suspicious": 16
+      },
+      "historical_review_fields": {
+        "text_preview": 14,
+        "text_verdict": 2
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 4,
+        "result_language_with_score": 12
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 1824
+      },
+      "primary_sections_and_sides": {
+        "same": 1824
+      },
+      "reproduction/article_id": {
+        "exact": 1824
+      },
+      "reproduction/author": {
+        "exact": 1824
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 1824
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 1824
+      },
+      "reproduction/pick_result": {
+        "exact": 1824
+      },
+      "reproduction/pick_sets": {
+        "exact": 1824
+      },
+      "reproduction/pick_text": {
+        "exact": 1824
+      },
+      "reproduction/pick_winner": {
+        "exact": 1824
+      },
+      "reproduction/published": {
+        "exact": 1824
+      },
+      "reproduction/side_a": {
+        "exact": 1824
+      },
+      "reproduction/side_b": {
+        "exact": 1824
+      },
+      "reproduction/sport": {
+        "exact": 1824
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 1824
+      },
+      "reproduction/text_intro": {
+        "exact": 1824
+      },
+      "reproduction/text_other": {
+        "exact": 1824
+      },
+      "reproduction/text_preview": {
+        "exact": 1824
+      },
+      "reproduction/text_team_news": {
+        "exact": 1824
+      },
+      "reproduction/text_verdict": {
+        "exact": 1824
+      },
+      "reproduction/title": {
+        "exact": 1824
+      },
+      "reproduction/url": {
+        "exact": 1824
+      },
+      "reproduction/word_count": {
+        "exact": 1824
+      },
+      "reproduction_rows": {
+        "exact": 1824
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 1824,
+        "meta:article:modified_time": 1824,
+        "time:itemprop": 1824
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 1824,
+        "meta:article:published_time": 1824,
+        "time:itemprop": 1824
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 1824
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 1824
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 1824
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 1824
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 1824
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 1824
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 1824
+      },
+      "widget_pages": {
+        "current_match_widget": 1824,
+        "goal_incident_icons": 1711,
+        "half_time_marker": 1824,
+        "historical_form_lists": 1824,
+        "historical_form_lists_with_paragraphs": 1824,
+        "incident_icons": 1822,
+        "terminal_and_two_numeric_team_scores": 1824,
+        "terminal_state": 1824,
+        "two_numeric_team_scores": 1824,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "early/2526": {
+      "archive_content": {
+        "no_evidence": 1765,
+        "suspicious": 19
+      },
+      "archive_review_fields": {
+        "text_preview": 17,
+        "text_verdict": 2
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 6,
+        "result_language_with_score": 13
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 1784
+      },
+      "canonical": {
+        "exact_sidecar_url": 1784
+      },
+      "coverage": {
+        "parsed": 1784
+      },
+      "historical_content": {
+        "no_evidence": 1765,
+        "suspicious": 19
+      },
+      "historical_review_fields": {
+        "text_preview": 17,
+        "text_verdict": 2
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 6,
+        "result_language_with_score": 13
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 1784
+      },
+      "primary_sections_and_sides": {
+        "same": 1784
+      },
+      "reproduction/article_id": {
+        "exact": 1784
+      },
+      "reproduction/author": {
+        "exact": 1784
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 1784
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 1784
+      },
+      "reproduction/pick_result": {
+        "exact": 1784
+      },
+      "reproduction/pick_sets": {
+        "exact": 1784
+      },
+      "reproduction/pick_text": {
+        "exact": 1784
+      },
+      "reproduction/pick_winner": {
+        "exact": 1784
+      },
+      "reproduction/published": {
+        "exact": 1784
+      },
+      "reproduction/side_a": {
+        "exact": 1784
+      },
+      "reproduction/side_b": {
+        "exact": 1784
+      },
+      "reproduction/sport": {
+        "exact": 1784
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 1784
+      },
+      "reproduction/text_intro": {
+        "exact": 1784
+      },
+      "reproduction/text_other": {
+        "exact": 1784
+      },
+      "reproduction/text_preview": {
+        "exact": 1784
+      },
+      "reproduction/text_team_news": {
+        "exact": 1784
+      },
+      "reproduction/text_verdict": {
+        "exact": 1784
+      },
+      "reproduction/title": {
+        "exact": 1784
+      },
+      "reproduction/url": {
+        "exact": 1784
+      },
+      "reproduction/word_count": {
+        "exact": 1784
+      },
+      "reproduction_rows": {
+        "exact": 1784
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 1784,
+        "meta:article:modified_time": 1784,
+        "time:itemprop": 1594
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 1784,
+        "meta:article:published_time": 1784,
+        "time:itemprop": 1784
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 1784
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 1784
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 1784
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 1784
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 1784
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 1784
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 1784
+      },
+      "widget_pages": {
+        "current_match_widget": 1759,
+        "goal_incident_icons": 1648,
+        "half_time_marker": 1759,
+        "historical_form_lists": 670,
+        "historical_form_lists_with_paragraphs": 0,
+        "incident_icons": 1758,
+        "terminal_and_two_numeric_team_scores": 1759,
+        "terminal_state": 1759,
+        "two_numeric_team_scores": 1759,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    },
+    "early/2627": {
+      "archive_content": {
+        "no_evidence": 546,
+        "suspicious": 2
+      },
+      "archive_review_fields": {
+        "text_preview": 2
+      },
+      "archive_review_reasons": {
+        "completed_current_match_language": 1,
+        "result_language_with_score": 1
+      },
+      "archive_structurally_confirmed_fields": {},
+      "archive_vs_matched_pick": {
+        "exact": 548
+      },
+      "canonical": {
+        "exact_sidecar_url": 548
+      },
+      "coverage": {
+        "parsed": 548
+      },
+      "historical_content": {
+        "no_evidence": 546,
+        "suspicious": 2
+      },
+      "historical_review_fields": {
+        "text_preview": 2
+      },
+      "historical_review_reasons": {
+        "completed_current_match_language": 1,
+        "result_language_with_score": 1
+      },
+      "historical_structurally_confirmed_fields": {},
+      "normalized_text_sha256": {
+        "same": 548
+      },
+      "primary_sections_and_sides": {
+        "same": 548
+      },
+      "reproduction/article_id": {
+        "exact": 548
+      },
+      "reproduction/author": {
+        "exact": 548
+      },
+      "reproduction/pick_away_goals": {
+        "exact": 548
+      },
+      "reproduction/pick_home_goals": {
+        "exact": 548
+      },
+      "reproduction/pick_result": {
+        "exact": 548
+      },
+      "reproduction/pick_sets": {
+        "exact": 548
+      },
+      "reproduction/pick_text": {
+        "exact": 548
+      },
+      "reproduction/pick_winner": {
+        "exact": 548
+      },
+      "reproduction/published": {
+        "exact": 548
+      },
+      "reproduction/side_a": {
+        "exact": 548
+      },
+      "reproduction/side_b": {
+        "exact": 548
+      },
+      "reproduction/sport": {
+        "exact": 548
+      },
+      "reproduction/text_head_to_head": {
+        "exact": 548
+      },
+      "reproduction/text_intro": {
+        "exact": 548
+      },
+      "reproduction/text_other": {
+        "exact": 548
+      },
+      "reproduction/text_preview": {
+        "exact": 548
+      },
+      "reproduction/text_team_news": {
+        "exact": 548
+      },
+      "reproduction/text_verdict": {
+        "exact": 548
+      },
+      "reproduction/title": {
+        "exact": 548
+      },
+      "reproduction/url": {
+        "exact": 548
+      },
+      "reproduction/word_count": {
+        "exact": 548
+      },
+      "reproduction_rows": {
+        "exact": 548
+      },
+      "timestamp_html_candidate_source/dateModified": {
+        "json_ld": 548,
+        "meta:article:modified_time": 548,
+        "time:itemprop": 395
+      },
+      "timestamp_html_candidate_source/datePublished": {
+        "json_ld": 548,
+        "meta:article:published_time": 548,
+        "time:itemprop": 548
+      },
+      "timestamp_html_candidate_source/fetched_at": {
+        "manifest:fetched_at": 548
+      },
+      "timestamp_html_precision/dateModified": {
+        "second": 548
+      },
+      "timestamp_html_precision/datePublished": {
+        "second": 548
+      },
+      "timestamp_html_precision/fetched_at": {
+        "second": 548
+      },
+      "timestamp_html_status/dateModified": {
+        "resolved": 548
+      },
+      "timestamp_html_status/datePublished": {
+        "resolved": 548
+      },
+      "timestamp_html_status/fetched_at": {
+        "resolved": 548
+      },
+      "widget_pages": {
+        "current_match_widget": 547,
+        "goal_incident_icons": 513,
+        "half_time_marker": 547,
+        "historical_form_lists": 527,
+        "historical_form_lists_with_paragraphs": 0,
+        "incident_icons": 546,
+        "terminal_and_two_numeric_team_scores": 547,
+        "terminal_state": 547,
+        "two_numeric_team_scores": 547,
+        "widgets_intersecting_parser_nodes": 0
+      }
+    }
+  },
+  "feature_eligibility": {
+    "closing": {
+      "article_not_before_cutoff": 0,
+      "early_snapshot_not_before_kickoff": 0,
+      "eligible_rows": 12302,
+      "excluded_rows": 1,
+      "input_rows": 12303,
+      "invalid_article_publication": 0,
+      "invalid_kickoff": 0,
+      "invalid_match_publication": 0,
+      "invalid_odds": 0,
+      "invalid_pick": 0,
+      "invalid_pick_score": 0,
+      "invalid_result": 0,
+      "invalid_season": 0,
+      "missing_article": 0,
+      "missing_article_body": 0,
+      "missing_fixture_metadata": 0,
+      "missing_odds": 0,
+      "missing_pick": 1,
+      "publication_mismatch": 0,
+      "wrong_article_sport": 0
+    },
+    "early": {
+      "article_not_before_cutoff": 2528,
+      "early_snapshot_not_before_kickoff": 78,
+      "eligible_rows": 9696,
+      "excluded_rows": 2607,
+      "input_rows": 12303,
+      "invalid_article_publication": 0,
+      "invalid_kickoff": 0,
+      "invalid_match_publication": 0,
+      "invalid_odds": 0,
+      "invalid_pick": 0,
+      "invalid_pick_score": 0,
+      "invalid_result": 0,
+      "invalid_season": 0,
+      "missing_article": 0,
+      "missing_article_body": 0,
+      "missing_fixture_metadata": 0,
+      "missing_odds": 1,
+      "missing_pick": 1,
+      "publication_mismatch": 0,
+      "wrong_article_sport": 0
+    }
+  },
+  "matched_modification_vs_kickoff": {
+    "2122": {
+      "all_after": 2376,
+      "non_resave_after": 0,
+      "site_wide_resave": 2376,
+      "total": 2376
+    },
+    "2223": {
+      "all_after": 2377,
+      "non_resave_after": 0,
+      "site_wide_resave": 2377,
+      "total": 2377
+    },
+    "2324": {
+      "all_after": 2303,
+      "non_resave_after": 0,
+      "site_wide_resave": 2303,
+      "total": 2303
+    },
+    "2425": {
+      "all_after": 2300,
+      "non_resave_after": 0,
+      "site_wide_resave": 2300,
+      "total": 2300
+    },
+    "2526": {
+      "all_after": 734,
+      "all_before": 1537,
+      "non_resave_after": 342,
+      "non_resave_before": 1537,
+      "site_wide_resave": 392,
+      "total": 2271
+    },
+    "2627": {
+      "all_after": 140,
+      "all_before": 536,
+      "non_resave_after": 140,
+      "non_resave_before": 536,
+      "site_wide_resave": 0,
+      "total": 676
+    }
+  },
+  "matched_timing_by_market_and_season": {
+    "closing/2122": {
+      "modified_vs_cutoff": {
+        "after": 2376
+      },
+      "modified_vs_kickoff": {
+        "after": 2376
+      },
+      "published_vs_cutoff": {
+        "before": 2376
+      },
+      "version_status": {
+        "site_wide_resave": 2376
+      }
+    },
+    "closing/2223": {
+      "modified_vs_cutoff": {
+        "after": 2377
+      },
+      "modified_vs_kickoff": {
+        "after": 2377
+      },
+      "published_vs_cutoff": {
+        "before": 2377
+      },
+      "version_status": {
+        "site_wide_resave": 2377
+      }
+    },
+    "closing/2324": {
+      "modified_vs_cutoff": {
+        "after": 2303
+      },
+      "modified_vs_kickoff": {
+        "after": 2303
+      },
+      "published_vs_cutoff": {
+        "before": 2303
+      },
+      "version_status": {
+        "site_wide_resave": 2303
+      }
+    },
+    "closing/2425": {
+      "modified_vs_cutoff": {
+        "after": 2300
+      },
+      "modified_vs_kickoff": {
+        "after": 2300
+      },
+      "published_vs_cutoff": {
+        "before": 2300
+      },
+      "version_status": {
+        "site_wide_resave": 2300
+      }
+    },
+    "closing/2526": {
+      "modified_vs_cutoff": {
+        "after": 734,
+        "before": 1537
+      },
+      "modified_vs_kickoff": {
+        "after": 734,
+        "before": 1537
+      },
+      "published_vs_cutoff": {
+        "before": 2271
+      },
+      "version_status": {
+        "missing_or_conflicting_metadata": 1,
+        "reported_modified_after_kickoff": 342,
+        "reported_modified_before_cutoff": 1536,
+        "site_wide_resave": 392
+      }
+    },
+    "closing/2627": {
+      "modified_vs_cutoff": {
+        "after": 140,
+        "before": 536
+      },
+      "modified_vs_kickoff": {
+        "after": 140,
+        "before": 536
+      },
+      "published_vs_cutoff": {
+        "before": 676
+      },
+      "version_status": {
+        "reported_modified_after_kickoff": 140,
+        "reported_modified_before_cutoff": 536
+      }
+    },
+    "early/2122": {
+      "modified_vs_cutoff": {
+        "after": 2376
+      },
+      "modified_vs_kickoff": {
+        "after": 2376
+      },
+      "published_vs_cutoff": {
+        "after": 478,
+        "before": 1896,
+        "same": 2
+      },
+      "version_status": {
+        "invalid_or_uncertain_early_cutoff": 13,
+        "publication_after_cutoff": 478,
+        "publication_at_or_uncertain_at_cutoff": 2,
+        "site_wide_resave": 1883
+      }
+    },
+    "early/2223": {
+      "modified_vs_cutoff": {
+        "after": 2377
+      },
+      "modified_vs_kickoff": {
+        "after": 2377
+      },
+      "published_vs_cutoff": {
+        "after": 497,
+        "before": 1879,
+        "same": 1
+      },
+      "version_status": {
+        "invalid_or_uncertain_early_cutoff": 10,
+        "publication_after_cutoff": 497,
+        "publication_at_or_uncertain_at_cutoff": 1,
+        "site_wide_resave": 1869
+      }
+    },
+    "early/2324": {
+      "modified_vs_cutoff": {
+        "after": 2303
+      },
+      "modified_vs_kickoff": {
+        "after": 2303
+      },
+      "published_vs_cutoff": {
+        "after": 486,
+        "before": 1816,
+        "same": 1
+      },
+      "version_status": {
+        "invalid_or_uncertain_early_cutoff": 23,
+        "publication_after_cutoff": 486,
+        "publication_at_or_uncertain_at_cutoff": 1,
+        "site_wide_resave": 1793
+      }
+    },
+    "early/2425": {
+      "modified_vs_cutoff": {
+        "after": 2300
+      },
+      "modified_vs_kickoff": {
+        "after": 2300
+      },
+      "published_vs_cutoff": {
+        "after": 466,
+        "before": 1834
+      },
+      "version_status": {
+        "invalid_or_uncertain_early_cutoff": 10,
+        "publication_after_cutoff": 466,
+        "site_wide_resave": 1824
+      }
+    },
+    "early/2526": {
+      "modified_vs_cutoff": {
+        "after": 1329,
+        "before": 941,
+        "same": 1
+      },
+      "modified_vs_kickoff": {
+        "after": 734,
+        "before": 1537
+      },
+      "published_vs_cutoff": {
+        "after": 463,
+        "before": 1807,
+        "same": 1
+      },
+      "version_status": {
+        "invalid_or_uncertain_early_cutoff": 22,
+        "missing_or_conflicting_metadata": 1,
+        "modification_at_or_uncertain_at_boundary": 1,
+        "publication_after_cutoff": 463,
+        "publication_at_or_uncertain_at_cutoff": 1,
+        "reported_modified_after_early_before_kickoff": 279,
+        "reported_modified_after_kickoff": 262,
+        "reported_modified_before_cutoff": 921,
+        "site_wide_resave": 321
+      }
+    },
+    "early/2627": {
+      "modified_vs_cutoff": {
+        "after": 301,
+        "before": 375
+      },
+      "modified_vs_kickoff": {
+        "after": 140,
+        "before": 536
+      },
+      "published_vs_cutoff": {
+        "after": 128,
+        "before": 548
+      },
+      "version_status": {
+        "publication_after_cutoff": 128,
+        "reported_modified_after_early_before_kickoff": 61,
+        "reported_modified_after_kickoff": 112,
+        "reported_modified_before_cutoff": 375
+      }
+    }
+  },
+  "outcomes_loaded_or_evaluated": false,
+  "phase09c": {
+    "adjudication": {
+      "development": {
+        "confirmed": 0,
+        "no_evidence": 17,
+        "uncertain": 0
+      },
+      "historical_check": {
+        "confirmed": 0,
+        "no_evidence": 0,
+        "uncertain": 0
+      },
+      "historical_test": {
+        "confirmed": 0,
+        "no_evidence": 3,
+        "uncertain": 0
+      }
+    },
+    "archive_adjudications_sha256": "8b34fae8d7bfafbbd74dd56232c3dbf13d840cd1b16ff4d75e0e154a2fa3a039",
+    "archives_reverified": 20,
+    "cohorts": {
+      "closing/2122": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 2376,
+        "original_ids_sha256": "55e10b9a0fd6b7af7880263eef8f1606187d07dbeb03b52953230e95915b66cf",
+        "proposed_screened": 2376,
+        "screened_ids_sha256": "55e10b9a0fd6b7af7880263eef8f1606187d07dbeb03b52953230e95915b66cf",
+        "unresolved_content": 0
+      },
+      "closing/2223": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 2376,
+        "original_ids_sha256": "330b0ea07dd4d7fc8b6ec350795ed1481a4c5cdd9065c0d42416afad4e88b32a",
+        "proposed_screened": 2376,
+        "screened_ids_sha256": "330b0ea07dd4d7fc8b6ec350795ed1481a4c5cdd9065c0d42416afad4e88b32a",
+        "unresolved_content": 0
+      },
+      "closing/2324": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 2303,
+        "original_ids_sha256": "0176cf682a98d8bd31faae985d14834025b2ce7fd4de5deb1262ebd61486900a",
+        "proposed_screened": 2303,
+        "screened_ids_sha256": "0176cf682a98d8bd31faae985d14834025b2ce7fd4de5deb1262ebd61486900a",
+        "unresolved_content": 0
+      },
+      "closing/2425": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 2300,
+        "original_ids_sha256": "0f06b91e66ee93533d71ba85499f2c164810db2cc12b9ceba3807efdf59d5f63",
+        "proposed_screened": 2300,
+        "screened_ids_sha256": "0f06b91e66ee93533d71ba85499f2c164810db2cc12b9ceba3807efdf59d5f63",
+        "unresolved_content": 0
+      },
+      "closing/2526": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 2271,
+        "original_ids_sha256": "c9ae427f6007cdf846d10111d3947d30c61ac9903e6d28a45a66e6dbc47f2264",
+        "proposed_screened": 1928,
+        "screened_ids_sha256": "5dec21be5b268e49629584e6ee540375d8432bc0dd4bf168d3c5d5cc7dccc2d7",
+        "unresolved_content": 0
+      },
+      "closing/2627": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 676,
+        "original_ids_sha256": "064c650739e4bef14ab71a871a9425a597b3fce2c536c1b900aa6ae76eece04f",
+        "proposed_screened": 536,
+        "screened_ids_sha256": "dc71f76758d5acdfe3ab9d12960ffe13dc82e17c88d8094869b6f660ac9c0ac6",
+        "unresolved_content": 0
+      },
+      "early/2122": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 1880,
+        "original_ids_sha256": "508793bcc55377b5575c4c6d06e2548b1b19528e67729bc382fb7829fe5ce783",
+        "proposed_screened": 1880,
+        "screened_ids_sha256": "508793bcc55377b5575c4c6d06e2548b1b19528e67729bc382fb7829fe5ce783",
+        "unresolved_content": 0
+      },
+      "early/2223": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 1868,
+        "original_ids_sha256": "e142801ac36a53ddd8fd1b247461f10a5dd3e3556639e284b3b34d554f34792d",
+        "proposed_screened": 1868,
+        "screened_ids_sha256": "e142801ac36a53ddd8fd1b247461f10a5dd3e3556639e284b3b34d554f34792d",
+        "unresolved_content": 0
+      },
+      "early/2324": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 1792,
+        "original_ids_sha256": "9ec437e1f5744a9edb68ed9d31ac94a1941c09f13f3f6c0e61038cbe1957b806",
+        "proposed_screened": 1792,
+        "screened_ids_sha256": "9ec437e1f5744a9edb68ed9d31ac94a1941c09f13f3f6c0e61038cbe1957b806",
+        "unresolved_content": 0
+      },
+      "early/2425": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 1824,
+        "original_ids_sha256": "720fa26796ee1b20baab20e4dac57a8b20c97108e87d85b4ba3c8d7fc1328501",
+        "proposed_screened": 1824,
+        "screened_ids_sha256": "720fa26796ee1b20baab20e4dac57a8b20c97108e87d85b4ba3c8d7fc1328501",
+        "unresolved_content": 0
+      },
+      "early/2526": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 1784,
+        "original_ids_sha256": "0a33b07613325331cd21c38daf735392dcaefdf77c27602decd67902f7466777",
+        "proposed_screened": 1242,
+        "screened_ids_sha256": "6ffffb1012e608ac87bd2e0180b6e1f4680d700df2f84ea589c76d86b401f88b",
+        "unresolved_content": 0
+      },
+      "early/2627": {
+        "confirmed_contamination": 0,
+        "needs_input_scope_review": 0,
+        "original": 548,
+        "original_ids_sha256": "0e822ad4d0f0fda1b23d85f5fd15d191cf24d12e1049d804e9820988274b9d73",
+        "proposed_screened": 375,
+        "screened_ids_sha256": "852eff7553a66adcc96b828647445c8d84d53886f0b28345851501d34272ea1b",
+        "unresolved_content": 0
+      }
+    },
+    "context_source": "exact frozen flagged sections and archived canonical HTML, with fixture timing corroboration where available",
+    "development_fingerprints_verified": true,
+    "diagnostic_only_uncertainty": 4,
+    "freeze_sha256": "db9346b6728d14dc33413a080ed9d1d20fd3ea1c96594092866901fa54081705",
+    "full_suite_passed": 284,
+    "holdout_outcomes_evaluated": false,
+    "independent_prior_fixture_joins": 7,
+    "input_sha256": {
+      "matches": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9",
+      "previews": "bcb8e4004022c67b99828774169e65f49f5c7db39729e9d4458fdb756fecb25f"
+    },
+    "optional_attribution_sample": 24,
+    "policy_approved": false,
+    "policy_status": "proposed",
+    "proposed_exclusions": {
+      "closing": [
+        "confirmed_outcome_information_contamination",
+        "potential_post_prediction_content_modification",
+        "metadata_missing",
+        "metadata_unverifiable",
+        "timestamp_conflict"
+      ],
+      "early": [
+        "confirmed_outcome_information_contamination",
+        "potential_post_prediction_content_modification",
+        "metadata_missing",
+        "metadata_unverifiable",
+        "timestamp_conflict"
+      ]
+    },
+    "reviewed_audit_sha256": "ff23c9f15f6754c422db4b62384028f094bd3f2c50638cbce32a9474d17bc809"
+  },
+  "private_artifact_sha256": {
+    "content_review_queue.csv": "a68f771b77b15908f9b2fdd30b27144c4004c94bd42670f25ff08f1568cf3aa9",
+    "pages.jsonl": "f47b3ea3bbc16f5d10ea1f809640021c84e76644824017b46a1be0f3c738dfaf",
+    "regenerated_previews.csv": "127df63a7aefc71ec93b420c48c8a184c6a61b673c8f5327d0f2c7464e13d4b7"
+  },
+  "proposed_policy_rules": {
+    "A": [
+      "confirmed_outcome_information_contamination"
+    ],
+    "A_and_B": [
+      "confirmed_outcome_information_contamination",
+      "potential_post_prediction_content_modification"
+    ],
+    "A_and_B_and_C": [
+      "confirmed_outcome_information_contamination",
+      "potential_post_prediction_content_modification",
+      "metadata_missing",
+      "metadata_unverifiable",
+      "timestamp_conflict"
+    ],
+    "A_and_C": [
+      "confirmed_outcome_information_contamination",
+      "metadata_missing",
+      "metadata_unverifiable",
+      "timestamp_conflict"
+    ]
+  },
+  "summary_runtime_seconds": 9.521
+}
