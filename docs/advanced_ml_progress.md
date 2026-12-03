@@ -14,24 +14,12 @@ Both markets start with 12,303 matches. Closing excludes one missing pick. Early
 exclusions overlap, including 2,528 without established pre-snapshot availability
 and 78 with snapshots at or after kickoff.
 
-The early development/test/check counts are 7,364/1,784/548 and closing counts
-are 9,355/2,271/676. Across the three expanding folds, early validates on
-1,868/1,792/1,824 fixtures and closing on 2,376/2,303/2,300. The folds purged zero
-training outcomes at validation boundaries. All 164 tests passed at Phase 1.
+Early development/test/check counts are 7,364/1,784/548 and closing counts
+are 9,355/2,271/676. No outcomes were purged at development fold boundaries.
 
 ## Phase 2 complete — pilot HTML integrity audit
 
-- Salted SHA-256 picked 25 of 9,356 matched articles per development season. The consented download
-  checked robots.txt and fetched 100/100 at two-second intervals. Private files are in `data/pilot_html_integrity/`.
-- `html_integrity.audit_article(page, reference, fetched_at=())` compares a saved page to the CSV.
-  `html_audit.audit_saved` reads `<article_id>.html` and optional `manifest.csv` and writes private diagnostics
-  under `results/advanced/html_integrity/` while preserving timestamp provenance and precision.
-- All 100 pages parsed. Publication and modification sources agreed across JSON-LD, Open Graph and HTML.
-  Timestamps had second precision, and publication agreed with both CSVs. All publications preceded kickoff
-  and 28 followed the early cutoff. All modification markers followed kickoff and 95 shared a UTC date.
-- Normalized sections, titles, verdicts and picks agreed with the historical CSV for all 100. There were zero
-  conservative post-match text flags. The original HTML and fetch manifest are still needed for version verification.
-  Download took 224.6 s, offline analysis 24.8 s, and all 210 tests passed.
+- The 100-page private pilot reproduced text, picks and publication times. It flagged timing uncertainty and found no post-match text.
 
 ## Phase 3 complete
 
@@ -95,15 +83,10 @@ The early cohort is conditional on estimated pre-snapshot article availability.
 
 ## Phase 06A complete — signal diagnostics
 
-- See `results/advanced/diagnostics/`. Eight gradient checks passed, five seeds recovered planted signal
-  and Phase 05 replayed.
-- MiniLM had weak pick recovery and no consistent gain on odds movement. Picks recovered 62–64%
-  of market KL and global text 1.6–2.4%. Legacy aliases learn from the whole corpus and are
-  excluded from advanced models. The ignored 50-article attribution review has no human labels.
+- Eight gradient checks passed and five seeds recovered planted signal. Picks recovered 62–64% of market KL and global text 1.6–2.4%. MiniLM showed no consistent movement gain.
 
 ## Phase 06B complete — team-aware NLP and observed football history
 
-- Reports in `results/advanced/team_historical/` retain 5,484 early and 6,979 closing validation fixtures.
 - `team_text` builds fixture-oriented, name-masked side documents. Side TF-IDF led pick recovery
   at 52.33% early and 52.92% closing, and recovered 31.86% and 32.47% of market KL.
 - `historical_features.load_history` accepts local football-data files with matched-export fallback.
@@ -129,21 +112,36 @@ The early cohort is conditional on estimated pre-snapshot article availability.
 - `pvb.advanced.final_evaluation` plans by default. `--verify-development` matched both Phase 07 data
   fingerprints and the attribution fingerprint. All 257 tests passed, including six new tests.
 - The runner refits once per market on released 2122–2425 rows. Scoring 2526 or 2627 requires
-  explicit execution and an approved policy. Neither holdout was scored.
+  explicit execution and an approved policy. Phase 10 used Herman's hash-bound approval to score both seasons.
 
 ## Phase 09 complete — full offline archive audit
 
 - Run `pvb.advanced.integrity_audit harvest --archive sportsmole_archive --zip sportsmole_raw_pages.zip`
   then `pvb.advanced.integrity_audit summarize`. The audit streams HTML through the original extraction
   rules. It saves regenerated rows, evidence and 24,606 market-specific records under `data/final_integrity/`.
-- All 44,948 pages matched ZIP checks and normalized text fingerprints. One reparsed development pick
-  agrees with the frozen export. Scoreboards had zero parser intersections. There were 331 prose candidates.
-- All eligible fixtures have audit rows. All development markers are resaves. Raw matched holdouts
-  have 482 non-resave post-kickoff markers. Historical article versions and exact capture times are unresolved.
+- All 44,948 pages matched ZIP checks and normalized text fingerprints. The single reparsed
+  development pick agrees with the freeze. Scoreboards had zero parser intersections.
+- All eligible fixtures have audit rows. Development markers are all resaves and the raw holdouts
+  have 482 non-resave post-kickoff markers. Historical versions and capture times remain unverified.
 
 ## Phase 09B–C contextual review complete
 
-- Triage explained 104 flagged articles. Archive checks cleared the remaining 20 eligible cases (17 development,
-  three test). Four diagnostic-only cases remain ambiguous. No training or evaluation rows require correction.
-- The optional attribution sample has 24 sentences. All 284 tests passed. The Phase 08 runner accepted the
-  reviewed A+B+C draft. Next obtain explicit approval. See `docs/advanced_human_review.md`.
+- Archive checks cleared all eligible flagged text. Four diagnostic-only articles remain ambiguous. See `docs/advanced_human_review.md`.
+
+## Phase 10 historical evaluation complete
+
+- `kalshi_experiments` binds matched kickoff transfer and Phase 08/10 approvals separately from the original group protocol.
+  Original cohorts scored 2,130/676, A+B+C 1,804/536 and fresh quotes 1,181/345.
+- Raw Kalshi minus bookmaker log loss was −0.000805/−0.003189. The check-season advantage weakened with fresher quotes.
+  F3 minus F2 intervals spanned zero and no extended contrast passed Holm. See `results/advanced/kalshi/comparative_report.md`.
+
+## Phase 11 authorized historical evaluation complete
+
+- `hybrid_experiments` scored the approved no-tone hybrids and fixed-weight pools under the verified Phase 11 binding.
+- Both raw pools beat raw bookmaker in 2627 after Holm. Raw Kalshi scored below both raw pools in both original cohorts.
+  At 15 minutes the 14-day intervals for the 2627 bookmaker contrast crossed zero. No no-tone Denis increment passed Holm.
+- The executed aggregate-only notebook and standalone HTML include the historical metrics, robustness checks and calibration.
+  Tests passed 371 with one skipped. See `results/advanced/hybrid/report.md` for the scores and reproduction guide.
+- The final presentation adds an executive summary, a method comparison and plain-language statistical guidance.
+  Regenerate from the saved snapshot with `python -m pvb.advanced.research_notebook`.
+- Harvard IV tone remains pending the original dictionary. The original Kalshi group protocol still needs independent confirmation.

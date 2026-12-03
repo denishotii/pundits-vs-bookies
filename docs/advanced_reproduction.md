@@ -68,3 +68,68 @@ hash-bound audit for the researcher's review.
 Earlier article versions, exact odds capture and result-release times, and
 human verification of team attribution remain outstanding. The November 2026
 download verifies the supplied snapshot and its recorded metadata.
+
+## Phase 11 hybrid benchmarks and notebook
+
+The walkthrough runs entirely from the curated local aggregate
+`results/advanced/hybrid/notebook_aggregates.json`. Alongside the notebook,
+this is the only research result file needed to execute the narrative cells
+in a fresh checkout. Use Python 3.11 with pandas and matplotlib from
+`requirements.txt`. A Jupyter Python kernel can run the cells interactively.
+The following repository command executes every Python cell and writes
+the Jupyter outputs and standalone HTML without needing a Jupyter install.
+
+```powershell
+.\.venv\Scripts\python.exe -m pvb.advanced.research_notebook
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+With the earlier aggregate reports available locally, refresh the snapshot
+after a new approved result with
+`.\.venv\Scripts\python.exe -m pvb.advanced.research_notebook --refresh-aggregates`.
+Keep the notebook, HTML and snapshot local until the research group confirms
+the applicable Kalshi distribution permission. The report links to
+repository-relative implementations and result files.
+
+Use a new directory when replaying Phase 11 alongside saved results. The
+existing freeze, original feature export, archived previews and existing
+historical outputs are read-only inputs. The output folder below is only
+an example.
+
+```powershell
+.\.venv\Scripts\python.exe -m pvb.advanced.hybrid_experiments --verify-dictionary
+.\.venv\Scripts\python.exe -m pvb.advanced.hybrid_experiments --development --output results/advanced/hybrid_replay
+.\.venv\Scripts\python.exe -m pvb.advanced.hybrid_experiments --plan --output results/advanced/hybrid_replay
+```
+
+Place the official Harvard General Inquirer original tab-delimited file
+under `data/raw/dictionaries/inqtabs.txt`. Verification reports the SHA-256,
+expected 11,788 entries, required `Entry`, `Positiv` and `Negativ` fields,
+and adapted lexicon counts. When present, run
+`.\.venv\Scripts\python.exe -m pvb.advanced.hybrid_experiments --reproduce-original`
+to rebuild the original feature export and dictionary review in
+`results/advanced/hybrid/private/original_features/`. A newly available
+dictionary changes the development specification and historical hashes.
+Use a fresh output directory and seek approval for the new exact draft.
+
+The approved no-tone Phase 11 replay uses
+`data/final_integrity/phase11_historical_approval.json`. It matches the
+draft in `results/advanced/hybrid/historical_approval.proposed.json` and
+has the recorded researcher approval and timestamp. The runner validates
+the exact binding before joining historical outcomes, then writes
+coverage, metrics, calibration and paired bootstrap tables in
+`results/advanced/hybrid/evaluation/`. To reproduce the scores without
+overwriting them, prepare a replay directory with the original
+byte-identical `development/metadata.json` and supply it with `--output`.
+A freshly fitted development manifest has its own binding.
+
+```powershell
+.\.venv\Scripts\python.exe -m pvb.advanced.hybrid_experiments --execute-historical --historical-approval data/final_integrity/phase11_historical_approval.json
+.\.venv\Scripts\python.exe -m pvb.advanced.research_notebook --refresh-aggregates
+```
+
+The original group Kalshi protocol remains pending separate group approval.
+Its execution instructions are in the [Phase 10 protocol](advanced_kalshi_protocol.md).
+
+See the [protocol](advanced_hybrid_protocol.md) and
+[hybrid report](../results/advanced/hybrid/report.md) for cohort and inference details.
