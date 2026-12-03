@@ -33,6 +33,21 @@ RESULT_TITLE = re.compile(r"^(?:match report|full[- ]time(?: result)?|final scor
 RESULT_LINE = re.compile(r"^(?:full[- ]time(?: score| result)?|final score)\s*:\s*(.+)$", re.I)
 SCORED_TEAMS = re.compile(r"(?P<home>.+?)\s+\d{1,2}\s*[-–—:]\s*\d{1,2}\s+(?P<away>.+)")
 COMPLETED_MATCH = re.compile(r"^this match (?:ended|finished)\s+\d{1,2}\s*[-–—:]\s*\d{1,2}(?:[.!]|$)", re.I)
+CURRENT_MATCH = re.compile(r"\b(?:this|today['’]s|tonight['’]s)\s+(?:match|game|fixture|clash|encounter|meeting|contest)\b", re.I)
+COMPLETED_RESULT = re.compile(
+    r"\b(?:ended|finished|concluded|was won|resulted in|ended up|has ended|has finished)\b"
+    r"|\b(?:at the final whistle|after the final whistle|took all three points|ran out .{0,20}winners)\b", re.I,
+)
+RESULT_UPDATE = re.compile(
+    r"^(?:post[- ]match(?: update| reaction| report)?|result update|match report|"
+    r"(?:update|correction|editor['’]s note)\s*:.{0,100}\b(?:final score|full[- ]time|result|finished))\b", re.I,
+)
+PROSPECTIVE_OR_HISTORICAL = re.compile(
+    r"\b(?:if|would|could|may|might|should|will|predict(?:ion)?|expect(?:ed)?|"
+    r"last (?:season|time|year|week|meeting)|previous(?:ly)?|reverse fixture|"
+    r"their last|in (?:19|20)\d{2})\b|^we say\s*:", re.I,
+)
+SCORELINE = re.compile(r"\b\d{1,2}\s*[-–—:]\s*\d{1,2}\b")
 
 
 @dataclass(frozen=True)
@@ -206,7 +221,7 @@ def _review_flags(article: dict, fixture: dict) -> dict:
     flags = {}
     if RESULT_TITLE.match(_normalize(article.get("title"))):
         flags["result_style_title"] = ["title"]
-    for column in TEXT_COLUMNS:
+    for column in COMPARISON_COLUMNS:
         reasons = set()
         for paragraph in (article.get(column) or "").splitlines():
             normalized = _normalize(paragraph)
@@ -216,6 +231,19 @@ def _review_flags(article: dict, fixture: dict) -> dict:
                 reasons.add("labelled_fixture_result")
             if COMPLETED_MATCH.match(normalized):
                 reasons.add("explicit_completed_match_score")
+            for sentence in re.split(r"(?<=[.!?])\s+|\s*[;]\s*", normalized):
+                if RESULT_UPDATE.match(sentence):
+                    reasons.add("post_match_update_or_report")
+                if PROSPECTIVE_OR_HISTORICAL.search(sentence):
+                    continue
+                if CURRENT_MATCH.search(sentence) and COMPLETED_RESULT.search(sentence):
+                    if not COMPLETED_MATCH.match(sentence):
+                        reasons.add("completed_current_match_language")
+                elif (not line and SCORELINE.search(sentence) and COMPLETED_RESULT.search(sentence)
+                      and (re.search(r"\b(?:full[- ]time|final whistle)\b", sentence, re.I)
+                           or any(name in sentence.casefold() for name in home)
+                           and any(name in sentence.casefold() for name in away))):
+                    reasons.add("result_language_with_score")
         for reason in sorted(reasons):
             flags.setdefault(reason, []).append(column)
     return flags
@@ -257,7 +285,7 @@ def audit_article(page: str | bytes, reference: dict, *, fetched_at: tuple[str, 
         "reference_review_flags": _review_flags(reference, reference),
     }
     try:
-        article = parse_preview(page, reference["url"])
+        article = parse_preview(soup, reference["url"])
     except (ValueError, AttributeError):
         return report | {"parse_status": "parser_error"}
     return report | {

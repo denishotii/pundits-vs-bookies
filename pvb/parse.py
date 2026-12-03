@@ -57,12 +57,13 @@ SLUG = re.compile(r"/preview/(?P<a>.+?)-vs-(?P<b>.+?)-prediction")
 NOISE = re.compile(r"^(By [^|]+\|.*|For data analysis of the most likely results.*)$", re.I)
 
 
-def parse_preview(page: str | bytes, url: str | None = None) -> dict:
+def parse_preview(page: str | bytes | BeautifulSoup, url: str | None = None) -> dict:
     """Parse one preview page into a flat dict. Missing values are None.
 
     `url` is optional: saved pages carry their own address in <link rel="canonical">.
+    Offline audits can pass the original parsed tree to avoid a second HTML pass.
     """
-    soup = BeautifulSoup(page, "html.parser")
+    soup = page if isinstance(page, BeautifulSoup) else BeautifulSoup(page, "html.parser")
     body = soup.select_one("div.sm-article-body")
     if url is None:
         url = _canonical_url(soup)

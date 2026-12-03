@@ -27,20 +27,32 @@ Aggregate holdout results from the original project are already known. This prot
 
 ## Article-integrity sensitivity
 
-The original HTML archive is unavailable. The original cohort retains the original eligibility rules. The sensitivity cohort removes a fixture when any of its market's approved exclusion rules applies. Freeze the evidence table and rule lists before examining either season's scores. Confirmed outcome information requires evidence and is always excluded from the screened cohort. A later `dateModified` alone is insufficient to flag a content modification or exclude a fixture. Text matching across later downloads does not establish availability at prediction time.
+Phase 09 acquired the original scraping archive fetched on 16–22 November 2026 UTC. The archive supplies the later HTML version, download provenance, and publication and modification metadata. The historical article version at either prediction cutoff and the actual bookmaker odds capture times remain unavailable. See [the Phase 09 audit](../integrity/report.md) for reproduction, content findings and cohort counts.
+
+The original cohort retains the frozen eligibility rules. Preserve the historical CSV, the model freeze and all prespecified comparisons. A confirmed original-input contamination or established eligibility defect requires a documented correction and separate approval before scoring. In the sensitivity analysis, exclude a fixture when any approved market-specific rule applies. Freeze all intended rule lists and the evidence table before looking at either season's scores.
+
+Phase 09B prespecifies the joint A+B+C sensitivity screen for both markets, pending researcher approval. A covers confirmed outcome information in frozen inputs. B flags a corroborated non-resave `dateModified` strictly after the estimated market cutoff as a proxy for **potential** version changes. Early separates modifications between the estimated snapshot and kickoff from those after kickoff. Closing uses kickoff as its proxy. C covers missing, unverifiable or conflicting metadata. Site-wide resaves form a separate uncertainty category. The resave indicator alone triggers neither B nor C. Timestamp-screened cohorts still use later archived text.
+
+The Phase 09B contextual review uses deterministic rules to explain prior-fixture results, recurring historical scores, predictions and hypothetical statements. It records automated assessments separately from human labels and binds both digests into the reviewed audit. Unresolved cases in frozen inputs remain unknown and require adjudication or a documented methodological disposition before approval. The reduced 24-sentence attribution spot-check is optional and has no bearing on approval readiness. See the [Phase 09B review and preparation workflow](../../../docs/advanced_human_review.md).
+
+Phase 09C checked the exact frozen passages against the original archived HTML and resolved all 20 remaining eligible cases as historical references. There were no confirmed cases in development, test or check inputs. The primary cohort and frozen training procedure therefore apply as specified, and the A+B+C sensitivity sizes are unchanged. The archive-backed evidence and separate human records are bound to the reviewed audit hash. Four ambiguous passages remain outside the frozen inputs. The proposed draft still requires explicit approval.
+
+The frozen runner fits on the original development rows and screens only evaluation rows. A separately approved clean-training sensitivity would first validate all original fingerprints, then remove only independently confirmed affected development inputs on each market after the existing chronological release purge. Refit F1–F3 and all their learned preprocessing from scratch on the retained training IDs using the same frozen settings and existing release boundary. Keep F0 fixed. Score against the same prespecified holdout IDs as the corresponding original-training comparison and report training exclusions and ID fingerprints separately. A held-out evaluation requires its own approval and a documented implementation before any holdout results are seen.
+
+The Phase 09B preparation command blocks the approval draft when the reviewed evidence confirms contamination in a feature-eligible input or leaves the frozen-input scope unresolved. If confirmed contamination reaches holdout inputs, document a primary-cohort correction before scoring. Remove those affected IDs consistently for all four models and apply B and C as a sensitivity screen on the corrected cohort. Record both the original and corrected cohort fingerprints separately. The existing runner does not perform this conditional primary correction.
 
 The separate UTF-8 audit CSV has one row per `(article_id, market)`. Use `early` or `closing` for market and adjudicate against that market's prediction time. Required fields are:
 
 | Field | Accepted values |
 | --- | --- |
 | `article_id`, `market` | Nonempty matched ID and named market |
-| `metadata_status` | `verified`, `unverifiable`, `missing` |
+| `metadata_status` | `verified`, `unverifiable`, `missing` for recorded timestamp metadata |
 | `timestamp_conflict` | `yes`, `no`, `unknown` |
 | `potential_post_prediction_content_modification` | `yes`, `no`, `unknown` |
 | `confirmed_outcome_information_contamination` | `yes`, `no`, `unknown` |
 | `evidence_reference` | Private provenance reference, required for confirmed contamination |
 
-An absent row has missing metadata and unknown flags. Unknown flags never equal affirmative evidence. Policy choices beyond confirmed contamination remain pending approval and may include `metadata_missing`, `metadata_unverifiable`, `timestamp_conflict`, and `potential_post_prediction_content_modification`. The manifest records approval, overlapping reason counts, unique excluded matches, audit coverage, and original and screened sample fingerprints for each market and season. Preserve the original inputs.
+An absent row has missing metadata and unknown flags. Unknown flags never equal affirmative evidence. The runner reads these seven required columns and ignores additional local diagnostics. Policy choices beyond confirmed contamination remain pending approval and may include `metadata_missing`, `metadata_unverifiable`, `timestamp_conflict`, and `potential_post_prediction_content_modification`. The runner accepts one approved rule array per market per invocation. Prespecify each intended sensitivity and its exact evaluation output before any scores are produced. The manifest records approval, overlapping reason counts, unique excluded matches, audit coverage, and original and screened sample fingerprints for each market and season.
 
 ## Commands
 
@@ -52,11 +64,11 @@ Run from the repository root in PowerShell.
 .\.venv\Scripts\python.exe -m pvb.advanced.final_evaluation --integrity-audit data/final_integrity/article_audit.csv
 ```
 
-The third command validates the audit schema and prints the freeze, audit and input hashes. Once approved, save `data/final_integrity/approval.json` with `status` set to `approved`, `approved_by`, a timezone-aware ISO 8601 `approved_at`, `freeze_sha256`, `audit_sha256`, the `input_sha256` object containing `matches` and `previews`, and `exclude_if_any` with an explicit rule array for each of `early` and `closing`. Include `confirmed_outcome_information_contamination` in each array. The hashes must match the plan exactly. A changed snapshot requires a new plan and approval before seeing scores.
+The third command validates the Phase 09 baseline table. Use the completed Phase 09C table at `data/final_integrity/review/article_audit.csv` for the approval plan and any later authorized scoring. The workflow writes an unapproved `data/final_integrity/review/proposed_policy.json`. Once explicitly approved by the researcher, save a separate `data/final_integrity/approval.json` with `status` set to `approved`, `approved_by`, a timezone-aware ISO 8601 `approved_at`, the exact `freeze_sha256`, `audit_sha256`, and `input_sha256` from the reviewed plan, and the A+B+C `exclude_if_any` arrays for each market. A changed review requires a new plan and approval before seeing scores.
 
 ```powershell
-.\.venv\Scripts\python.exe -m pvb.advanced.final_evaluation --integrity-audit data/final_integrity/article_audit.csv --integrity-approval data/final_integrity/approval.json
-.\.venv\Scripts\python.exe -m pvb.advanced.final_evaluation --execute-holdouts --integrity-audit data/final_integrity/article_audit.csv --integrity-approval data/final_integrity/approval.json
+.\.venv\Scripts\python.exe -m pvb.advanced.final_evaluation --integrity-audit data/final_integrity/review/article_audit.csv --integrity-approval data/final_integrity/approval.json
+.\.venv\Scripts\python.exe -m pvb.advanced.final_evaluation --execute-holdouts --integrity-audit data/final_integrity/review/article_audit.csv --integrity-approval data/final_integrity/approval.json
 ```
 
 Only the final command scores historical outcomes. It writes a new ignored directory at `results/advanced/final/evaluation/` with aggregate CSVs, private per-match differences and a manifest. Raw forecasts and fitted weights remain in memory.

@@ -25,6 +25,7 @@ from ..sportsmole import ARTICLE_MARKER, classify
 from .html_integrity import COMPARISON_COLUMNS, audit_article, relation, timing_context
 
 SEASONS = ("2122", "2223", "2324", "2425")
+ALL_SEASONS = config.FOOTBALL_SEASONS
 PER_SEASON = 25
 PILOT_DIR = config.ROOT / "data" / "pilot_html_integrity"
 RESULTS_DIR = config.ROOT / "results" / "advanced" / "html_integrity"
@@ -48,17 +49,18 @@ def _valid_url(url: str, article_id: str) -> bool:
             and classify(url) == ("football", int(article_id)))
 
 
-def load_development_articles(matches: Path = MATCHES, previews: Path = PREVIEWS) -> pd.DataFrame:
-    """Join matched development football articles without loading outcomes or odds."""
+def load_development_articles(matches: Path = MATCHES, previews: Path = PREVIEWS, *,
+                              seasons: tuple[str, ...] = SEASONS) -> pd.DataFrame:
+    """Join matched football articles without loading outcomes or odds."""
     games = _read(matches, MATCH_COLUMNS).rename(columns={"published": "matched_published"})
-    games = games.loc[games["season"].isin(SEASONS)]
+    games = games.loc[games["season"].isin(seasons)]
     articles = _read(previews, PREVIEW_COLUMNS).rename(columns={"published": "preview_published"})
     articles = articles.loc[articles["article_id"].isin(games["article_id"]) & articles["sport"].eq("football")]
     cohort = games.merge(articles, on="article_id", how="inner", validate="one_to_one")
     if cohort["url"].duplicated().any() or not all(
         _valid_url(url, article_id) for url, article_id in zip(cohort["url"], cohort["article_id"])
     ):
-        raise ValueError("Development cohort has duplicate or invalid preview URLs")
+        raise ValueError("Cohort has duplicate or invalid preview URLs")
     kickoff = pd.to_datetime(cohort["kickoff"], format="ISO8601", utc=True, errors="coerce")
     usable = kickoff.notna() & kickoff.ne(kickoff.dt.normalize())
     cohort["estimated_early_cutoff"] = ""
@@ -334,7 +336,8 @@ def main() -> None:
     if args.command == "download-pilot" and not args.written_consent:
         parser.error("Sports Mole's terms require prior written consent to download articles")
     started = time.perf_counter()
-    cohort = load_development_articles()
+    all_seasons = args.command == "audit" and args.version == "original" and not args.sample
+    cohort = load_development_articles(seasons=ALL_SEASONS if all_seasons else SEASONS)
     if args.command == "sample":
         sample = select_pilot(cohort)
         summary = {

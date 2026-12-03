@@ -4,6 +4,23 @@ data/*
 !data/processed/
 data/processed/*
 
+# Private Sports Mole archives and local research caches
+**/sportsmole_archive/
+**/sportsmole*.zip
+**/final_integrity/
+**/pages.jsonl*
+**/regenerated_previews.csv*
+**/phase06b_attribution.json.gz
+*.htm
+*.html.gz
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+**/private/
+
 # Data files anywhere else (e.g. saved from a notebook) are never committed either
 *.csv
 *.html
@@ -97,6 +114,9 @@ data/processed/*
 !/results/advanced/final/evaluation_protocol.md
 !/results/advanced/final/research_summary.md
 !/results/advanced/final/verification.json
+!/results/advanced/integrity/
+!/results/advanced/integrity/summary.json
+!/results/advanced/integrity/report.md
 
 # Teammates' working notes (e.g. the Kalshi PDFs), shared outside the repo
 docs/docs_from_team/
