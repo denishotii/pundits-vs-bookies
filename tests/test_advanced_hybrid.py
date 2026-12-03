@@ -23,6 +23,7 @@ def test_equal_market_pools_are_normalized_and_symmetric():
         probability_pools(book, kalshi[:1])
 
 
+@pytest.mark.usefixtures("frozen_versions")
 def test_hybrid_configurations_distinguish_tone_and_ablations():
     freeze = load_freeze()
     phase06 = {"market": {"closing": {"selected_penalties": {

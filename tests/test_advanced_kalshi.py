@@ -135,6 +135,7 @@ def test_common_market_scaling_and_catboost_features():
                                held["bookmaker"]["market_and_picks"][:, 3:])
 
 
+@pytest.mark.usefixtures("frozen_versions")
 def test_frozen_refit_matches_phase08_and_transfers_deterministically():
     train, valid = np.arange(24), np.arange(24, 27)
     idx = pd.Index([f"match{i}" for i in range(27)])

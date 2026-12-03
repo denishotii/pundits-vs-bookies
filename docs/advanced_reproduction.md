@@ -2,7 +2,7 @@
 
 ## Environment and private inputs
 
-Use CPython 3.11.9 and follow the [README environment setup](../README.md#getting-started)
+Use CPython 3.11.9 and follow the [README environment setup](../README.md#exact-versions-for-the-appendix)
 to install `requirements.txt` with `constraints-research.txt`. The Phase 08
 verifier checks the exact package versions, settings and freeze fingerprint.
 Optional Phase 05–07 replays use
@@ -71,9 +71,8 @@ download verifies the supplied snapshot and its recorded metadata.
 
 ## Internal research artifacts
 
-The package preserves the saved files for an authorized private team repository.
-Confirm internal data-use permission for the Kalshi-derived artifacts before
-sharing. The recorded approvals cover the historical scoring runs.
+The package holds the saved aggregate results, with no article text and no data
+on single matches. The recorded approvals cover the historical scoring runs.
 
 | Phase | Saved deliverables |
 | --- | --- |

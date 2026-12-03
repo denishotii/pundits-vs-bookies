@@ -53,11 +53,13 @@ Why adapt the dictionary: Loughran and McDonald (2011) showed that a general dic
 
 Football pundits pick a draw in 31% of previews, but only 25% of games end in one, and the market almost never makes a draw the favourite. The three tests are in [results/](../results/README.md), made by `python -m pvb analyse`.
 
-The text measures are not noise. On the training seasons, the tone towards each side correlates 0.25 with the odds and the Naive Bayes log odds 0.52. Yet adding them to the odds and the pick doesn't predict the 2025/26 results any better (test 1), nor 2026/27 so far, nor tennis 2026. So far, what the previews know, the odds already know.
+The text measures are not noise. On the training seasons, the tone towards each side correlates 0.25 with the odds and the Naive Bayes log odds 0.52. Yet adding them to the odds and the pick doesn't predict the 2025/26 results any better (test 1), nor 2026/27 so far, nor tennis 2026. So far, what the previews know, the odds already know. Richer text models give the same answer (see the appendix in the [README](../README.md#appendix-richer-text-models)).
 
 ## Part 2: the Kalshi tests
 
 **Written on 2 December 2026, before anyone ran these tests on the real picks.** They run once, with `python -m pvb kalshi-analyse` (code in `pvb/kalshi_analysis.py`), after the group has agreed to the rules. What we had already seen: that Kalshi's prices just before kick-off are about as accurate as the closing odds (test 3 below). We had not seen how prices move relative to the picks.
+
+**Added on 3 December 2026, still before the run.** Herman has meanwhile tested his own models with Kalshi's prices on the same seasons, and compared Kalshi with the bookmakers ([report](../results/advanced/kalshi/comparative_report.md)). So we already know roughly what tests 2 and 3 will show: the text adds nothing to Kalshi's price, and Kalshi is about as good as the closing odds. Test 1, the market's reaction, is the only one whose answer nobody has seen.
 
 **Data.** Football in 2025/26 and 2026/27 up to 14 November 2026. Tennis is left out, because only 158 matches have usable prices at both moments. A price is the midpoint of the best bid and ask in the last hourly candle that closed by then. A game counts if every outcome had a spread of at most 5 cents and a price at most 2 hours old, at each moment a test uses. Prices are scaled to add up to 1.
 
@@ -81,7 +83,7 @@ Five roles, one per person: scraper, odds and matching, text analysis, part 2 (K
 | 17 Nov | Agree topic and roles |
 | 18–22 Nov | Full scrape finished (about 25 hours of downloading) |
 | 23–29 Nov | Matching, text features, analysis |
-| 2–4 Dec | Agree on the Kalshi rules and run the tests once; proposal and slides started |
+| 2–4 Dec | Agree on the Kalshi rules and run the tests once, the last experiment; proposal and slides started |
 | 5–8 Dec | Full drafts of the proposal and slides |
 | 9 Dec | Last code change |
 | 10–12 Dec | Review, test on a fresh copy, submit on the 12th |

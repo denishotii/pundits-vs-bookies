@@ -15,27 +15,6 @@ Both answers are a result. Part 2 asks whether the price on Kalshi, a prediction
 
 The full plan, with scope, strategy and timeline, is in [docs/plan.md](docs/plan.md).
 
-## Advanced football research
-
-The advanced track in `pvb/advanced/` tests whether Sports Mole preview text and explicit picks improve bookmaker-implied probabilities in six football leagues. It compares market-offset logistic models, global and team-aware TF-IDF, frozen MiniLM embeddings, as-of team and author features, and CatBoost. Development used expanding chronological folds through 2024/25, with training-only preprocessing and separate early- and closing-odds cohorts. Comparisons use identical fixtures and report log loss first and Brier score second.
-
-| Phase | Completed work |
-| --- | --- |
-| 08 | Froze four bookmaker models before the historical evaluation of 2025/26 and the partial 2026/27 check season. F0 is the raw market, F1 calibrates it, F2 adds the expert pick, and F3 adds team-aware TF-IDF. The approved historical evaluation was completed during Phase 10. [Freeze and evaluation protocol](results/advanced/final/evaluation_protocol.md) |
-| 09 | Reparsed and fingerprinted 44,948 archived Sports Mole pages, then reviewed flagged eligible text. The archive verifies the saved copies. Earlier article versions, actual odds capture times, and result-release times remain unverified. [Integrity audit](results/advanced/integrity/report.md) |
-| 10 | Evaluated bookmaker-trained models at kickoff using either bookmaker or Kalshi probabilities on a common historical cohort, with quote-age and article-integrity sensitivity checks. [Transfer protocol](docs/advanced_kalshi_protocol.md) |
-| 11 | Evaluated the approved no-tone hybrid models and fixed equal-weight arithmetic and geometric market pools. Historical comparisons are exploratory because earlier results from those seasons were already known. [Hybrid protocol](docs/advanced_hybrid_protocol.md) |
-
-In bookmaker-only development, team-aware TF-IDF recovered more expert picks than global text representations, but the tested text models showed no reliable incremental log-loss improvement over the corresponding bookmaker-based forecasts. Gains from team history were mixed, author reliability increased pooled loss, and the CatBoost blends selected zero model weight. These findings apply to the tested cohorts and timing assumptions. [Bookmaker development summary](results/advanced/final/research_summary.md)
-
-The full Harvard IV tone experiment still needs the original General Inquirer `inqtabs.txt` and fresh approval for the resulting historical specification. The original group's Kalshi reaction, movement, placebo and calibration tests still need separate group approval.
-
-### Notebook and research artifacts
-
-The internal research package includes the original Phase 01–11 aggregate results and the historical evaluation tables, figures and reports. Start with the [executed notebook](notebooks/advanced_ml_research.ipynb) or the [standalone HTML report](notebooks/advanced_ml_research.html). The [artifact inventory](docs/advanced_reproduction.md#internal-research-artifacts) lists the saved results by phase.
-
-Share the package only through an authorized private repository once Kalshi internal data-use permission has been confirmed. Run `python -m pvb.advanced.research_notebook` from the repository root to regenerate the notebook and HTML from the saved aggregate snapshot without rerunning the historical evaluations. The [advanced reproduction guide](docs/advanced_reproduction.md) lists the separate private inputs needed for a full replay.
-
 ## Pipeline
 
 | Step | Command | Output | Status |
@@ -62,20 +41,23 @@ cd pundits-vs-bookies
 
 No git? Use [GitHub Desktop](https://desktop.github.com): File > Clone repository.
 
-Create the test environment with CPython **3.11.9**. The baseline uses [requirements.txt](requirements.txt), and CI installs those requirements with [constraints-research.txt](constraints-research.txt) to match the Phase 08 freeze. The exact research pins are `numpy==2.4.6`, `pandas==3.1.1`, `scipy==1.17.1`, `scikit-learn==1.9.1`, `threadpoolctl==3.8.0`, and `tzdata==2026.6`.
+Create the environment once (Python 3.11 or newer):
 
 ```bash
-conda create -n pvb python=3.11.9
+conda create -n pvb python=3.12 spyder
 conda activate pvb
-python -m pip install -r requirements.txt -c constraints-research.txt numpy pandas scipy scikit-learn threadpoolctl tzdata
-python -m pip check
-python -c "from pvb.advanced.final_evaluation import load_freeze; load_freeze()"
-python -m pytest -q
+pip install -r requirements.txt
 ```
 
-Without Anaconda, use an installed CPython 3.11.9 to run `python -m venv .venv`. Activate it with `source .venv/bin/activate` on macOS/Linux or `.\.venv\Scripts\Activate.ps1` in PowerShell, then run the same install, verification and test commands. Earlier MiniLM and CatBoost experiments use the optional [contextual requirements](requirements-contextual.txt) and [nonlinear requirements](requirements-nonlinear.txt), respectively.
+Without Anaconda: `python3 -m venv .venv`, then `source .venv/bin/activate` (Windows: `.venv\Scripts\activate`) and `pip install -r requirements.txt`.
 
-To try the scraper on a small sample, set its `PVB_CONTACT` User-Agent contact first. In Conda, use `conda env config vars set PVB_CONTACT="our-team-email@example.com"` and reactivate `pvb`.
+Check that everything works. A few tests are skipped, and `python -m pytest -rs` says why.
+
+```bash
+python -m pytest
+```
+
+To try the scraper on a small sample, first set the contact it names in its User-Agent: `conda env config vars set PVB_CONTACT="our-team-email@example.com"`, then `conda activate pvb` again.
 
 ```bash
 python -m pvb urls --years 2026
@@ -89,6 +71,19 @@ Run every command from the project folder. The sample `parse` overwrites `data/p
 **Spyder:** select the `pvb` Python interpreter and add the project folder under Tools > PYTHONPATH manager. Then you can import `from pvb.parse import parse_all`.
 
 **The full scrape:** only the scraper runs it. Sports Mole previews every competition, not just our six leagues, so 2021 to 2026 is about 45,000 pages. At one page every 2 seconds that is about 25 hours. You can stop and restart it at any time; pages already saved are skipped. Start with `--years 2025-2026` so the others can begin. Everyone else copies `data/` from the shared drive.
+
+### Exact versions for the appendix
+
+The models in `pvb/advanced/` were frozen with Python 3.11.9 and the versions in [constraints-research.txt](constraints-research.txt), and they refuse to run with any others. GitHub tests the project with these versions.
+
+```bash
+conda create -n pvb-research python=3.11.9
+conda activate pvb-research
+python -m pip install -r requirements.txt -c constraints-research.txt numpy pandas scipy scikit-learn threadpoolctl tzdata
+python -c "from pvb.advanced.final_evaluation import load_freeze; load_freeze()"
+```
+
+Earlier experiments also need [requirements-contextual.txt](requirements-contextual.txt) (MiniLM) and [requirements-nonlinear.txt](requirements-nonlinear.txt) (CatBoost).
 
 ## Re-running without scraping
 
@@ -110,6 +105,19 @@ The results are in `results/`, on GitHub too. [results/README.md](results/README
 
 The article text itself is not on GitHub (see the scraping rules). To re-run the text steps, ask us for `previews_full_text.zip` (66 MB), which we share privately with the team and the examiner. Unzip it into `data/interim/`. The tone measure also needs the Harvard IV dictionary: download [inqtabs.txt](https://inquirer.sites.fas.harvard.edu/inqtabs.txt) by hand into `data/raw/dictionaries/` (our scraper won't fetch it, see `pvb/sentiment.py`). Then run `python -m pvb features`.
 
+## Appendix: richer text models
+
+`pvb/advanced/` asks the same question as test 1 with stronger models, for football only: word weights by side (TF-IDF), sentence embeddings (MiniLM), team form, author records and boosted trees (CatBoost). The main project doesn't need any of it.
+
+**Result: none of them reliably improves on the odds.** On the two test seasons, adding the best text model to the odds and the pick changes the log loss by a few millionths, with the bookmakers' odds and with Kalshi's prices. Kalshi's own price is about as good as the closing odds in 2025/26 and slightly better in 2026/27. The test seasons had been looked at before, so these comparisons are exploratory.
+
+- Start here: the [notebook](notebooks/advanced_ml_research.ipynb), or the same as a [web page](notebooks/advanced_ml_research.html) to download and open.
+- Reports: [bookmakers and Kalshi](results/advanced/kalshi/comparative_report.md), [combined models](results/advanced/hybrid/report.md), [the check of all 44,948 saved pages](results/advanced/integrity/report.md).
+- Rules fixed before each run: [models](results/advanced/final/evaluation_protocol.md), [Kalshi](docs/advanced_kalshi_protocol.md), [combinations](docs/advanced_hybrid_protocol.md).
+- To repeat it: [docs/advanced_reproduction.md](docs/advanced_reproduction.md). It needs the exact versions under [Getting started](#exact-versions-for-the-appendix).
+
+The saved results are averages and test statistics. They hold no article text and no data on single matches.
+
 ## Project structure
 
 ```
@@ -128,13 +136,13 @@ pundits-vs-bookies/
 │   ├── kalshi_prices.py  part 2: Kalshi prices around publication and kick-off, per game
 │   ├── kalshi_analysis.py  part 2: the three Kalshi tests -> results/
 │   ├── polymarket.py     an earlier idea for part 2, not used
-│   ├── advanced/        market-aware football ML, integrity audit and reporting
-│   └── analysis.py       the three tests -> results/
+│   ├── analysis.py       the three tests -> results/
+│   └── advanced/         appendix: richer text models, not needed for the main project
 ├── tests/                tests, no internet needed
 ├── results/              tables and charts from `python -m pvb analyse`
 ├── data/                 only data/processed/ is on GitHub, see data/README.md
 ├── docs/plan.md          the project plan
-└── notebooks/            exploration, as .py files with # %% cells
+└── notebooks/            the appendix as a notebook and a web page
 ```
 
 ## Scraping rules

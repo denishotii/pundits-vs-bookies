@@ -10,6 +10,7 @@ from pvb.advanced.dataset import TEXT_COLUMNS
 from pvb.advanced.diagnostic_data import load_development
 
 
+@pytest.mark.usefixtures("frozen_versions")
 def test_frozen_configuration_matches_development_selection(tmp_path, monkeypatch):
     frozen = final.load_freeze()
     assert {
@@ -28,6 +29,7 @@ def test_frozen_configuration_matches_development_selection(tmp_path, monkeypatc
         final.load_freeze()
 
 
+@pytest.mark.usefixtures("frozen_versions")
 def test_explicit_execution_guard_and_default_plan(monkeypatch, capsys):
     def unexpected(*args, **kwargs):
         pytest.fail("Plan mode accessed fixture data")
@@ -170,6 +172,7 @@ def _synthetic_fingerprints(frozen, match_path, preview_path, cache):
     frozen["data_fingerprints"]["development_attribution_sha256"] = sides.fingerprint
 
 
+@pytest.mark.usefixtures("frozen_versions")
 def test_synthetic_runner_fits_once_per_market_and_isolates_holdouts(tmp_path, monkeypatch):
     match_path, preview_path = _synthetic_exports(tmp_path)
     cache = tmp_path / "cache"

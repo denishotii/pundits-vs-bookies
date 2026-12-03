@@ -151,6 +151,7 @@ def test_version_uses_separate_cutoffs_and_resaves_keep_unknown_flags():
     assert timestamp("2025-08-01T16:00:00+02:00", "html").earliest == early.earliest
 
 
+@pytest.mark.usefixtures("frozen_versions")
 def test_harvest_summarize_and_frozen_plan_do_not_require_holdout_results(inputs, tmp_path, monkeypatch):
     root, zip_path, preview_path, match_path = inputs
     private = tmp_path / "private"

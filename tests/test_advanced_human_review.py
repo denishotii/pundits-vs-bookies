@@ -121,6 +121,7 @@ def test_attribution_metrics_use_only_adjudicated_and_count_uncertain(cases):
 
 
 @pytest.mark.parametrize(("season", "partition"), [("2223", "development"), ("2526", "holdout")])
+@pytest.mark.usefixtures("frozen_versions")
 def test_prepare_hashes_bind_review_and_confirmed_input_blocks_draft(cases, tmp_path, monkeypatch, season, partition):
     base = tmp_path / "article_audit.csv"
     with base.open("w", encoding="utf-8", newline="") as handle:
