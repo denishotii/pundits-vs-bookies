@@ -1,0 +1,61 @@
+{
+  "attribution": {
+    "adjudicated": 0,
+    "agreement_on_adjudicated": null,
+    "annotated": 0,
+    "annotation_coverage": 0.0,
+    "classwise": null,
+    "confusion_matrix_human_rows_proposed_columns": null,
+    "coverage_by_proposed_label": {
+      "away": {
+        "adjudicated": 0,
+        "annotated": 0,
+        "total": 48
+      },
+      "both": {
+        "adjudicated": 0,
+        "annotated": 0,
+        "total": 37
+      },
+      "home": {
+        "adjudicated": 0,
+        "annotated": 0,
+        "total": 48
+      },
+      "neither": {
+        "adjudicated": 0,
+        "annotated": 0,
+        "total": 59
+      }
+    },
+    "interpretation": "Descriptive agreement on adjudicated sentences in the proposal-, season-, and flag-stratified sample. It does not estimate corpus-wide agreement.",
+    "matrix_labels": [
+      "home",
+      "away",
+      "both",
+      "neither"
+    ],
+    "total": 192,
+    "uncertain": 0,
+    "unreviewed": 192
+  },
+  "contamination": {
+    "flagged": {
+      "confirmed": 0,
+      "no_evidence": 0,
+      "reviewed": 0,
+      "total": 128,
+      "uncertain": 0,
+      "unreviewed": 128
+    },
+    "interpretation": "The two controls per season are a small diagnostic sample. Findings cannot rule out missed cases.",
+    "negative_controls": {
+      "confirmed": 0,
+      "no_evidence": 0,
+      "reviewed": 0,
+      "total": 12,
+      "uncertain": 0,
+      "unreviewed": 12
+    }
+  }
+}

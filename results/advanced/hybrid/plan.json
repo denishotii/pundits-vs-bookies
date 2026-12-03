@@ -1,0 +1,262 @@
+{
+  "status": "pending_approval",
+  "holdout_outcomes_evaluated": false,
+  "binding": {
+    "inputs": {
+      "matches": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9",
+      "previews": "bcb8e4004022c67b99828774169e65f49f5c7db39729e9d4458fdb756fecb25f",
+      "features": "409218ab4e754bc751b74d471342d16b0c6a9708a5dbf40f088003a9de4ed842",
+      "dictionary": null,
+      "historical_sources": {},
+      "minilm_checkpoint": {
+        "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+        "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+        "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "README.md": "7dfc82496ec33f906b5b0d6750c1e2397da6530c74d1ae3568c55bc2739125e7",
+        "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+        "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+        "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      }
+    },
+    "sources": {
+      "pvb/analysis.py": "1145df5cee1f205ca4aa9580e5b6c81926c5d73cfff12cafb679dcb9a6521b4c",
+      "pvb/features.py": "a924c5020a92582d39f9573db542840b42f5113b3b7136b5d635cdbe2c5c3309",
+      "pvb/sentiment.py": "3b8b6e495c89c1ff571cede13b1aaae2aa4247fa04c261c0966499acf19b9f9c",
+      "pvb/kalshi_analysis.py": "cb354adda30ed7a520eba063e24ab56b59f461ec5516c828b44ca82c9ef15be4",
+      "pvb/kalshi_prices.py": "3d8f3d8fa459be948e32cbcfd826790e33f18e4f783662adf8dff316409c7da1",
+      "pvb/advanced/author_features.py": "4bd27075e4070040e17f48e95b98ccab640fc0dd81bb480b6a973f0aaa9a978b",
+      "pvb/advanced/dataset.py": "8aa5b6ab1e8a640deaf9aeec1b0fe8349049dd8d358e805ab5aaa973e4e4d32b",
+      "pvb/advanced/diagnostic_metrics.py": "5f15f9a06cd2b815c867edbb16c101d4a5678728a8a25e1ad6c9f24a04dab8dc",
+      "pvb/advanced/embeddings.py": "1f674d2830848aa00592ed33167816f332a04295c4b21c508d04e8a99f6ea08c",
+      "pvb/advanced/evaluation.py": "47f1bca3bb34b8cda3a103a4ec5f94164732c55e8070b955c28796db71722e6d",
+      "pvb/advanced/final_evaluation.py": "65c73e0c7947ebfc0d5ff354afa2ebd57747add41d70d650fb815b2dcc505f02",
+      "pvb/advanced/historical_features.py": "974d2da7a44d0d424a9e67f8966142425e857d3582b5c538237c9f2cef97e16b",
+      "pvb/advanced/market.py": "dbd534968ba94c2b49989ca55d077ddf77e4f73f7c45da435c711c6f3aaa37fb",
+      "pvb/advanced/models.py": "36586beee68d0c6e5e5560332354b3f2d2b078c54ce930d8883d14a35ceebbd6",
+      "pvb/advanced/nonlinear_experiments.py": "179319f1b6c9069269bf3af5510396669cdc4786ce836443272e961f7552195a",
+      "pvb/advanced/preprocessing.py": "fe499df097d651bbe17e4c797d87a7d825270ef8ab00ebd7938c5ccde99a4173",
+      "pvb/advanced/team_text.py": "a55bb0b44ec025e957deb55337e2aeda325d0e2d43d9cd3062eeb3e962a4a8e6",
+      "pvb/advanced/validation.py": "2f5cdc84b699b4a2f09108aab15687e483345a7683c4078f2decc7a1a682756b",
+      "pvb/advanced/kalshi_dataset.py": "1db9369cc55c846cde768ab42c4e6b4724e69f00f467677b5256fd01f6347363",
+      "pvb/advanced/kalshi_features.py": "84deaaa1d5aa49f667321bf8bf633cfb6b28e3ad82700c90a43375b08d4ec55d",
+      "pvb/advanced/kalshi_models.py": "7e56f35650ac16ed68b0b8f0e0f668f04da4599cde731e6477bfee88282f9b29",
+      "pvb/advanced/kalshi_experiments.py": "e75e8265788d01774c6608c0433c05ff25c176f3e71b3ac40cfcbb5ba43aff6c",
+      "pvb/advanced/kalshi_reporting.py": "3b53c97803466c230ee94d6ca6cc13ef59d752f0ce32945bffac6c51b886d0aa"
+    },
+    "selections": {
+      "market_phase03": "4126637ea5bb80b703f62e6cddb99c20d1593dae420f2545d27d2b523c142c99",
+      "classical_phase04": "f62ba546afcec9e6a7f96165df2ee8c6ef409b530c99c7b042d0bfc0c1766fad",
+      "contextual_phase05": "c340a5c3405a9185d604ecefe0a8bc5283181d790b65f28e2b9ee982a4e2ec25",
+      "history_phase06": "d60c24f209fb81ac4a534bf80a8b33fe7eeb649f4e68d2a266fc77267f2034df",
+      "nonlinear_phase07": "4a63a77c3ccc7d8f9f36aa075dc41fc199e04b767d6554279683571d671552c6",
+      "nonlinear_freeze": "d025a91599bd131a83c24a59ffc5ce5ef9b663cc198c94d9b8c29d57aa019345"
+    },
+    "versions": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "3.1.1",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "threadpoolctl": "3.8.0",
+      "tzdata": "2026.6",
+      "catboost": "1.2.10",
+      "torch": "2.8.0+cu128",
+      "sentence-transformers": "5.1.2",
+      "transformers": "4.57.6",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "0.36.2",
+      "safetensors": "0.8.0",
+      "matplotlib": "3.11.2"
+    },
+    "phase11_sources": {
+      "hybrid_experiments": "696de62daca401cf7b894d7bca0eb927e2aa32937e3ab598844322c508c6d6cf",
+      "hybrid_models": "12d9b6c6ad4bd264b096c3bfd5e8053fb7e2a1d4db2153f58d8cde1b633acf88"
+    },
+    "phase10_development_manifest": "6ec53e6007283613c4cf6aac9480cc3637844e0e3d896cbd934e5949ff530741",
+    "development_caches": {
+      "articles.sqlite3": "ba420a987d9cd9d5a741f3a9ee2a2dcc90def8a4d4ac96da5ad3fcf98111a8ae",
+      "phase06b_team.sqlite3": "ca3a1aeeae2f2908aa2589b8d2426404e2e5ec804a50d326b5db94c377db6425"
+    },
+    "protocol": "4535f2be9171ee5c292179f412c4692dc1c1f08cb6d59d15c3cc5c0f06e228e9",
+    "audit_sha256": "ff23c9f15f6754c422db4b62384028f094bd3f2c50638cbce32a9474d17bc809",
+    "review_sha256": "89ccedc7ccdea4ec06c308255ccf0710638fda9af714edb7f9f5914844e94af8",
+    "timestamp_sidecar_sha256": "9813194b2d56a9bd54122aac8c4ee3e3052f42cdf6ead35f8f8fb4749791599b",
+    "kalshi_sha256": "efeb5b1e8874fd6cdb4429bcadef5831de0bcb82cc7a3b7e6434dec7afff4767",
+    "kalshi_market_metadata_sha256": null,
+    "development_manifest_sha256": "586c5c16aebd136975143c17f44a7503b7679ce1a8593f2d9409b24c0c7d3483",
+    "cohorts": [
+      {
+        "family": "bookmaker_early",
+        "season": "2526",
+        "cohort": "original",
+        "eligible": 1784,
+        "ids_sha256": "0a33b07613325331cd21c38daf735392dcaefdf77c27602decd67902f7466777"
+      },
+      {
+        "family": "bookmaker_early",
+        "season": "2526",
+        "cohort": "integrity_screened",
+        "eligible": 1242,
+        "ids_sha256": "6ffffb1012e608ac87bd2e0180b6e1f4680d700df2f84ea589c76d86b401f88b"
+      },
+      {
+        "family": "bookmaker_early",
+        "season": "2627",
+        "cohort": "original",
+        "eligible": 548,
+        "ids_sha256": "0e822ad4d0f0fda1b23d85f5fd15d191cf24d12e1049d804e9820988274b9d73"
+      },
+      {
+        "family": "bookmaker_early",
+        "season": "2627",
+        "cohort": "integrity_screened",
+        "eligible": 375,
+        "ids_sha256": "852eff7553a66adcc96b828647445c8d84d53886f0b28345851501d34272ea1b"
+      },
+      {
+        "family": "bookmaker_closing",
+        "season": "2526",
+        "cohort": "original",
+        "eligible": 2271,
+        "ids_sha256": "c9ae427f6007cdf846d10111d3947d30c61ac9903e6d28a45a66e6dbc47f2264"
+      },
+      {
+        "family": "bookmaker_closing",
+        "season": "2526",
+        "cohort": "integrity_screened",
+        "eligible": 1928,
+        "ids_sha256": "5dec21be5b268e49629584e6ee540375d8432bc0dd4bf168d3c5d5cc7dccc2d7"
+      },
+      {
+        "family": "bookmaker_closing",
+        "season": "2627",
+        "cohort": "original",
+        "eligible": 676,
+        "ids_sha256": "064c650739e4bef14ab71a871a9425a597b3fce2c536c1b900aa6ae76eece04f"
+      },
+      {
+        "family": "bookmaker_closing",
+        "season": "2627",
+        "cohort": "integrity_screened",
+        "eligible": 536,
+        "ids_sha256": "dc71f76758d5acdfe3ab9d12960ffe13dc82e17c88d8094869b6f660ac9c0ac6"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2526",
+        "cohort": "original",
+        "eligible": 2130,
+        "ids_sha256": "8387bc89c76f0891be46a1e92c3b588cdba2f037c28e7554de4dad5b0c2f0794"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2526",
+        "cohort": "integrity_screened",
+        "eligible": 1804,
+        "ids_sha256": "30676377ecfd876a25d53d60ea6971e8d9ba3b916453bd59671afd18f0fb09f7"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2526",
+        "cohort": "ko_15m",
+        "eligible": 1181,
+        "ids_sha256": "5766bd426c3e499d0917c007acd89f7390b14113e09410baa60ce71c10380a9a"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2526",
+        "cohort": "ko_15m_integrity_screened",
+        "eligible": 976,
+        "ids_sha256": "621a52019af7809a3bee02e282bd03489c1e344f9731e944238f166ee74d5037"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2627",
+        "cohort": "original",
+        "eligible": 676,
+        "ids_sha256": "064c650739e4bef14ab71a871a9425a597b3fce2c536c1b900aa6ae76eece04f"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2627",
+        "cohort": "integrity_screened",
+        "eligible": 536,
+        "ids_sha256": "dc71f76758d5acdfe3ab9d12960ffe13dc82e17c88d8094869b6f660ac9c0ac6"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2627",
+        "cohort": "ko_15m",
+        "eligible": 345,
+        "ids_sha256": "24bd2522329d80a972ea5742789d9e8eb88e1770337df07ade67fd57a99cba3d"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2627",
+        "cohort": "ko_15m_integrity_screened",
+        "eligible": 245,
+        "ids_sha256": "0cd9fca2e0b30967317eb314dca0cbccd7c75d3abdca0123b99907a018af442d"
+      },
+      {
+        "family": "market_pool",
+        "season": "2526",
+        "cohort": "original",
+        "eligible": 2117,
+        "ids_sha256": "711735fda5a24f02601d754fbdf3aaf71dfd30d09189f88340e3aa3a9360e43d"
+      },
+      {
+        "family": "market_pool",
+        "season": "2526",
+        "cohort": "integrity_screened",
+        "eligible": 1791,
+        "ids_sha256": "fff25d092e783d7cf1bed2f1e1b0c469ef9ebd6e815d590743e4dcacf3001fc7"
+      },
+      {
+        "family": "market_pool",
+        "season": "2526",
+        "cohort": "ko_15m",
+        "eligible": 1171,
+        "ids_sha256": "429e46c7472a429d6ce1e7c6d4ed4715b80982f3cf520bd8a771387c66e66096"
+      },
+      {
+        "family": "market_pool",
+        "season": "2526",
+        "cohort": "ko_15m_integrity_screened",
+        "eligible": 966,
+        "ids_sha256": "ef36322291939c1787c7db1a30f39815766e1adee857050a4dbffc914c357d1b"
+      },
+      {
+        "family": "market_pool",
+        "season": "2627",
+        "cohort": "original",
+        "eligible": 676,
+        "ids_sha256": "064c650739e4bef14ab71a871a9425a597b3fce2c536c1b900aa6ae76eece04f"
+      },
+      {
+        "family": "market_pool",
+        "season": "2627",
+        "cohort": "integrity_screened",
+        "eligible": 536,
+        "ids_sha256": "dc71f76758d5acdfe3ab9d12960ffe13dc82e17c88d8094869b6f660ac9c0ac6"
+      },
+      {
+        "family": "market_pool",
+        "season": "2627",
+        "cohort": "ko_15m",
+        "eligible": 345,
+        "ids_sha256": "24bd2522329d80a972ea5742789d9e8eb88e1770337df07ade67fd57a99cba3d"
+      },
+      {
+        "family": "market_pool",
+        "season": "2627",
+        "cohort": "ko_15m_integrity_screened",
+        "eligible": 245,
+        "ids_sha256": "0cd9fca2e0b30967317eb314dca0cbccd7c75d3abdca0123b99907a018af442d"
+      }
+    ]
+  }
+}

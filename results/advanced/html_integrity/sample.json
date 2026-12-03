@@ -1,0 +1,32 @@
+{
+  "pool_by_season": {
+    "2122": 2376,
+    "2223": 2377,
+    "2324": 2303,
+    "2425": 2300
+  },
+  "reference_timing": {
+    "estimated_early_cutoff_vs_kickoff": {
+      "before": 100
+    },
+    "preview_published_vs_estimated_early_cutoff": {
+      "after": 28,
+      "before": 72
+    },
+    "preview_published_vs_kickoff": {
+      "before": 100
+    },
+    "preview_published_vs_matched_published": {
+      "same": 100
+    }
+  },
+  "runtime_seconds": 0.882,
+  "sample_sha256": "a7025c6a60614f02944309ed799b60b4dadc65610c2b333b284454abf7ac5ed0",
+  "selected": 100,
+  "selected_by_season": {
+    "2122": 25,
+    "2223": 25,
+    "2324": 25,
+    "2425": 25
+  }
+}

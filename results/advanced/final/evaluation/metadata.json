@@ -1,0 +1,402 @@
+{
+  "holdout_outcomes_evaluated": true,
+  "freeze_sha256": "db9346b6728d14dc33413a080ed9d1d20fd3ea1c96594092866901fa54081705",
+  "markets": [
+    "early",
+    "closing"
+  ],
+  "models": [
+    "F0",
+    "F1",
+    "F2",
+    "F3"
+  ],
+  "development_seasons": [
+    "2122",
+    "2223",
+    "2324",
+    "2425"
+  ],
+  "historical_test": "2526",
+  "historical_check": "2627",
+  "fits_per_market": {
+    "F0": 0,
+    "F1": 1,
+    "F2": 1,
+    "F3": 1
+  },
+  "protocol": "results/advanced/final/evaluation_protocol.md",
+  "data_fingerprints": {
+    "markets": {
+      "early": {
+        "development_matches": 7364,
+        "development_inputs_sha256": "13465ee4e5f9e644c5541a315c864a1d7e93a9a893259d0bb5ff21b55893a26b",
+        "validation_ids_sha256": "18f37bc50497646e8da6ba340bb91f9c24402888c49f421591a298f15d470210"
+      },
+      "closing": {
+        "development_matches": 9355,
+        "development_inputs_sha256": "25b614ef2aef427d9af9e0e3be5c3b61930317a10785205e10541ccc724868d8",
+        "validation_ids_sha256": "ad07c3e7da2bba1dfe72ee0bb1d5c3f22e6c284d0ae46dcb425b6a1faf2bc7a5"
+      }
+    },
+    "development_attribution_sha256": "59b8b9690b6aa604775d2fd844bae3612dc1599eca8379072bf3fdf9889946d5"
+  },
+  "integrity_policy_approved": true,
+  "audit_sha256": "ff23c9f15f6754c422db4b62384028f094bd3f2c50638cbce32a9474d17bc809",
+  "input_sha256": {
+    "matches": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9",
+    "previews": "bcb8e4004022c67b99828774169e65f49f5c7db39729e9d4458fdb756fecb25f"
+  },
+  "integrity_approval": {
+    "status": "approved",
+    "approved_by": "Herman",
+    "approved_at": "2026-12-03T13:05:08+00:00",
+    "freeze_sha256": "db9346b6728d14dc33413a080ed9d1d20fd3ea1c96594092866901fa54081705",
+    "audit_sha256": "ff23c9f15f6754c422db4b62384028f094bd3f2c50638cbce32a9474d17bc809",
+    "input_sha256": {
+      "matches": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9",
+      "previews": "bcb8e4004022c67b99828774169e65f49f5c7db39729e9d4458fdb756fecb25f"
+    },
+    "exclude_if_any": {
+      "closing": [
+        "confirmed_outcome_information_contamination",
+        "potential_post_prediction_content_modification",
+        "metadata_missing",
+        "metadata_unverifiable",
+        "timestamp_conflict"
+      ],
+      "early": [
+        "confirmed_outcome_information_contamination",
+        "potential_post_prediction_content_modification",
+        "metadata_missing",
+        "metadata_unverifiable",
+        "timestamp_conflict"
+      ]
+    }
+  },
+  "evaluation": {
+    "early": {
+      "fit": {
+        "first_test_prediction_at": "2025-08-08T14:00:00+00:00",
+        "first_check_prediction_at": "2026-08-14T14:00:00+00:00",
+        "last_training_outcome_available_at": "2025-05-25T22:00:00+00:00",
+        "development_candidates": 7364,
+        "training_matches": 7364,
+        "purged_at_or_after_cutoff": 0,
+        "training_ids_sha256": "bea631a12ccaf4956f6719463bc8c37caec9b15ddcd6dcc98a8756013baff104",
+        "holdout_attribution_input_sha256": "69a389ae04de3996cca1298268425f9b93532517d67ace0338390ea4ca04d625",
+        "residual_optimizer_iterations": {
+          "F1": 11,
+          "F2": 13,
+          "F3": 21
+        }
+      },
+      "seasons": {
+        "2526": {
+          "input_eligibility": {
+            "input_rows": 2271,
+            "eligible_rows": 1784,
+            "excluded_rows": 487,
+            "missing_article": 0,
+            "wrong_article_sport": 0,
+            "missing_article_body": 0,
+            "invalid_season": 0,
+            "missing_fixture_metadata": 0,
+            "invalid_result": 0,
+            "missing_pick": 0,
+            "invalid_pick": 0,
+            "invalid_pick_score": 0,
+            "missing_odds": 0,
+            "invalid_odds": 0,
+            "invalid_kickoff": 0,
+            "invalid_match_publication": 0,
+            "invalid_article_publication": 0,
+            "publication_mismatch": 0,
+            "early_snapshot_not_before_kickoff": 22,
+            "article_not_before_cutoff": 465
+          },
+          "missing_or_invalid_outcomes": 0,
+          "first_scored_kickoff": "2025-08-08T19:00:00+00:00",
+          "last_scored_kickoff": "2026-05-24T19:00:00+00:00",
+          "integrity": {
+            "original_matches": 1784,
+            "screened_matches": 1242,
+            "excluded_matches": 542,
+            "excluded_if_any": [
+              "confirmed_outcome_information_contamination",
+              "potential_post_prediction_content_modification",
+              "metadata_missing",
+              "metadata_unverifiable",
+              "timestamp_conflict"
+            ],
+            "missing_audit_rows": 0,
+            "metadata_status_counts": {
+              "verified": 1783,
+              "unverifiable": 1,
+              "missing": 0
+            },
+            "flag_counts": {
+              "timestamp_conflict": {
+                "yes": 1,
+                "no": 1783,
+                "unknown": 0
+              },
+              "potential_post_prediction_content_modification": {
+                "yes": 541,
+                "no": 920,
+                "unknown": 323
+              },
+              "confirmed_outcome_information_contamination": {
+                "yes": 0,
+                "no": 1784,
+                "unknown": 0
+              }
+            },
+            "exclusions_by_selected_rule_overlapping": {
+              "confirmed_outcome_information_contamination": 0,
+              "potential_post_prediction_content_modification": 541,
+              "metadata_missing": 0,
+              "metadata_unverifiable": 1,
+              "timestamp_conflict": 1
+            }
+          },
+          "original_ids_sha256": "0a33b07613325331cd21c38daf735392dcaefdf77c27602decd67902f7466777",
+          "screened_ids_sha256": "6ffffb1012e608ac87bd2e0180b6e1f4680d700df2f84ea589c76d86b401f88b"
+        },
+        "2627": {
+          "input_eligibility": {
+            "input_rows": 676,
+            "eligible_rows": 548,
+            "excluded_rows": 128,
+            "missing_article": 0,
+            "wrong_article_sport": 0,
+            "missing_article_body": 0,
+            "invalid_season": 0,
+            "missing_fixture_metadata": 0,
+            "invalid_result": 0,
+            "missing_pick": 0,
+            "invalid_pick": 0,
+            "invalid_pick_score": 0,
+            "missing_odds": 0,
+            "invalid_odds": 0,
+            "invalid_kickoff": 0,
+            "invalid_match_publication": 0,
+            "invalid_article_publication": 0,
+            "publication_mismatch": 0,
+            "early_snapshot_not_before_kickoff": 0,
+            "article_not_before_cutoff": 128
+          },
+          "missing_or_invalid_outcomes": 0,
+          "first_scored_kickoff": "2026-08-14T19:00:00+00:00",
+          "last_scored_kickoff": "2026-11-08T20:00:00+00:00",
+          "integrity": {
+            "original_matches": 548,
+            "screened_matches": 375,
+            "excluded_matches": 173,
+            "excluded_if_any": [
+              "confirmed_outcome_information_contamination",
+              "potential_post_prediction_content_modification",
+              "metadata_missing",
+              "metadata_unverifiable",
+              "timestamp_conflict"
+            ],
+            "missing_audit_rows": 0,
+            "metadata_status_counts": {
+              "verified": 548,
+              "unverifiable": 0,
+              "missing": 0
+            },
+            "flag_counts": {
+              "timestamp_conflict": {
+                "yes": 0,
+                "no": 548,
+                "unknown": 0
+              },
+              "potential_post_prediction_content_modification": {
+                "yes": 173,
+                "no": 375,
+                "unknown": 0
+              },
+              "confirmed_outcome_information_contamination": {
+                "yes": 0,
+                "no": 548,
+                "unknown": 0
+              }
+            },
+            "exclusions_by_selected_rule_overlapping": {
+              "confirmed_outcome_information_contamination": 0,
+              "potential_post_prediction_content_modification": 173,
+              "metadata_missing": 0,
+              "metadata_unverifiable": 0,
+              "timestamp_conflict": 0
+            }
+          },
+          "original_ids_sha256": "0e822ad4d0f0fda1b23d85f5fd15d191cf24d12e1049d804e9820988274b9d73",
+          "screened_ids_sha256": "852eff7553a66adcc96b828647445c8d84d53886f0b28345851501d34272ea1b"
+        }
+      }
+    },
+    "closing": {
+      "fit": {
+        "first_test_prediction_at": "2025-08-08T19:00:00+00:00",
+        "first_check_prediction_at": "2026-08-14T19:00:00+00:00",
+        "last_training_outcome_available_at": "2025-05-25T22:00:00+00:00",
+        "development_candidates": 9355,
+        "training_matches": 9355,
+        "purged_at_or_after_cutoff": 0,
+        "training_ids_sha256": "549195d19b464290c5a68de61b8ee72d63503798b405972de7333b40861f33b2",
+        "holdout_attribution_input_sha256": "59b311f28ccd52c514b6c057c5864e77122d033930b50b6415aba2fbb17e8211",
+        "residual_optimizer_iterations": {
+          "F1": 11,
+          "F2": 12,
+          "F3": 12
+        }
+      },
+      "seasons": {
+        "2526": {
+          "input_eligibility": {
+            "input_rows": 2271,
+            "eligible_rows": 2271,
+            "excluded_rows": 0,
+            "missing_article": 0,
+            "wrong_article_sport": 0,
+            "missing_article_body": 0,
+            "invalid_season": 0,
+            "missing_fixture_metadata": 0,
+            "invalid_result": 0,
+            "missing_pick": 0,
+            "invalid_pick": 0,
+            "invalid_pick_score": 0,
+            "missing_odds": 0,
+            "invalid_odds": 0,
+            "invalid_kickoff": 0,
+            "invalid_match_publication": 0,
+            "invalid_article_publication": 0,
+            "publication_mismatch": 0,
+            "early_snapshot_not_before_kickoff": 0,
+            "article_not_before_cutoff": 0
+          },
+          "missing_or_invalid_outcomes": 0,
+          "first_scored_kickoff": "2025-08-08T19:00:00+00:00",
+          "last_scored_kickoff": "2026-05-24T19:00:00+00:00",
+          "integrity": {
+            "original_matches": 2271,
+            "screened_matches": 1928,
+            "excluded_matches": 343,
+            "excluded_if_any": [
+              "confirmed_outcome_information_contamination",
+              "potential_post_prediction_content_modification",
+              "metadata_missing",
+              "metadata_unverifiable",
+              "timestamp_conflict"
+            ],
+            "missing_audit_rows": 0,
+            "metadata_status_counts": {
+              "verified": 2270,
+              "unverifiable": 1,
+              "missing": 0
+            },
+            "flag_counts": {
+              "timestamp_conflict": {
+                "yes": 1,
+                "no": 2270,
+                "unknown": 0
+              },
+              "potential_post_prediction_content_modification": {
+                "yes": 342,
+                "no": 1536,
+                "unknown": 393
+              },
+              "confirmed_outcome_information_contamination": {
+                "yes": 0,
+                "no": 2271,
+                "unknown": 0
+              }
+            },
+            "exclusions_by_selected_rule_overlapping": {
+              "confirmed_outcome_information_contamination": 0,
+              "potential_post_prediction_content_modification": 342,
+              "metadata_missing": 0,
+              "metadata_unverifiable": 1,
+              "timestamp_conflict": 1
+            }
+          },
+          "original_ids_sha256": "c9ae427f6007cdf846d10111d3947d30c61ac9903e6d28a45a66e6dbc47f2264",
+          "screened_ids_sha256": "5dec21be5b268e49629584e6ee540375d8432bc0dd4bf168d3c5d5cc7dccc2d7"
+        },
+        "2627": {
+          "input_eligibility": {
+            "input_rows": 676,
+            "eligible_rows": 676,
+            "excluded_rows": 0,
+            "missing_article": 0,
+            "wrong_article_sport": 0,
+            "missing_article_body": 0,
+            "invalid_season": 0,
+            "missing_fixture_metadata": 0,
+            "invalid_result": 0,
+            "missing_pick": 0,
+            "invalid_pick": 0,
+            "invalid_pick_score": 0,
+            "missing_odds": 0,
+            "invalid_odds": 0,
+            "invalid_kickoff": 0,
+            "invalid_match_publication": 0,
+            "invalid_article_publication": 0,
+            "publication_mismatch": 0,
+            "early_snapshot_not_before_kickoff": 0,
+            "article_not_before_cutoff": 0
+          },
+          "missing_or_invalid_outcomes": 0,
+          "first_scored_kickoff": "2026-08-14T19:00:00+00:00",
+          "last_scored_kickoff": "2026-11-08T20:00:00+00:00",
+          "integrity": {
+            "original_matches": 676,
+            "screened_matches": 536,
+            "excluded_matches": 140,
+            "excluded_if_any": [
+              "confirmed_outcome_information_contamination",
+              "potential_post_prediction_content_modification",
+              "metadata_missing",
+              "metadata_unverifiable",
+              "timestamp_conflict"
+            ],
+            "missing_audit_rows": 0,
+            "metadata_status_counts": {
+              "verified": 676,
+              "unverifiable": 0,
+              "missing": 0
+            },
+            "flag_counts": {
+              "timestamp_conflict": {
+                "yes": 0,
+                "no": 676,
+                "unknown": 0
+              },
+              "potential_post_prediction_content_modification": {
+                "yes": 140,
+                "no": 536,
+                "unknown": 0
+              },
+              "confirmed_outcome_information_contamination": {
+                "yes": 0,
+                "no": 676,
+                "unknown": 0
+              }
+            },
+            "exclusions_by_selected_rule_overlapping": {
+              "confirmed_outcome_information_contamination": 0,
+              "potential_post_prediction_content_modification": 140,
+              "metadata_missing": 0,
+              "metadata_unverifiable": 0,
+              "timestamp_conflict": 0
+            }
+          },
+          "original_ids_sha256": "064c650739e4bef14ab71a871a9425a597b3fce2c536c1b900aa6ae76eece04f",
+          "screened_ids_sha256": "dc71f76758d5acdfe3ab9d12960ffe13dc82e17c88d8094869b6f660ac9c0ac6"
+        }
+      }
+    }
+  },
+  "evaluation_generated_at_utc": "2026-12-03T13:05:48.066283+00:00"
+}

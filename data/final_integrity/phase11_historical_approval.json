@@ -1,0 +1,10 @@
+{
+  "status": "approved",
+  "approved_by": "Requesting researcher (explicit approval in this Codex chat)",
+  "approved_at": "2026-12-03T13:49:08.940779+00:00",
+  "experiment": "phase11-hybrids-v1",
+  "phase08_freeze_sha256": "db9346b6728d14dc33413a080ed9d1d20fd3ea1c96594092866901fa54081705",
+  "protocol_sha256": "4535f2be9171ee5c292179f412c4692dc1c1f08cb6d59d15c3cc5c0f06e228e9",
+  "input_sha256": "15e1b5ac33ddf25a7dbe09ae91d011d2b1165fd3f17fc07edea528220e52ff23",
+  "configuration_sha256": "210324c7014572de8a05acadcce5b8f825e45074c1d058b22dced3f29322ae7d"
+}

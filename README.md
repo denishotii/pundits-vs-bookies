@@ -32,9 +32,9 @@ The full Harvard IV tone experiment still needs the original General Inquirer `i
 
 ### Notebook and research artifacts
 
-The branch includes the analysis code, protocols, Phase 08 freeze and verification, aggregate bookmaker development results, and the Phase 09 integrity summary. The executed `notebooks/advanced_ml_research.ipynb`, standalone `notebooks/advanced_ml_research.html`, and `results/advanced/hybrid/notebook_aggregates.json` are local-only pending confirmation of redistribution permission. The Phase 10 comparative report and historical outputs under `results/advanced/kalshi/` and the Phase 11 hybrid report and historical outputs under `results/advanced/hybrid/` have the same restriction. The Phase 08 historical evaluation manifest also stays local because it contains approval metadata alongside the bookmaker results.
+The internal research package includes the original Phase 01–11 aggregate results and the historical evaluation tables, figures and reports. Start with the [executed notebook](notebooks/advanced_ml_research.ipynb) or the [standalone HTML report](notebooks/advanced_ml_research.html). The [artifact inventory](docs/advanced_reproduction.md#internal-research-artifacts) lists the saved results by phase.
 
-Authorized readers can request the notebook, saved aggregate snapshot, HTML and approved reports through the research group's existing private handover channel. With the snapshot in place, run `python -m pvb.advanced.research_notebook` from the repository root to regenerate the executed notebook and HTML without rerunning the historical evaluations. The [advanced reproduction guide](docs/advanced_reproduction.md) lists the private inputs and approval requirements for a full replay.
+Share the package only through an authorized private repository once Kalshi internal data-use permission has been confirmed. Run `python -m pvb.advanced.research_notebook` from the repository root to regenerate the notebook and HTML from the saved aggregate snapshot without rerunning the historical evaluations. The [advanced reproduction guide](docs/advanced_reproduction.md) lists the separate private inputs needed for a full replay.
 
 ## Pipeline
 

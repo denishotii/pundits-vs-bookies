@@ -1,0 +1,1113 @@
+{
+  "holdout_outcomes_evaluated": true,
+  "approval": {
+    "status": "approved",
+    "approved_by": "Requesting researcher (explicit approval in this Codex chat)",
+    "approved_at": "2026-12-03T13:49:08.940779+00:00",
+    "experiment": "phase11-hybrids-v1",
+    "phase08_freeze_sha256": "db9346b6728d14dc33413a080ed9d1d20fd3ea1c96594092866901fa54081705",
+    "protocol_sha256": "4535f2be9171ee5c292179f412c4692dc1c1f08cb6d59d15c3cc5c0f06e228e9",
+    "input_sha256": "15e1b5ac33ddf25a7dbe09ae91d011d2b1165fd3f17fc07edea528220e52ff23",
+    "configuration_sha256": "210324c7014572de8a05acadcce5b8f825e45074c1d058b22dced3f29322ae7d"
+  },
+  "binding": {
+    "inputs": {
+      "matches": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9",
+      "previews": "bcb8e4004022c67b99828774169e65f49f5c7db39729e9d4458fdb756fecb25f",
+      "features": "409218ab4e754bc751b74d471342d16b0c6a9708a5dbf40f088003a9de4ed842",
+      "dictionary": null,
+      "historical_sources": {},
+      "minilm_checkpoint": {
+        "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+        "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+        "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "README.md": "7dfc82496ec33f906b5b0d6750c1e2397da6530c74d1ae3568c55bc2739125e7",
+        "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+        "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+        "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      }
+    },
+    "sources": {
+      "pvb/analysis.py": "1145df5cee1f205ca4aa9580e5b6c81926c5d73cfff12cafb679dcb9a6521b4c",
+      "pvb/features.py": "a924c5020a92582d39f9573db542840b42f5113b3b7136b5d635cdbe2c5c3309",
+      "pvb/sentiment.py": "3b8b6e495c89c1ff571cede13b1aaae2aa4247fa04c261c0966499acf19b9f9c",
+      "pvb/kalshi_analysis.py": "cb354adda30ed7a520eba063e24ab56b59f461ec5516c828b44ca82c9ef15be4",
+      "pvb/kalshi_prices.py": "3d8f3d8fa459be948e32cbcfd826790e33f18e4f783662adf8dff316409c7da1",
+      "pvb/advanced/author_features.py": "4bd27075e4070040e17f48e95b98ccab640fc0dd81bb480b6a973f0aaa9a978b",
+      "pvb/advanced/dataset.py": "8aa5b6ab1e8a640deaf9aeec1b0fe8349049dd8d358e805ab5aaa973e4e4d32b",
+      "pvb/advanced/diagnostic_metrics.py": "5f15f9a06cd2b815c867edbb16c101d4a5678728a8a25e1ad6c9f24a04dab8dc",
+      "pvb/advanced/embeddings.py": "1f674d2830848aa00592ed33167816f332a04295c4b21c508d04e8a99f6ea08c",
+      "pvb/advanced/evaluation.py": "47f1bca3bb34b8cda3a103a4ec5f94164732c55e8070b955c28796db71722e6d",
+      "pvb/advanced/final_evaluation.py": "65c73e0c7947ebfc0d5ff354afa2ebd57747add41d70d650fb815b2dcc505f02",
+      "pvb/advanced/historical_features.py": "974d2da7a44d0d424a9e67f8966142425e857d3582b5c538237c9f2cef97e16b",
+      "pvb/advanced/market.py": "dbd534968ba94c2b49989ca55d077ddf77e4f73f7c45da435c711c6f3aaa37fb",
+      "pvb/advanced/models.py": "36586beee68d0c6e5e5560332354b3f2d2b078c54ce930d8883d14a35ceebbd6",
+      "pvb/advanced/nonlinear_experiments.py": "179319f1b6c9069269bf3af5510396669cdc4786ce836443272e961f7552195a",
+      "pvb/advanced/preprocessing.py": "fe499df097d651bbe17e4c797d87a7d825270ef8ab00ebd7938c5ccde99a4173",
+      "pvb/advanced/team_text.py": "a55bb0b44ec025e957deb55337e2aeda325d0e2d43d9cd3062eeb3e962a4a8e6",
+      "pvb/advanced/validation.py": "2f5cdc84b699b4a2f09108aab15687e483345a7683c4078f2decc7a1a682756b",
+      "pvb/advanced/kalshi_dataset.py": "1db9369cc55c846cde768ab42c4e6b4724e69f00f467677b5256fd01f6347363",
+      "pvb/advanced/kalshi_features.py": "84deaaa1d5aa49f667321bf8bf633cfb6b28e3ad82700c90a43375b08d4ec55d",
+      "pvb/advanced/kalshi_models.py": "7e56f35650ac16ed68b0b8f0e0f668f04da4599cde731e6477bfee88282f9b29",
+      "pvb/advanced/kalshi_experiments.py": "e75e8265788d01774c6608c0433c05ff25c176f3e71b3ac40cfcbb5ba43aff6c",
+      "pvb/advanced/kalshi_reporting.py": "3b53c97803466c230ee94d6ca6cc13ef59d752f0ce32945bffac6c51b886d0aa"
+    },
+    "selections": {
+      "market_phase03": "4126637ea5bb80b703f62e6cddb99c20d1593dae420f2545d27d2b523c142c99",
+      "classical_phase04": "f62ba546afcec9e6a7f96165df2ee8c6ef409b530c99c7b042d0bfc0c1766fad",
+      "contextual_phase05": "c340a5c3405a9185d604ecefe0a8bc5283181d790b65f28e2b9ee982a4e2ec25",
+      "history_phase06": "d60c24f209fb81ac4a534bf80a8b33fe7eeb649f4e68d2a266fc77267f2034df",
+      "nonlinear_phase07": "4a63a77c3ccc7d8f9f36aa075dc41fc199e04b767d6554279683571d671552c6",
+      "nonlinear_freeze": "d025a91599bd131a83c24a59ffc5ce5ef9b663cc198c94d9b8c29d57aa019345"
+    },
+    "versions": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "3.1.1",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "threadpoolctl": "3.8.0",
+      "tzdata": "2026.6",
+      "catboost": "1.2.10",
+      "torch": "2.8.0+cu128",
+      "sentence-transformers": "5.1.2",
+      "transformers": "4.57.6",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "0.36.2",
+      "safetensors": "0.8.0",
+      "matplotlib": "3.11.2"
+    },
+    "phase11_sources": {
+      "hybrid_experiments": "696de62daca401cf7b894d7bca0eb927e2aa32937e3ab598844322c508c6d6cf",
+      "hybrid_models": "12d9b6c6ad4bd264b096c3bfd5e8053fb7e2a1d4db2153f58d8cde1b633acf88"
+    },
+    "phase10_development_manifest": "6ec53e6007283613c4cf6aac9480cc3637844e0e3d896cbd934e5949ff530741",
+    "development_caches": {
+      "articles.sqlite3": "ba420a987d9cd9d5a741f3a9ee2a2dcc90def8a4d4ac96da5ad3fcf98111a8ae",
+      "phase06b_team.sqlite3": "ca3a1aeeae2f2908aa2589b8d2426404e2e5ec804a50d326b5db94c377db6425"
+    },
+    "protocol": "4535f2be9171ee5c292179f412c4692dc1c1f08cb6d59d15c3cc5c0f06e228e9",
+    "audit_sha256": "ff23c9f15f6754c422db4b62384028f094bd3f2c50638cbce32a9474d17bc809",
+    "review_sha256": "89ccedc7ccdea4ec06c308255ccf0710638fda9af714edb7f9f5914844e94af8",
+    "timestamp_sidecar_sha256": "9813194b2d56a9bd54122aac8c4ee3e3052f42cdf6ead35f8f8fb4749791599b",
+    "kalshi_sha256": "efeb5b1e8874fd6cdb4429bcadef5831de0bcb82cc7a3b7e6434dec7afff4767",
+    "kalshi_market_metadata_sha256": null,
+    "development_manifest_sha256": "586c5c16aebd136975143c17f44a7503b7679ce1a8593f2d9409b24c0c7d3483",
+    "cohorts": [
+      {
+        "family": "bookmaker_early",
+        "season": "2526",
+        "cohort": "original",
+        "eligible": 1784,
+        "ids_sha256": "0a33b07613325331cd21c38daf735392dcaefdf77c27602decd67902f7466777"
+      },
+      {
+        "family": "bookmaker_early",
+        "season": "2526",
+        "cohort": "integrity_screened",
+        "eligible": 1242,
+        "ids_sha256": "6ffffb1012e608ac87bd2e0180b6e1f4680d700df2f84ea589c76d86b401f88b"
+      },
+      {
+        "family": "bookmaker_early",
+        "season": "2627",
+        "cohort": "original",
+        "eligible": 548,
+        "ids_sha256": "0e822ad4d0f0fda1b23d85f5fd15d191cf24d12e1049d804e9820988274b9d73"
+      },
+      {
+        "family": "bookmaker_early",
+        "season": "2627",
+        "cohort": "integrity_screened",
+        "eligible": 375,
+        "ids_sha256": "852eff7553a66adcc96b828647445c8d84d53886f0b28345851501d34272ea1b"
+      },
+      {
+        "family": "bookmaker_closing",
+        "season": "2526",
+        "cohort": "original",
+        "eligible": 2271,
+        "ids_sha256": "c9ae427f6007cdf846d10111d3947d30c61ac9903e6d28a45a66e6dbc47f2264"
+      },
+      {
+        "family": "bookmaker_closing",
+        "season": "2526",
+        "cohort": "integrity_screened",
+        "eligible": 1928,
+        "ids_sha256": "5dec21be5b268e49629584e6ee540375d8432bc0dd4bf168d3c5d5cc7dccc2d7"
+      },
+      {
+        "family": "bookmaker_closing",
+        "season": "2627",
+        "cohort": "original",
+        "eligible": 676,
+        "ids_sha256": "064c650739e4bef14ab71a871a9425a597b3fce2c536c1b900aa6ae76eece04f"
+      },
+      {
+        "family": "bookmaker_closing",
+        "season": "2627",
+        "cohort": "integrity_screened",
+        "eligible": 536,
+        "ids_sha256": "dc71f76758d5acdfe3ab9d12960ffe13dc82e17c88d8094869b6f660ac9c0ac6"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2526",
+        "cohort": "original",
+        "eligible": 2130,
+        "ids_sha256": "8387bc89c76f0891be46a1e92c3b588cdba2f037c28e7554de4dad5b0c2f0794"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2526",
+        "cohort": "integrity_screened",
+        "eligible": 1804,
+        "ids_sha256": "30676377ecfd876a25d53d60ea6971e8d9ba3b916453bd59671afd18f0fb09f7"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2526",
+        "cohort": "ko_15m",
+        "eligible": 1181,
+        "ids_sha256": "5766bd426c3e499d0917c007acd89f7390b14113e09410baa60ce71c10380a9a"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2526",
+        "cohort": "ko_15m_integrity_screened",
+        "eligible": 976,
+        "ids_sha256": "621a52019af7809a3bee02e282bd03489c1e344f9731e944238f166ee74d5037"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2627",
+        "cohort": "original",
+        "eligible": 676,
+        "ids_sha256": "064c650739e4bef14ab71a871a9425a597b3fce2c536c1b900aa6ae76eece04f"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2627",
+        "cohort": "integrity_screened",
+        "eligible": 536,
+        "ids_sha256": "dc71f76758d5acdfe3ab9d12960ffe13dc82e17c88d8094869b6f660ac9c0ac6"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2627",
+        "cohort": "ko_15m",
+        "eligible": 345,
+        "ids_sha256": "24bd2522329d80a972ea5742789d9e8eb88e1770337df07ade67fd57a99cba3d"
+      },
+      {
+        "family": "matched_transfer",
+        "season": "2627",
+        "cohort": "ko_15m_integrity_screened",
+        "eligible": 245,
+        "ids_sha256": "0cd9fca2e0b30967317eb314dca0cbccd7c75d3abdca0123b99907a018af442d"
+      },
+      {
+        "family": "market_pool",
+        "season": "2526",
+        "cohort": "original",
+        "eligible": 2117,
+        "ids_sha256": "711735fda5a24f02601d754fbdf3aaf71dfd30d09189f88340e3aa3a9360e43d"
+      },
+      {
+        "family": "market_pool",
+        "season": "2526",
+        "cohort": "integrity_screened",
+        "eligible": 1791,
+        "ids_sha256": "fff25d092e783d7cf1bed2f1e1b0c469ef9ebd6e815d590743e4dcacf3001fc7"
+      },
+      {
+        "family": "market_pool",
+        "season": "2526",
+        "cohort": "ko_15m",
+        "eligible": 1171,
+        "ids_sha256": "429e46c7472a429d6ce1e7c6d4ed4715b80982f3cf520bd8a771387c66e66096"
+      },
+      {
+        "family": "market_pool",
+        "season": "2526",
+        "cohort": "ko_15m_integrity_screened",
+        "eligible": 966,
+        "ids_sha256": "ef36322291939c1787c7db1a30f39815766e1adee857050a4dbffc914c357d1b"
+      },
+      {
+        "family": "market_pool",
+        "season": "2627",
+        "cohort": "original",
+        "eligible": 676,
+        "ids_sha256": "064c650739e4bef14ab71a871a9425a597b3fce2c536c1b900aa6ae76eece04f"
+      },
+      {
+        "family": "market_pool",
+        "season": "2627",
+        "cohort": "integrity_screened",
+        "eligible": 536,
+        "ids_sha256": "dc71f76758d5acdfe3ab9d12960ffe13dc82e17c88d8094869b6f660ac9c0ac6"
+      },
+      {
+        "family": "market_pool",
+        "season": "2627",
+        "cohort": "ko_15m",
+        "eligible": 345,
+        "ids_sha256": "24bd2522329d80a972ea5742789d9e8eb88e1770337df07ade67fd57a99cba3d"
+      },
+      {
+        "family": "market_pool",
+        "season": "2627",
+        "cohort": "ko_15m_integrity_screened",
+        "eligible": 245,
+        "ids_sha256": "0cd9fca2e0b30967317eb314dca0cbccd7c75d3abdca0123b99907a018af442d"
+      }
+    ]
+  },
+  "fit_status": {
+    "bookmaker_early": {
+      "training": {
+        "first_test_prediction_at": "2025-08-08T14:00:00+00:00",
+        "first_check_prediction_at": "2026-08-14T14:00:00+00:00",
+        "last_training_outcome_available_at": "2025-05-25T22:00:00+00:00",
+        "development_candidates": 7364,
+        "training_matches": 7364,
+        "purged_at_or_after_cutoff": 0,
+        "training_ids_sha256": "bea631a12ccaf4956f6719463bc8c37caec9b15ddcd6dcc98a8756013baff104"
+      },
+      "models": {
+        "F0": {
+          "status": "complete",
+          "seconds": 3.7999998312443495e-06
+        },
+        "F1": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 11,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "seconds": 0.012148400000114634
+        },
+        "F2": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 13,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.015260199999829638
+        },
+        "F3": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 21,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.4991046000004644
+        },
+        "H1_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 11,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.013630799999191368
+        },
+        "H2_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 20,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.4770803999999771
+        },
+        "H3_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 24,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.261194499999874
+        },
+        "H4_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.550845499999923
+        },
+        "H5_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 26,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.4192980999996507
+        },
+        "H5_no_author_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 25,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.328932100000202
+        },
+        "H5_no_history_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 25,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.258667900000546
+        },
+        "H5_no_minilm_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.557169700000486
+        },
+        "H5_no_tfidf_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.29195069999968837
+        },
+        "H5_no_denis": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 31,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.5709701000005225
+        },
+        "H7_without_tone": {
+          "status": "complete",
+          "completed_iterations": 400,
+          "seconds": 9.222179499999584
+        },
+        "Denis_market": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "seconds": 0.017314500000793487
+        },
+        "Denis_picks": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 48,
+          "seconds": 0.03146840000044904
+        },
+        "Denis_text": {
+          "status": "unavailable",
+          "reason": "The local Harvard IV dictionary is missing"
+        },
+        "Denis_text_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 46,
+          "seconds": 0.03048029999990831
+        }
+      },
+      "provenance": {
+        "attribution": [
+          "59b8b9690b6aa604775d2fd844bae3612dc1599eca8379072bf3fdf9889946d5",
+          "69a389ae04de3996cca1298268425f9b93532517d67ace0338390ea4ca04d625"
+        ],
+        "encoder": {
+          "model": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+          "dimensions": 384,
+          "tokenizer": {
+            "class": "BertTokenizerFast",
+            "is_fast": true,
+            "model_max_length": 256,
+            "max_input_tokens": 256,
+            "special_tokens_per_chunk": 2,
+            "special_token_ids": [
+              100,
+              102,
+              0,
+              101,
+              103
+            ],
+            "padding_side": "right",
+            "vocab_size": 30522,
+            "do_lower_case": true
+          },
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "sentence-transformers": "5.1.2",
+            "transformers": "4.57.6",
+            "tokenizers": "0.22.2",
+            "huggingface-hub": "0.36.2",
+            "safetensors": "0.8.0"
+          }
+        },
+        "embedding_runtime": {
+          "device": "cuda",
+          "cuda_version": "12.8",
+          "cuda_device": "NVIDIA GeForce RTX 4090 Laptop GPU",
+          "inference_batch_size": 64,
+          "encoder_load_seconds": 5.513347299999623
+        },
+        "embedding_partitions": [
+          {
+            "global": {
+              "articles": 7364,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 0,
+                "text_team_news": 3,
+                "text_head_to_head": 7363
+              },
+              "dimensions": 384,
+              "total_chunks": 31885,
+              "new_chunks": 0,
+              "mean_chunks": 4.329847908745247,
+              "p95_chunks": 5.0,
+              "max_chunks": 9,
+              "cache_hits": 7364,
+              "cache_misses": 0,
+              "article_cache_key_fingerprint": "64d6229b47da7e978c442a84afba0d3abbbf433b85d4415cf12d0bef18a1770a",
+              "generation_devices": {
+                "cuda": 7364
+              },
+              "inference_and_pooling_seconds": 0.0,
+              "total_seconds": 1.1001655999998547
+            },
+            "team": {
+              "articles": 14728,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 1023,
+                "text_team_news": 6,
+                "text_head_to_head": 14727
+              },
+              "dimensions": 384,
+              "total_chunks": 29027,
+              "new_chunks": 0,
+              "mean_chunks": 1.9708718087995654,
+              "p95_chunks": 2.0,
+              "max_chunks": 5,
+              "cache_hits": 14728,
+              "cache_misses": 0,
+              "article_cache_key_fingerprint": "4ec29bf97223ba28713b7458e34c2466a043b18ee87b7b75062c5c1b24b9a0d4",
+              "generation_devices": {
+                "cuda": 14728
+              },
+              "inference_and_pooling_seconds": 0.0,
+              "total_seconds": 1.739662099999805
+            }
+          },
+          {
+            "global": {
+              "articles": 2332,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 1,
+                "text_team_news": 0,
+                "text_head_to_head": 2332
+              },
+              "dimensions": 384,
+              "total_chunks": 9746,
+              "new_chunks": 9746,
+              "mean_chunks": 4.179245283018868,
+              "p95_chunks": 5.0,
+              "max_chunks": 7,
+              "cache_hits": 0,
+              "cache_misses": 2332,
+              "article_cache_key_fingerprint": "5686f0490e14f912d75078940bbb2cff09836fd22cd785318954630ca6b642fc",
+              "generation_devices": {
+                "cuda": 2332
+              },
+              "inference_and_pooling_seconds": 7.87973189999957,
+              "total_seconds": 8.622978100000182
+            },
+            "team": {
+              "articles": 4664,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 3,
+                "text_team_news": 1,
+                "text_head_to_head": 4664
+              },
+              "dimensions": 384,
+              "total_chunks": 9439,
+              "new_chunks": 9439,
+              "mean_chunks": 2.0237993138936536,
+              "p95_chunks": 2.0,
+              "max_chunks": 3,
+              "cache_hits": 0,
+              "cache_misses": 4664,
+              "article_cache_key_fingerprint": "8fcd6138755641784fef6db29dd6c3f9f63c837f9921afa15a6ef0eb7f807d10",
+              "generation_devices": {
+                "cuda": 4664
+              },
+              "inference_and_pooling_seconds": 4.9271101000013005,
+              "total_seconds": 6.123657699999967
+            }
+          }
+        ]
+      }
+    },
+    "bookmaker_closing": {
+      "training": {
+        "first_test_prediction_at": "2025-08-08T19:00:00+00:00",
+        "first_check_prediction_at": "2026-08-14T19:00:00+00:00",
+        "last_training_outcome_available_at": "2025-05-25T22:00:00+00:00",
+        "development_candidates": 9355,
+        "training_matches": 9355,
+        "purged_at_or_after_cutoff": 0,
+        "training_ids_sha256": "549195d19b464290c5a68de61b8ee72d63503798b405972de7333b40861f33b2"
+      },
+      "models": {
+        "F0": {
+          "status": "complete",
+          "seconds": 3.9000005926936865e-06
+        },
+        "F1": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 11,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.015726099999483267
+        },
+        "F2": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.01803860000018176
+        },
+        "F3": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.4088793999999325
+        },
+        "H1_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.031539100000372855
+        },
+        "H2_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.6614108999992823
+        },
+        "H3_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.6010707000004913
+        },
+        "H4_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.8429998999999953
+        },
+        "H5_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.8885049000000436
+        },
+        "H5_no_author_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.915221900000688
+        },
+        "H5_no_history_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 27,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.8589126999995642
+        },
+        "H5_no_minilm_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.8412285000003976
+        },
+        "H5_no_tfidf_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.4959333999995579
+        },
+        "H5_no_denis": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 30,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.9251328999998805
+        },
+        "H7_without_tone": {
+          "status": "complete",
+          "completed_iterations": 400,
+          "seconds": 10.672444699999687
+        },
+        "Denis_market": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 24,
+          "seconds": 0.021385900000495894
+        },
+        "Denis_picks": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 49,
+          "seconds": 0.03759970000010071
+        },
+        "Denis_text": {
+          "status": "unavailable",
+          "reason": "The local Harvard IV dictionary is missing"
+        },
+        "Denis_text_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 50,
+          "seconds": 0.039641000000301574
+        }
+      },
+      "provenance": {
+        "attribution": [
+          "59b8b9690b6aa604775d2fd844bae3612dc1599eca8379072bf3fdf9889946d5",
+          "59b311f28ccd52c514b6c057c5864e77122d033930b50b6415aba2fbb17e8211"
+        ],
+        "encoder": {
+          "model": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+          "dimensions": 384,
+          "tokenizer": {
+            "class": "BertTokenizerFast",
+            "is_fast": true,
+            "model_max_length": 256,
+            "max_input_tokens": 256,
+            "special_tokens_per_chunk": 2,
+            "special_token_ids": [
+              100,
+              102,
+              0,
+              101,
+              103
+            ],
+            "padding_side": "right",
+            "vocab_size": 30522,
+            "do_lower_case": true
+          },
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "sentence-transformers": "5.1.2",
+            "transformers": "4.57.6",
+            "tokenizers": "0.22.2",
+            "huggingface-hub": "0.36.2",
+            "safetensors": "0.8.0"
+          }
+        },
+        "embedding_runtime": {
+          "device": "cuda",
+          "cuda_version": "12.8",
+          "cuda_device": "NVIDIA GeForce RTX 4090 Laptop GPU",
+          "inference_batch_size": 64,
+          "encoder_load_seconds": 0.08606580000014219
+        },
+        "embedding_partitions": [
+          {
+            "global": {
+              "articles": 9355,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 1,
+                "text_team_news": 4,
+                "text_head_to_head": 9354
+              },
+              "dimensions": 384,
+              "total_chunks": 40621,
+              "new_chunks": 0,
+              "mean_chunks": 4.342169962586852,
+              "p95_chunks": 5.0,
+              "max_chunks": 9,
+              "cache_hits": 9355,
+              "cache_misses": 0,
+              "article_cache_key_fingerprint": "0e001fec2611055b6e5e2e23002c8b57b26f04145c8017472633cf234d2727d0",
+              "generation_devices": {
+                "cuda": 9355
+              },
+              "inference_and_pooling_seconds": 0.0,
+              "total_seconds": 1.5271787000001495
+            },
+            "team": {
+              "articles": 18710,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 1286,
+                "text_team_news": 8,
+                "text_head_to_head": 18709
+              },
+              "dimensions": 384,
+              "total_chunks": 36831,
+              "new_chunks": 0,
+              "mean_chunks": 1.9685195082843399,
+              "p95_chunks": 2.0,
+              "max_chunks": 5,
+              "cache_hits": 18710,
+              "cache_misses": 0,
+              "article_cache_key_fingerprint": "e5aa01946ae169465edb68bc9a7ee29116668715c7e0e62f9915185d15647b3a",
+              "generation_devices": {
+                "cuda": 18710
+              },
+              "inference_and_pooling_seconds": 0.0,
+              "total_seconds": 2.361325100000613
+            }
+          },
+          {
+            "global": {
+              "articles": 2947,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 1,
+                "text_team_news": 0,
+                "text_head_to_head": 2947
+              },
+              "dimensions": 384,
+              "total_chunks": 12387,
+              "new_chunks": 12387,
+              "mean_chunks": 4.203257550050899,
+              "p95_chunks": 5.0,
+              "max_chunks": 7,
+              "cache_hits": 0,
+              "cache_misses": 2947,
+              "article_cache_key_fingerprint": "55529fd58e8749fd5a1b2fa2e8d8ef3b6c85041c6b1a4b43b9f40a8cb6efc5c4",
+              "generation_devices": {
+                "cuda": 2947
+              },
+              "inference_and_pooling_seconds": 9.95539269999972,
+              "total_seconds": 10.95977210000001
+            },
+            "team": {
+              "articles": 5894,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 5,
+                "text_team_news": 1,
+                "text_head_to_head": 5894
+              },
+              "dimensions": 384,
+              "total_chunks": 11924,
+              "new_chunks": 11924,
+              "mean_chunks": 2.023074312860536,
+              "p95_chunks": 2.0,
+              "max_chunks": 3,
+              "cache_hits": 0,
+              "cache_misses": 5894,
+              "article_cache_key_fingerprint": "3f23d04d9dd6fbc3b04c9871395eae50a2f8af35d51468dd6785b7ce1520b51a",
+              "generation_devices": {
+                "cuda": 5894
+              },
+              "inference_and_pooling_seconds": 6.251607200001672,
+              "total_seconds": 9.577231700000084
+            }
+          }
+        ]
+      }
+    },
+    "matched_transfer": {
+      "training": {
+        "first_test_prediction_at": "2025-08-08T19:00:00+00:00",
+        "first_check_prediction_at": "2026-08-14T19:00:00+00:00",
+        "last_training_outcome_available_at": "2025-05-25T22:00:00+00:00",
+        "development_candidates": 9355,
+        "training_matches": 9355,
+        "purged_at_or_after_cutoff": 0,
+        "training_ids_sha256": "549195d19b464290c5a68de61b8ee72d63503798b405972de7333b40861f33b2"
+      },
+      "models": {
+        "F0": {
+          "status": "complete",
+          "seconds": 2.200000380980782e-06
+        },
+        "F1": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 11,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.014916600000105973
+        },
+        "F2": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.018911199999820383
+        },
+        "F3": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.46123850000003586
+        },
+        "H1_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.034924900000078196
+        },
+        "H2_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.6985451000000467
+        },
+        "H3_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.804744699999901
+        },
+        "H4_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.9155111000000034
+        },
+        "H5_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 2.1250867999997354
+        },
+        "H5_no_author_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 2.109895599999618
+        },
+        "H5_no_history_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 27,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 2.128402399999686
+        },
+        "H5_no_minilm_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.9082189999999173
+        },
+        "H5_no_tfidf_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.5426551999998992
+        },
+        "H5_no_denis": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 30,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 2.1363542999997662
+        },
+        "H7_without_tone": {
+          "status": "complete",
+          "completed_iterations": 400,
+          "seconds": 11.457385700000486
+        },
+        "Denis_market": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 24,
+          "seconds": 0.024279999999635038
+        },
+        "Denis_picks": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 49,
+          "seconds": 0.041755499999453605
+        },
+        "Denis_text": {
+          "status": "unavailable",
+          "reason": "The local Harvard IV dictionary is missing"
+        },
+        "Denis_text_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 50,
+          "seconds": 0.04258570000001782
+        }
+      },
+      "provenance": {
+        "attribution": [
+          "59b8b9690b6aa604775d2fd844bae3612dc1599eca8379072bf3fdf9889946d5",
+          "59b311f28ccd52c514b6c057c5864e77122d033930b50b6415aba2fbb17e8211"
+        ],
+        "encoder": {
+          "model": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+          "dimensions": 384,
+          "tokenizer": {
+            "class": "BertTokenizerFast",
+            "is_fast": true,
+            "model_max_length": 256,
+            "max_input_tokens": 256,
+            "special_tokens_per_chunk": 2,
+            "special_token_ids": [
+              100,
+              102,
+              0,
+              101,
+              103
+            ],
+            "padding_side": "right",
+            "vocab_size": 30522,
+            "do_lower_case": true
+          },
+          "versions": {
+            "torch": "2.8.0+cu128",
+            "sentence-transformers": "5.1.2",
+            "transformers": "4.57.6",
+            "tokenizers": "0.22.2",
+            "huggingface-hub": "0.36.2",
+            "safetensors": "0.8.0"
+          }
+        },
+        "embedding_runtime": {
+          "device": "cuda",
+          "cuda_version": "12.8",
+          "cuda_device": "NVIDIA GeForce RTX 4090 Laptop GPU",
+          "inference_batch_size": 64,
+          "encoder_load_seconds": 0.09155550000014046
+        },
+        "embedding_partitions": [
+          {
+            "global": {
+              "articles": 9355,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 1,
+                "text_team_news": 4,
+                "text_head_to_head": 9354
+              },
+              "dimensions": 384,
+              "total_chunks": 40621,
+              "new_chunks": 0,
+              "mean_chunks": 4.342169962586852,
+              "p95_chunks": 5.0,
+              "max_chunks": 9,
+              "cache_hits": 9355,
+              "cache_misses": 0,
+              "article_cache_key_fingerprint": "0e001fec2611055b6e5e2e23002c8b57b26f04145c8017472633cf234d2727d0",
+              "generation_devices": {
+                "cuda": 9355
+              },
+              "inference_and_pooling_seconds": 0.0,
+              "total_seconds": 1.5120272000003752
+            },
+            "team": {
+              "articles": 18710,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 1286,
+                "text_team_news": 8,
+                "text_head_to_head": 18709
+              },
+              "dimensions": 384,
+              "total_chunks": 36831,
+              "new_chunks": 0,
+              "mean_chunks": 1.9685195082843399,
+              "p95_chunks": 2.0,
+              "max_chunks": 5,
+              "cache_hits": 18710,
+              "cache_misses": 0,
+              "article_cache_key_fingerprint": "e5aa01946ae169465edb68bc9a7ee29116668715c7e0e62f9915185d15647b3a",
+              "generation_devices": {
+                "cuda": 18710
+              },
+              "inference_and_pooling_seconds": 0.0,
+              "total_seconds": 2.3716940000003888
+            }
+          },
+          {
+            "global": {
+              "articles": 2947,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 1,
+                "text_team_news": 0,
+                "text_head_to_head": 2947
+              },
+              "dimensions": 384,
+              "total_chunks": 12387,
+              "new_chunks": 0,
+              "mean_chunks": 4.203257550050899,
+              "p95_chunks": 5.0,
+              "max_chunks": 7,
+              "cache_hits": 2947,
+              "cache_misses": 0,
+              "article_cache_key_fingerprint": "55529fd58e8749fd5a1b2fa2e8d8ef3b6c85041c6b1a4b43b9f40a8cb6efc5c4",
+              "generation_devices": {
+                "cuda": 2947
+              },
+              "inference_and_pooling_seconds": 0.0,
+              "total_seconds": 0.45071199999983946
+            },
+            "team": {
+              "articles": 5894,
+              "coverage": 1.0,
+              "empty_articles": 0,
+              "empty_sections": {
+                "text_preview": 5,
+                "text_team_news": 1,
+                "text_head_to_head": 5894
+              },
+              "dimensions": 384,
+              "total_chunks": 11924,
+              "new_chunks": 0,
+              "mean_chunks": 2.023074312860536,
+              "p95_chunks": 2.0,
+              "max_chunks": 3,
+              "cache_hits": 5894,
+              "cache_misses": 0,
+              "article_cache_key_fingerprint": "3f23d04d9dd6fbc3b04c9871395eae50a2f8af35d51468dd6785b7ce1520b51a",
+              "generation_devices": {
+                "cuda": 5894
+              },
+              "inference_and_pooling_seconds": 0.0,
+              "total_seconds": 0.717359000000215
+            }
+          }
+        ]
+      }
+    }
+  }
+}

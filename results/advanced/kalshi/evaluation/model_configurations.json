@@ -1,0 +1,313 @@
+{
+  "F0": {
+    "kind": "raw"
+  },
+  "M1": {
+    "kind": "logistic",
+    "l2": 0.001
+  },
+  "F1": {
+    "kind": "residual",
+    "blocks": {
+      "market": 0.1
+    }
+  },
+  "F2": {
+    "kind": "residual",
+    "blocks": {
+      "market_and_picks": 1.0
+    }
+  },
+  "F3": {
+    "kind": "residual",
+    "blocks": {
+      "market_and_picks": 1.0,
+      "side_tfidf": 1.0
+    }
+  },
+  "M4_phase04": {
+    "kind": "residual",
+    "blocks": {
+      "market": 0.1,
+      "global_tfidf": 0.4
+    }
+  },
+  "M5_phase04": {
+    "kind": "residual",
+    "blocks": {
+      "market_and_picks": 0.1,
+      "global_tfidf": 0.4
+    }
+  },
+  "M4": {
+    "kind": "residual",
+    "blocks": {
+      "market": 0.1,
+      "global_tfidf": 1.0
+    }
+  },
+  "M5": {
+    "kind": "residual",
+    "blocks": {
+      "market_and_picks": 1.0,
+      "global_tfidf": 1.0
+    }
+  },
+  "M6": {
+    "kind": "residual",
+    "blocks": {
+      "market": 0.1,
+      "global_minilm": 0.1
+    }
+  },
+  "M7": {
+    "kind": "residual",
+    "blocks": {
+      "market_and_picks": 1.0,
+      "global_minilm": 0.1
+    }
+  },
+  "market_picks_team_minilm": {
+    "kind": "residual",
+    "blocks": {
+      "market_and_picks": 1.0,
+      "team_minilm": 1.0
+    }
+  },
+  "market_history": {
+    "kind": "residual",
+    "blocks": {
+      "market": 0.1,
+      "history": 10.0
+    }
+  },
+  "market_history_picks": {
+    "kind": "residual",
+    "blocks": {
+      "market_and_picks": 1.0,
+      "history": 10.0
+    }
+  },
+  "market_history_picks_team_text": {
+    "kind": "residual",
+    "blocks": {
+      "market_and_picks": 1.0,
+      "history": 10.0,
+      "side_tfidf": 1.0
+    }
+  },
+  "linear_picks_author": {
+    "kind": "residual",
+    "blocks": {
+      "market_and_picks": 1.0,
+      "author": 10.0
+    }
+  },
+  "linear_history_picks_author": {
+    "kind": "residual",
+    "blocks": {
+      "market_and_picks": 1.0,
+      "history": 10.0,
+      "author": 10.0
+    }
+  },
+  "classical_nlp": {
+    "kind": "residual",
+    "blocks": {
+      "market_and_picks": 1.0,
+      "classical": 10.0
+    }
+  },
+  "Denis_market": {
+    "kind": "denis",
+    "columns": [],
+    "C": "infinite",
+    "tol": 1e-10,
+    "max_iter": 10000
+  },
+  "Denis_picks": {
+    "kind": "denis",
+    "columns": [
+      "pick_home",
+      "pick_draw",
+      "pick_goal_diff"
+    ],
+    "C": "infinite",
+    "tol": 1e-10,
+    "max_iter": 10000
+  },
+  "Denis_text": {
+    "kind": "denis",
+    "columns": [
+      "pick_home",
+      "pick_draw",
+      "pick_goal_diff",
+      "legacy_full"
+    ],
+    "C": "infinite",
+    "tol": 1e-10,
+    "max_iter": 10000
+  },
+  "Denis_text_without_tone": {
+    "kind": "denis",
+    "columns": [
+      "pick_home",
+      "pick_draw",
+      "pick_goal_diff",
+      "legacy_partial"
+    ],
+    "C": "infinite",
+    "tol": 1e-10,
+    "max_iter": 10000
+  },
+  "cat_A": {
+    "kind": "catboost",
+    "blocks": [
+      "book"
+    ],
+    "parameters": {
+      "loss_function": "MultiClass",
+      "classes_count": 3,
+      "task_type": "CPU",
+      "boosting_type": "Plain",
+      "bootstrap_type": "No",
+      "random_strength": 1.0,
+      "random_seed": 70107,
+      "thread_count": 4,
+      "allow_writing_files": false,
+      "verbose": false,
+      "use_best_model": false,
+      "depth": 2,
+      "iterations": 400,
+      "learning_rate": 0.035,
+      "l2_leaf_reg": 30.0
+    }
+  },
+  "blend_A": {
+    "kind": "blend",
+    "model": "cat_A",
+    "alpha": 0.0
+  },
+  "cat_B": {
+    "kind": "catboost",
+    "blocks": [
+      "book",
+      "picks"
+    ],
+    "parameters": {
+      "loss_function": "MultiClass",
+      "classes_count": 3,
+      "task_type": "CPU",
+      "boosting_type": "Plain",
+      "bootstrap_type": "No",
+      "random_strength": 1.0,
+      "random_seed": 70107,
+      "thread_count": 4,
+      "allow_writing_files": false,
+      "verbose": false,
+      "use_best_model": false,
+      "depth": 2,
+      "iterations": 400,
+      "learning_rate": 0.035,
+      "l2_leaf_reg": 30.0
+    }
+  },
+  "blend_B": {
+    "kind": "blend",
+    "model": "cat_B",
+    "alpha": 0.0
+  },
+  "cat_C": {
+    "kind": "catboost",
+    "blocks": [
+      "book",
+      "picks",
+      "history"
+    ],
+    "parameters": {
+      "loss_function": "MultiClass",
+      "classes_count": 3,
+      "task_type": "CPU",
+      "boosting_type": "Plain",
+      "bootstrap_type": "No",
+      "random_strength": 1.0,
+      "random_seed": 70107,
+      "thread_count": 4,
+      "allow_writing_files": false,
+      "verbose": false,
+      "use_best_model": false,
+      "depth": 2,
+      "iterations": 400,
+      "learning_rate": 0.035,
+      "l2_leaf_reg": 30.0
+    }
+  },
+  "blend_C": {
+    "kind": "blend",
+    "model": "cat_C",
+    "alpha": 0.0
+  },
+  "cat_D": {
+    "kind": "catboost",
+    "blocks": [
+      "book",
+      "picks",
+      "history",
+      "author"
+    ],
+    "parameters": {
+      "loss_function": "MultiClass",
+      "classes_count": 3,
+      "task_type": "CPU",
+      "boosting_type": "Plain",
+      "bootstrap_type": "No",
+      "random_strength": 1.0,
+      "random_seed": 70107,
+      "thread_count": 4,
+      "allow_writing_files": false,
+      "verbose": false,
+      "use_best_model": false,
+      "depth": 2,
+      "iterations": 400,
+      "learning_rate": 0.035,
+      "l2_leaf_reg": 30.0
+    }
+  },
+  "blend_D": {
+    "kind": "blend",
+    "model": "cat_D",
+    "alpha": 0.0
+  },
+  "cat_E": {
+    "kind": "catboost",
+    "blocks": [
+      "book",
+      "picks",
+      "history",
+      "author",
+      "team_text_svd"
+    ],
+    "parameters": {
+      "loss_function": "MultiClass",
+      "classes_count": 3,
+      "task_type": "CPU",
+      "boosting_type": "Plain",
+      "bootstrap_type": "No",
+      "random_strength": 1.0,
+      "random_seed": 70107,
+      "thread_count": 4,
+      "allow_writing_files": false,
+      "verbose": false,
+      "use_best_model": false,
+      "depth": 2,
+      "iterations": 400,
+      "learning_rate": 0.035,
+      "l2_leaf_reg": 30.0
+    }
+  },
+  "blend_E": {
+    "kind": "blend",
+    "model": "cat_E",
+    "alpha": 0.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "proposed",
+  "approved_by": null,
+  "approved_at": null,
+  "experiment": "denis-original-kalshi-group-rules",
+  "group_agreed": null,
+  "plan_sha256": "0c6df90f7522830df673a2a9a9d96cd27d4e32461bef8a8d5cc3b71da8d73317",
+  "analysis_sha256": "cb354adda30ed7a520eba063e24ab56b59f461ec5516c828b44ca82c9ef15be4",
+  "input_sha256": {
+    "kalshi": "efeb5b1e8874fd6cdb4429bcadef5831de0bcb82cc7a3b7e6434dec7afff4767",
+    "matches": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9",
+    "features": "409218ab4e754bc751b74d471342d16b0c6a9708a5dbf40f088003a9de4ed842"
+  }
+}

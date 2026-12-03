@@ -1,0 +1,167 @@
+{
+  "by_season": {
+    "2122": {
+      "parsed": 25
+    },
+    "2223": {
+      "parsed": 25
+    },
+    "2324": {
+      "parsed": 25
+    },
+    "2425": {
+      "parsed": 25
+    }
+  },
+  "manifest_used": true,
+  "observations": {
+    "new_review_flags": {
+      "clear": 100
+    },
+    "parse_status": {
+      "parsed": 100
+    },
+    "prediction": {
+      "same": 100
+    },
+    "prediction_result": {
+      "same": 100
+    },
+    "reference_review_flags": {
+      "clear": 100
+    },
+    "review_flags": {
+      "clear": 100
+    },
+    "text/pick_text": {
+      "same": 100
+    },
+    "text/text_head_to_head": {
+      "same": 100
+    },
+    "text/text_intro": {
+      "same": 100
+    },
+    "text/text_other": {
+      "same": 100
+    },
+    "text/text_preview": {
+      "same": 100
+    },
+    "text/text_team_news": {
+      "same": 100
+    },
+    "text/text_verdict": {
+      "same": 100
+    },
+    "text/title": {
+      "same": 100
+    },
+    "text_any": {
+      "same": 100
+    },
+    "text_body": {
+      "same": 100
+    },
+    "timestamp_precision/dateModified": {
+      "second": 100
+    },
+    "timestamp_precision/datePublished": {
+      "second": 100
+    },
+    "timestamp_precision/fetched_at": {
+      "second": 100
+    },
+    "timestamp_source/dateModified": {
+      "json_ld": 100
+    },
+    "timestamp_source/datePublished": {
+      "json_ld": 100
+    },
+    "timestamp_source/fetched_at": {
+      "manifest:fetched_at": 100
+    },
+    "timestamp_status/dateModified": {
+      "resolved": 100
+    },
+    "timestamp_status/datePublished": {
+      "resolved": 100
+    },
+    "timestamp_status/fetched_at": {
+      "resolved": 100
+    },
+    "timestamp_timezone_basis/dateModified": {
+      "explicit_offset": 100
+    },
+    "timestamp_timezone_basis/datePublished": {
+      "explicit_offset": 100
+    },
+    "timestamp_timezone_basis/fetched_at": {
+      "explicit_offset": 100
+    },
+    "timing/dateModified_vs_datePublished": {
+      "after": 100
+    },
+    "timing/dateModified_vs_estimated_early_cutoff": {
+      "after": 100
+    },
+    "timing/dateModified_vs_kickoff": {
+      "after": 100
+    },
+    "timing/dateModified_vs_matched_published": {
+      "after": 100
+    },
+    "timing/dateModified_vs_preview_published": {
+      "after": 100
+    },
+    "timing/datePublished_vs_estimated_early_cutoff": {
+      "after": 28,
+      "before": 72
+    },
+    "timing/datePublished_vs_kickoff": {
+      "before": 100
+    },
+    "timing/datePublished_vs_matched_published": {
+      "same": 100
+    },
+    "timing/datePublished_vs_preview_published": {
+      "same": 100
+    },
+    "timing/fetched_at_vs_dateModified": {
+      "after": 100
+    },
+    "timing/fetched_at_vs_datePublished": {
+      "after": 100
+    },
+    "timing/fetched_at_vs_estimated_early_cutoff": {
+      "after": 100
+    },
+    "timing/fetched_at_vs_kickoff": {
+      "after": 100
+    },
+    "timing/fetched_at_vs_matched_published": {
+      "after": 100
+    },
+    "timing/fetched_at_vs_preview_published": {
+      "after": 100
+    }
+  },
+  "reference_timing": {
+    "estimated_early_cutoff_vs_kickoff": {
+      "before": 100
+    },
+    "preview_published_vs_estimated_early_cutoff": {
+      "after": 28,
+      "before": 72
+    },
+    "preview_published_vs_kickoff": {
+      "before": 100
+    },
+    "preview_published_vs_matched_published": {
+      "same": 100
+    }
+  },
+  "runtime_seconds": 24.836,
+  "selected": 100,
+  "version": "pilot_download"
+}

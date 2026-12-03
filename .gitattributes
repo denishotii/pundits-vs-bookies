@@ -1,0 +1,11 @@
+# Keep the saved output bytes, including line endings used by replay hashes.
+/data/final_integrity/*.json -text
+/data/final_integrity/review/*.json -text
+/notebooks/advanced_ml_research.html -text
+/notebooks/advanced_ml_research.ipynb -text
+/results/advanced/closing/*.csv -text
+/results/advanced/early/*.csv -text
+/results/advanced/final/evaluation/** -text
+/results/advanced/html_integrity/*.json -text
+/results/advanced/hybrid/** -text
+/results/advanced/kalshi/** -text

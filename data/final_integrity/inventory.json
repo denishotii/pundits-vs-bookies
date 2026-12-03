@@ -1,0 +1,114 @@
+{
+  "dates_without_html": 0,
+  "download_status": {
+    "200": 5,
+    "saved": 44943
+  },
+  "fetch_max_utc": "2026-11-22T03:25:28+00:00",
+  "fetch_min_utc": "2026-11-16T20:26:00+00:00",
+  "historical_inputs_unchanged": true,
+  "historical_inventory": {
+    "rows": 44948,
+    "unique_ids": 44948
+  },
+  "historical_previews": {
+    "bytes": 201667189,
+    "path": "C:\\Users\\SED\\Desktop\\pundits_bookies\\pundits-vs-bookies\\data\\interim\\previews.csv",
+    "sha256": "bcb8e4004022c67b99828774169e65f49f5c7db39729e9d4458fdb756fecb25f"
+  },
+  "historical_without_html": 0,
+  "html_directory": "C:\\Users\\SED\\Desktop\\pundits_bookies\\pundits-vs-bookies\\sportsmole_archive\\data\\raw\\sportsmole",
+  "html_files": 44948,
+  "html_id_and_sha256_tree": "684f8c2a452513ca3dd0f35a084a52942f73a2db6e030cd0b40b2635aaea960f",
+  "html_missing_from_manifest": 0,
+  "html_without_dates": 0,
+  "html_without_historical": 0,
+  "html_without_urls": 0,
+  "invalid_manifest_url_id": 0,
+  "invalid_sitemap_url_id_or_sport": 0,
+  "manifest": {
+    "rows": 44948,
+    "unique_ids": 44948
+  },
+  "manifest_fetch_invalid_or_without_offset": 0,
+  "manifest_sitemap_url_mismatch": 0,
+  "manifest_unique_urls": 44948,
+  "manifest_without_html": 0,
+  "matched_fixtures": {
+    "bytes": 2134710,
+    "path": "C:\\Users\\SED\\Desktop\\pundits_bookies\\pundits-vs-bookies\\data\\processed\\matched_football.csv",
+    "sha256": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9"
+  },
+  "matched_without_html": 0,
+  "page_dates": {
+    "rows": 44948,
+    "unique_ids": 44948
+  },
+  "preview_urls": {
+    "rows": 44948,
+    "unique_ids": 44948
+  },
+  "resave_indicator_values": {
+    "false": 8972,
+    "true": 35976
+  },
+  "resaves_by_utc_day": {
+    "2025-06-04": 32356,
+    "2025-11-25": 3620
+  },
+  "runtime_seconds": 223.225,
+  "sidecar_fingerprints": {
+    "README_raw_pages.txt": {
+      "bytes": 2959,
+      "path": "C:\\Users\\SED\\Desktop\\pundits_bookies\\pundits-vs-bookies\\sportsmole_archive\\data\\README_raw_pages.txt",
+      "sha256": "58a0f01caca0196b7b6b10b4ec7fca5baa30d752b84af3dfeb4805c3b13a4e94"
+    },
+    "manifest.csv": {
+      "bytes": 7439227,
+      "path": "C:\\Users\\SED\\Desktop\\pundits_bookies\\pundits-vs-bookies\\sportsmole_archive\\data\\raw\\sportsmole\\manifest.csv",
+      "sha256": "6a133ceb7748acb174c5c52b6f59f99a21b85d0d19f8ad06d47bb891ec251e7d"
+    },
+    "page_dates.csv": {
+      "bytes": 2795795,
+      "path": "C:\\Users\\SED\\Desktop\\pundits_bookies\\pundits-vs-bookies\\sportsmole_archive\\data\\interim\\page_dates.csv",
+      "sha256": "9813194b2d56a9bd54122aac8c4ee3e3052f42cdf6ead35f8f8fb4749791599b"
+    },
+    "preview_urls.csv": {
+      "bytes": 6583277,
+      "path": "C:\\Users\\SED\\Desktop\\pundits_bookies\\pundits-vs-bookies\\sportsmole_archive\\data\\interim\\preview_urls.csv",
+      "sha256": "ed4e41a66924de56f1e04e25316a3828101756eff417c54f4fec6ac36a6e8eea"
+    }
+  },
+  "sitemap_unique_urls": 44948,
+  "sport_counts": {
+    "football": 43974,
+    "tennis": 974
+  },
+  "streaming_counts": {
+    "byte_identical_duplicate_html": 0,
+    "html_bytes": 7402396619,
+    "parsed": 44948,
+    "processed_rows": 44948,
+    "zip_crc_and_size_match": 44948
+  },
+  "urls_without_html": 0,
+  "workers": 12,
+  "zip": {
+    "bytes": 1623766182,
+    "duplicate_member_names": 0,
+    "extracted_html_without_members": 0,
+    "html_members": 44948,
+    "members_without_extracted_html": 0,
+    "path": "C:\\Users\\SED\\Desktop\\pundits_bookies\\pundits-vs-bookies\\sportsmole_raw_pages.zip",
+    "sha256": "6ce2639254afbfd575a390464cbee1e7bc35ed48591487e926cec2b0537c1f36",
+    "sidecar_byte_matches": {
+      "data/README_raw_pages.txt": true,
+      "data/interim/page_dates.csv": true,
+      "data/interim/preview_urls.csv": true,
+      "data/raw/sportsmole/manifest.csv": true
+    },
+    "supplied_prefix_matches": true,
+    "supplied_sha256_prefix": "6ce26392",
+    "unexpected_members": 0
+  }
+}

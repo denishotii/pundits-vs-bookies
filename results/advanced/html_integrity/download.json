@@ -1,0 +1,11 @@
+{
+  "attempted_this_run": 100,
+  "download_statuses": {
+    "saved": 100
+  },
+  "recorded_attempts": 100,
+  "request_delay_seconds": 2.0,
+  "runtime_seconds": 224.626,
+  "selected": 100,
+  "stopped": null
+}

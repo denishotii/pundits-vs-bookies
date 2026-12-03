@@ -1,0 +1,372 @@
+{
+  "early": {
+    "F0": {
+      "kind": "raw"
+    },
+    "F1": {
+      "kind": "residual",
+      "blocks": {
+        "market": 1.0
+      }
+    },
+    "F2": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0
+      }
+    },
+    "F3": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0,
+        "side_tfidf": 1.0
+      }
+    },
+    "H1_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0,
+        "classical": 10.0
+      }
+    },
+    "H2_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0
+      }
+    },
+    "H3_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "team_minilm": 1.0
+      }
+    },
+    "H4_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "history": 10.0
+      }
+    },
+    "H5_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "team_minilm": 1.0,
+        "history": 10.0,
+        "author": 10.0
+      }
+    },
+    "H5_no_author_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "team_minilm": 1.0,
+        "history": 10.0
+      }
+    },
+    "H5_no_history_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "team_minilm": 1.0,
+        "author": 10.0
+      }
+    },
+    "H5_no_minilm_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "history": 10.0,
+        "author": 10.0
+      }
+    },
+    "H5_no_tfidf_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0,
+        "classical": 10.0,
+        "team_minilm": 1.0,
+        "history": 10.0,
+        "author": 10.0
+      }
+    },
+    "H5_no_denis": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 10.0,
+        "side_tfidf": 1.0,
+        "team_minilm": 1.0,
+        "history": 10.0,
+        "author": 10.0
+      }
+    },
+    "H7_without_tone": {
+      "kind": "catboost",
+      "blocks": [
+        "book",
+        "picks",
+        "classical",
+        "team_text_svd",
+        "team_minilm",
+        "history",
+        "author"
+      ],
+      "parameters": {
+        "loss_function": "MultiClass",
+        "classes_count": 3,
+        "task_type": "CPU",
+        "boosting_type": "Plain",
+        "bootstrap_type": "No",
+        "random_strength": 1.0,
+        "random_seed": 70107,
+        "thread_count": 4,
+        "allow_writing_files": false,
+        "verbose": false,
+        "use_best_model": false,
+        "depth": 2,
+        "iterations": 400,
+        "learning_rate": 0.035,
+        "l2_leaf_reg": 30.0
+      }
+    },
+    "Denis_market": {
+      "kind": "denis",
+      "columns": [],
+      "tol": 1e-10,
+      "max_iter": 10000
+    },
+    "Denis_picks": {
+      "kind": "denis",
+      "columns": [
+        "pick_home",
+        "pick_draw",
+        "pick_goal_diff"
+      ],
+      "tol": 1e-10,
+      "max_iter": 10000
+    },
+    "Denis_text": {
+      "kind": "denis",
+      "columns": [
+        "pick_home",
+        "pick_draw",
+        "pick_goal_diff",
+        "legacy_full"
+      ],
+      "tol": 1e-10,
+      "max_iter": 10000
+    },
+    "Denis_text_without_tone": {
+      "kind": "denis",
+      "columns": [
+        "pick_home",
+        "pick_draw",
+        "pick_goal_diff",
+        "legacy_partial"
+      ],
+      "tol": 1e-10,
+      "max_iter": 10000
+    }
+  },
+  "closing": {
+    "F0": {
+      "kind": "raw"
+    },
+    "F1": {
+      "kind": "residual",
+      "blocks": {
+        "market": 0.1
+      }
+    },
+    "F2": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0
+      }
+    },
+    "F3": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0,
+        "side_tfidf": 1.0
+      }
+    },
+    "H1_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0,
+        "classical": 10.0
+      }
+    },
+    "H2_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0
+      }
+    },
+    "H3_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "team_minilm": 1.0
+      }
+    },
+    "H4_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "history": 10.0
+      }
+    },
+    "H5_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "team_minilm": 1.0,
+        "history": 10.0,
+        "author": 10.0
+      }
+    },
+    "H5_no_author_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "team_minilm": 1.0,
+        "history": 10.0
+      }
+    },
+    "H5_no_history_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "team_minilm": 1.0,
+        "author": 10.0
+      }
+    },
+    "H5_no_minilm_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0,
+        "classical": 10.0,
+        "side_tfidf": 1.0,
+        "history": 10.0,
+        "author": 10.0
+      }
+    },
+    "H5_no_tfidf_without_tone": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0,
+        "classical": 10.0,
+        "team_minilm": 1.0,
+        "history": 10.0,
+        "author": 10.0
+      }
+    },
+    "H5_no_denis": {
+      "kind": "residual",
+      "blocks": {
+        "market_and_picks": 1.0,
+        "side_tfidf": 1.0,
+        "team_minilm": 1.0,
+        "history": 10.0,
+        "author": 10.0
+      }
+    },
+    "H7_without_tone": {
+      "kind": "catboost",
+      "blocks": [
+        "book",
+        "picks",
+        "classical",
+        "team_text_svd",
+        "team_minilm",
+        "history",
+        "author"
+      ],
+      "parameters": {
+        "loss_function": "MultiClass",
+        "classes_count": 3,
+        "task_type": "CPU",
+        "boosting_type": "Plain",
+        "bootstrap_type": "No",
+        "random_strength": 1.0,
+        "random_seed": 70107,
+        "thread_count": 4,
+        "allow_writing_files": false,
+        "verbose": false,
+        "use_best_model": false,
+        "depth": 2,
+        "iterations": 400,
+        "learning_rate": 0.035,
+        "l2_leaf_reg": 30.0
+      }
+    },
+    "Denis_market": {
+      "kind": "denis",
+      "columns": [],
+      "tol": 1e-10,
+      "max_iter": 10000
+    },
+    "Denis_picks": {
+      "kind": "denis",
+      "columns": [
+        "pick_home",
+        "pick_draw",
+        "pick_goal_diff"
+      ],
+      "tol": 1e-10,
+      "max_iter": 10000
+    },
+    "Denis_text": {
+      "kind": "denis",
+      "columns": [
+        "pick_home",
+        "pick_draw",
+        "pick_goal_diff",
+        "legacy_full"
+      ],
+      "tol": 1e-10,
+      "max_iter": 10000
+    },
+    "Denis_text_without_tone": {
+      "kind": "denis",
+      "columns": [
+        "pick_home",
+        "pick_draw",
+        "pick_goal_diff",
+        "legacy_partial"
+      ],
+      "tol": 1e-10,
+      "max_iter": 10000
+    }
+  }
+}

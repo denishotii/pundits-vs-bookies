@@ -1,0 +1,1308 @@
+{
+  "status": "complete",
+  "holdout_outcomes_evaluated": false,
+  "freeze_sha256": "db9346b6728d14dc33413a080ed9d1d20fd3ea1c96594092866901fa54081705",
+  "binding": {
+    "inputs": {
+      "matches": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9",
+      "previews": "bcb8e4004022c67b99828774169e65f49f5c7db39729e9d4458fdb756fecb25f",
+      "features": "409218ab4e754bc751b74d471342d16b0c6a9708a5dbf40f088003a9de4ed842",
+      "dictionary": null,
+      "historical_sources": {},
+      "minilm_checkpoint": {
+        "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+        "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+        "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "README.md": "7dfc82496ec33f906b5b0d6750c1e2397da6530c74d1ae3568c55bc2739125e7",
+        "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+        "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+        "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      }
+    },
+    "sources": {
+      "pvb/analysis.py": "1145df5cee1f205ca4aa9580e5b6c81926c5d73cfff12cafb679dcb9a6521b4c",
+      "pvb/features.py": "a924c5020a92582d39f9573db542840b42f5113b3b7136b5d635cdbe2c5c3309",
+      "pvb/sentiment.py": "3b8b6e495c89c1ff571cede13b1aaae2aa4247fa04c261c0966499acf19b9f9c",
+      "pvb/kalshi_analysis.py": "cb354adda30ed7a520eba063e24ab56b59f461ec5516c828b44ca82c9ef15be4",
+      "pvb/kalshi_prices.py": "3d8f3d8fa459be948e32cbcfd826790e33f18e4f783662adf8dff316409c7da1",
+      "pvb/advanced/author_features.py": "4bd27075e4070040e17f48e95b98ccab640fc0dd81bb480b6a973f0aaa9a978b",
+      "pvb/advanced/dataset.py": "8aa5b6ab1e8a640deaf9aeec1b0fe8349049dd8d358e805ab5aaa973e4e4d32b",
+      "pvb/advanced/diagnostic_metrics.py": "5f15f9a06cd2b815c867edbb16c101d4a5678728a8a25e1ad6c9f24a04dab8dc",
+      "pvb/advanced/embeddings.py": "1f674d2830848aa00592ed33167816f332a04295c4b21c508d04e8a99f6ea08c",
+      "pvb/advanced/evaluation.py": "47f1bca3bb34b8cda3a103a4ec5f94164732c55e8070b955c28796db71722e6d",
+      "pvb/advanced/final_evaluation.py": "65c73e0c7947ebfc0d5ff354afa2ebd57747add41d70d650fb815b2dcc505f02",
+      "pvb/advanced/historical_features.py": "974d2da7a44d0d424a9e67f8966142425e857d3582b5c538237c9f2cef97e16b",
+      "pvb/advanced/market.py": "dbd534968ba94c2b49989ca55d077ddf77e4f73f7c45da435c711c6f3aaa37fb",
+      "pvb/advanced/models.py": "36586beee68d0c6e5e5560332354b3f2d2b078c54ce930d8883d14a35ceebbd6",
+      "pvb/advanced/nonlinear_experiments.py": "179319f1b6c9069269bf3af5510396669cdc4786ce836443272e961f7552195a",
+      "pvb/advanced/preprocessing.py": "fe499df097d651bbe17e4c797d87a7d825270ef8ab00ebd7938c5ccde99a4173",
+      "pvb/advanced/team_text.py": "a55bb0b44ec025e957deb55337e2aeda325d0e2d43d9cd3062eeb3e962a4a8e6",
+      "pvb/advanced/validation.py": "2f5cdc84b699b4a2f09108aab15687e483345a7683c4078f2decc7a1a682756b",
+      "pvb/advanced/kalshi_dataset.py": "1db9369cc55c846cde768ab42c4e6b4724e69f00f467677b5256fd01f6347363",
+      "pvb/advanced/kalshi_features.py": "84deaaa1d5aa49f667321bf8bf633cfb6b28e3ad82700c90a43375b08d4ec55d",
+      "pvb/advanced/kalshi_models.py": "7e56f35650ac16ed68b0b8f0e0f668f04da4599cde731e6477bfee88282f9b29",
+      "pvb/advanced/kalshi_experiments.py": "e75e8265788d01774c6608c0433c05ff25c176f3e71b3ac40cfcbb5ba43aff6c",
+      "pvb/advanced/kalshi_reporting.py": "3b53c97803466c230ee94d6ca6cc13ef59d752f0ce32945bffac6c51b886d0aa"
+    },
+    "selections": {
+      "market_phase03": "4126637ea5bb80b703f62e6cddb99c20d1593dae420f2545d27d2b523c142c99",
+      "classical_phase04": "f62ba546afcec9e6a7f96165df2ee8c6ef409b530c99c7b042d0bfc0c1766fad",
+      "contextual_phase05": "c340a5c3405a9185d604ecefe0a8bc5283181d790b65f28e2b9ee982a4e2ec25",
+      "history_phase06": "d60c24f209fb81ac4a534bf80a8b33fe7eeb649f4e68d2a266fc77267f2034df",
+      "nonlinear_phase07": "4a63a77c3ccc7d8f9f36aa075dc41fc199e04b767d6554279683571d671552c6",
+      "nonlinear_freeze": "d025a91599bd131a83c24a59ffc5ce5ef9b663cc198c94d9b8c29d57aa019345"
+    },
+    "versions": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "3.1.1",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "threadpoolctl": "3.8.0",
+      "tzdata": "2026.6",
+      "catboost": "1.2.10",
+      "torch": "2.8.0+cu128",
+      "sentence-transformers": "5.1.2",
+      "transformers": "4.57.6",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "0.36.2",
+      "safetensors": "0.8.0",
+      "matplotlib": "3.11.2"
+    },
+    "phase11_sources": {
+      "hybrid_experiments": "696de62daca401cf7b894d7bca0eb927e2aa32937e3ab598844322c508c6d6cf",
+      "hybrid_models": "12d9b6c6ad4bd264b096c3bfd5e8053fb7e2a1d4db2153f58d8cde1b633acf88"
+    },
+    "phase10_development_manifest": "6ec53e6007283613c4cf6aac9480cc3637844e0e3d896cbd934e5949ff530741",
+    "development_caches": {
+      "articles.sqlite3": "ba420a987d9cd9d5a741f3a9ee2a2dcc90def8a4d4ac96da5ad3fcf98111a8ae",
+      "phase06b_team.sqlite3": "ca3a1aeeae2f2908aa2589b8d2426404e2e5ec804a50d326b5db94c377db6425"
+    },
+    "protocol": "4535f2be9171ee5c292179f412c4692dc1c1f08cb6d59d15c3cc5c0f06e228e9"
+  },
+  "dictionary": {
+    "available": false,
+    "reason": "Original Harvard inqtabs.txt is unavailable"
+  },
+  "configuration": {
+    "early": {
+      "F0": {
+        "kind": "raw"
+      },
+      "F1": {
+        "kind": "residual",
+        "blocks": {
+          "market": 1.0
+        }
+      },
+      "F2": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0
+        }
+      },
+      "F3": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0,
+          "side_tfidf": 1.0
+        }
+      },
+      "H1_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0,
+          "classical": 10.0
+        }
+      },
+      "H2_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0
+        }
+      },
+      "H3_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "team_minilm": 1.0
+        }
+      },
+      "H4_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "history": 10.0
+        }
+      },
+      "H5_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "team_minilm": 1.0,
+          "history": 10.0,
+          "author": 10.0
+        }
+      },
+      "H5_no_author_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "team_minilm": 1.0,
+          "history": 10.0
+        }
+      },
+      "H5_no_history_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "team_minilm": 1.0,
+          "author": 10.0
+        }
+      },
+      "H5_no_minilm_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "history": 10.0,
+          "author": 10.0
+        }
+      },
+      "H5_no_tfidf_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0,
+          "classical": 10.0,
+          "team_minilm": 1.0,
+          "history": 10.0,
+          "author": 10.0
+        }
+      },
+      "H5_no_denis": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 10.0,
+          "side_tfidf": 1.0,
+          "team_minilm": 1.0,
+          "history": 10.0,
+          "author": 10.0
+        }
+      },
+      "H7_without_tone": {
+        "kind": "catboost",
+        "blocks": [
+          "book",
+          "picks",
+          "classical",
+          "team_text_svd",
+          "team_minilm",
+          "history",
+          "author"
+        ],
+        "parameters": {
+          "loss_function": "MultiClass",
+          "classes_count": 3,
+          "task_type": "CPU",
+          "boosting_type": "Plain",
+          "bootstrap_type": "No",
+          "random_strength": 1.0,
+          "random_seed": 70107,
+          "thread_count": 4,
+          "allow_writing_files": false,
+          "verbose": false,
+          "use_best_model": false,
+          "depth": 2,
+          "iterations": 400,
+          "learning_rate": 0.035,
+          "l2_leaf_reg": 30.0
+        }
+      },
+      "Denis_market": {
+        "kind": "denis",
+        "columns": [],
+        "tol": 1e-10,
+        "max_iter": 10000
+      },
+      "Denis_picks": {
+        "kind": "denis",
+        "columns": [
+          "pick_home",
+          "pick_draw",
+          "pick_goal_diff"
+        ],
+        "tol": 1e-10,
+        "max_iter": 10000
+      },
+      "Denis_text": {
+        "kind": "denis",
+        "columns": [
+          "pick_home",
+          "pick_draw",
+          "pick_goal_diff",
+          "legacy_full"
+        ],
+        "tol": 1e-10,
+        "max_iter": 10000
+      },
+      "Denis_text_without_tone": {
+        "kind": "denis",
+        "columns": [
+          "pick_home",
+          "pick_draw",
+          "pick_goal_diff",
+          "legacy_partial"
+        ],
+        "tol": 1e-10,
+        "max_iter": 10000
+      }
+    },
+    "closing": {
+      "F0": {
+        "kind": "raw"
+      },
+      "F1": {
+        "kind": "residual",
+        "blocks": {
+          "market": 0.1
+        }
+      },
+      "F2": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0
+        }
+      },
+      "F3": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0,
+          "side_tfidf": 1.0
+        }
+      },
+      "H1_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0,
+          "classical": 10.0
+        }
+      },
+      "H2_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0
+        }
+      },
+      "H3_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "team_minilm": 1.0
+        }
+      },
+      "H4_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "history": 10.0
+        }
+      },
+      "H5_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "team_minilm": 1.0,
+          "history": 10.0,
+          "author": 10.0
+        }
+      },
+      "H5_no_author_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "team_minilm": 1.0,
+          "history": 10.0
+        }
+      },
+      "H5_no_history_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "team_minilm": 1.0,
+          "author": 10.0
+        }
+      },
+      "H5_no_minilm_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0,
+          "classical": 10.0,
+          "side_tfidf": 1.0,
+          "history": 10.0,
+          "author": 10.0
+        }
+      },
+      "H5_no_tfidf_without_tone": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0,
+          "classical": 10.0,
+          "team_minilm": 1.0,
+          "history": 10.0,
+          "author": 10.0
+        }
+      },
+      "H5_no_denis": {
+        "kind": "residual",
+        "blocks": {
+          "market_and_picks": 1.0,
+          "side_tfidf": 1.0,
+          "team_minilm": 1.0,
+          "history": 10.0,
+          "author": 10.0
+        }
+      },
+      "H7_without_tone": {
+        "kind": "catboost",
+        "blocks": [
+          "book",
+          "picks",
+          "classical",
+          "team_text_svd",
+          "team_minilm",
+          "history",
+          "author"
+        ],
+        "parameters": {
+          "loss_function": "MultiClass",
+          "classes_count": 3,
+          "task_type": "CPU",
+          "boosting_type": "Plain",
+          "bootstrap_type": "No",
+          "random_strength": 1.0,
+          "random_seed": 70107,
+          "thread_count": 4,
+          "allow_writing_files": false,
+          "verbose": false,
+          "use_best_model": false,
+          "depth": 2,
+          "iterations": 400,
+          "learning_rate": 0.035,
+          "l2_leaf_reg": 30.0
+        }
+      },
+      "Denis_market": {
+        "kind": "denis",
+        "columns": [],
+        "tol": 1e-10,
+        "max_iter": 10000
+      },
+      "Denis_picks": {
+        "kind": "denis",
+        "columns": [
+          "pick_home",
+          "pick_draw",
+          "pick_goal_diff"
+        ],
+        "tol": 1e-10,
+        "max_iter": 10000
+      },
+      "Denis_text": {
+        "kind": "denis",
+        "columns": [
+          "pick_home",
+          "pick_draw",
+          "pick_goal_diff",
+          "legacy_full"
+        ],
+        "tol": 1e-10,
+        "max_iter": 10000
+      },
+      "Denis_text_without_tone": {
+        "kind": "denis",
+        "columns": [
+          "pick_home",
+          "pick_draw",
+          "pick_goal_diff",
+          "legacy_partial"
+        ],
+        "tol": 1e-10,
+        "max_iter": 10000
+      }
+    }
+  },
+  "historical_input_sha256": "048302a098c75bea07fe73b8aeb9dbeacaeb37a9ad0f709ba606d3be889aeb95",
+  "feature_provenance": {
+    "attribution": [
+      "59b8b9690b6aa604775d2fd844bae3612dc1599eca8379072bf3fdf9889946d5"
+    ],
+    "encoder": {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+      "dimensions": 384,
+      "tokenizer": {
+        "class": "BertTokenizerFast",
+        "is_fast": true,
+        "model_max_length": 256,
+        "max_input_tokens": 256,
+        "special_tokens_per_chunk": 2,
+        "special_token_ids": [
+          100,
+          102,
+          0,
+          101,
+          103
+        ],
+        "padding_side": "right",
+        "vocab_size": 30522,
+        "do_lower_case": true
+      },
+      "versions": {
+        "torch": "2.8.0+cu128",
+        "sentence-transformers": "5.1.2",
+        "transformers": "4.57.6",
+        "tokenizers": "0.22.2",
+        "huggingface-hub": "0.36.2",
+        "safetensors": "0.8.0"
+      }
+    },
+    "embedding_runtime": {
+      "device": "cuda",
+      "cuda_version": "12.8",
+      "cuda_device": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "inference_batch_size": 64,
+      "encoder_load_seconds": 5.006561299999703
+    },
+    "embedding_partitions": [
+      {
+        "global": {
+          "articles": 9355,
+          "coverage": 1.0,
+          "empty_articles": 0,
+          "empty_sections": {
+            "text_preview": 1,
+            "text_team_news": 4,
+            "text_head_to_head": 9354
+          },
+          "dimensions": 384,
+          "total_chunks": 40621,
+          "new_chunks": 0,
+          "mean_chunks": 4.342169962586852,
+          "p95_chunks": 5.0,
+          "max_chunks": 9,
+          "cache_hits": 9355,
+          "cache_misses": 0,
+          "article_cache_key_fingerprint": "0e001fec2611055b6e5e2e23002c8b57b26f04145c8017472633cf234d2727d0",
+          "generation_devices": {
+            "cuda": 9355
+          },
+          "inference_and_pooling_seconds": 0.0,
+          "total_seconds": 1.3414410999994288
+        },
+        "team": {
+          "articles": 18710,
+          "coverage": 1.0,
+          "empty_articles": 0,
+          "empty_sections": {
+            "text_preview": 1286,
+            "text_team_news": 8,
+            "text_head_to_head": 18709
+          },
+          "dimensions": 384,
+          "total_chunks": 36831,
+          "new_chunks": 0,
+          "mean_chunks": 1.9685195082843399,
+          "p95_chunks": 2.0,
+          "max_chunks": 5,
+          "cache_hits": 18710,
+          "cache_misses": 0,
+          "article_cache_key_fingerprint": "e5aa01946ae169465edb68bc9a7ee29116668715c7e0e62f9915185d15647b3a",
+          "generation_devices": {
+            "cuda": 18710
+          },
+          "inference_and_pooling_seconds": 0.0,
+          "total_seconds": 2.1656895000005534
+        }
+      }
+    ]
+  },
+  "fit_status": {
+    "early": {
+      "2223": {
+        "F0": {
+          "status": "complete",
+          "seconds": 2.6999996407539584e-06
+        },
+        "F1": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "seconds": 0.003887599999870872
+        },
+        "F2": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 14,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.005038299999796436
+        },
+        "F3": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 19,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.14703410000038275
+        },
+        "H1_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 15,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.0059561000007306575
+        },
+        "H2_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 21,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.14818930000001274
+        },
+        "H3_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.3666341999996803
+        },
+        "H4_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.17176889999973355
+        },
+        "H5_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 24,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.38745559999915713
+        },
+        "H5_no_author_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 25,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.37081099999977596
+        },
+        "H5_no_history_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 24,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.3622605000000476
+        },
+        "H5_no_minilm_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 21,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.1635440000000017
+        },
+        "H5_no_tfidf_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 25,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.07429589999992459
+        },
+        "H5_no_denis": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 25,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.3875970999997662
+        },
+        "H7_without_tone": {
+          "status": "complete",
+          "completed_iterations": 400,
+          "seconds": 5.953518000000258
+        },
+        "Denis_market": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 31,
+          "seconds": 0.00727660000029573
+        },
+        "Denis_picks": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 58,
+          "seconds": 0.011787500000536966
+        },
+        "Denis_text": {
+          "status": "unavailable",
+          "reason": "The local Harvard IV dictionary is missing"
+        },
+        "Denis_text_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 52,
+          "seconds": 0.012657400000534835
+        }
+      },
+      "2324": {
+        "F0": {
+          "status": "complete",
+          "seconds": 2.4000000848900527e-06
+        },
+        "F1": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 9,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.0052261999999245745
+        },
+        "F2": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 13,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "seconds": 0.008873100000528211
+        },
+        "F3": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 19,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.2352699000002758
+        },
+        "H1_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "seconds": 0.007982099999935599
+        },
+        "H2_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 18,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.24194859999988694
+        },
+        "H3_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.6610348000003796
+        },
+        "H4_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.27996710000024905
+        },
+        "H5_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 25,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.6668781999997009
+        },
+        "H5_no_author_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 24,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.6769147999993947
+        },
+        "H5_no_history_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.6217480000004798
+        },
+        "H5_no_minilm_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 20,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.2749962999996569
+        },
+        "H5_no_tfidf_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 25,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.14894679999997607
+        },
+        "H5_no_denis": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 26,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.6569996999996874
+        },
+        "H7_without_tone": {
+          "status": "complete",
+          "completed_iterations": 400,
+          "seconds": 6.575440300000082
+        },
+        "Denis_market": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "seconds": 0.007666399999834539
+        },
+        "Denis_picks": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 46,
+          "seconds": 0.0150154000002658
+        },
+        "Denis_text": {
+          "status": "unavailable",
+          "reason": "The local Harvard IV dictionary is missing"
+        },
+        "Denis_text_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 63,
+          "seconds": 0.01995809999971243
+        }
+      },
+      "2425": {
+        "F0": {
+          "status": "complete",
+          "seconds": 2.8000004022032954e-06
+        },
+        "F1": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 11,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "seconds": 0.00909369999953924
+        },
+        "F2": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.013005799999518786
+        },
+        "F3": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 21,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.3700247999995554
+        },
+        "H1_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 13,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.01123589999951946
+        },
+        "H2_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.3967645000002449
+        },
+        "H3_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.9479645999999775
+        },
+        "H4_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.41765570000006846
+        },
+        "H5_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.989762499999415
+        },
+        "H5_no_author_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 24,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.0377120000002833
+        },
+        "H5_no_history_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 24,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.9887363999996523
+        },
+        "H5_no_minilm_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.4088697000006505
+        },
+        "H5_no_tfidf_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.244005699999434
+        },
+        "H5_no_denis": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 25,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.0189558000001853
+        },
+        "H7_without_tone": {
+          "status": "complete",
+          "completed_iterations": 400,
+          "seconds": 7.420173700000305
+        },
+        "Denis_market": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "seconds": 0.012605400000211375
+        },
+        "Denis_picks": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 46,
+          "seconds": 0.022624100000030012
+        },
+        "Denis_text": {
+          "status": "unavailable",
+          "reason": "The local Harvard IV dictionary is missing"
+        },
+        "Denis_text_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 53,
+          "seconds": 0.02487730000029842
+        }
+      }
+    },
+    "closing": {
+      "2223": {
+        "F0": {
+          "status": "complete",
+          "seconds": 3.4000004234258085e-06
+        },
+        "F1": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 11,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.004472399999940535
+        },
+        "F2": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.005391400000007707
+        },
+        "F3": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.12227209999946353
+        },
+        "H1_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 21,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.00838859999930719
+        },
+        "H2_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 21,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.19016600000031758
+        },
+        "H3_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.4656742999995913
+        },
+        "H4_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 28,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.2560655000006591
+        },
+        "H5_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 28,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.5683025999996971
+        },
+        "H5_no_author_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.5790221999995993
+        },
+        "H5_no_history_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 24,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.49281449999944016
+        },
+        "H5_no_minilm_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 27,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.23772569999982807
+        },
+        "H5_no_tfidf_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 28,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.10508180000033462
+        },
+        "H5_no_denis": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 31,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.6199613000007957
+        },
+        "H7_without_tone": {
+          "status": "complete",
+          "completed_iterations": 400,
+          "seconds": 6.127402099999927
+        },
+        "Denis_market": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 26,
+          "seconds": 0.008831199999804085
+        },
+        "Denis_picks": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 49,
+          "seconds": 0.014090200000282493
+        },
+        "Denis_text": {
+          "status": "unavailable",
+          "reason": "The local Harvard IV dictionary is missing"
+        },
+        "Denis_text_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 60,
+          "seconds": 0.01675410000007105
+        }
+      },
+      "2324": {
+        "F0": {
+          "status": "complete",
+          "seconds": 2.1999994714860804e-06
+        },
+        "F1": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 10,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "seconds": 0.006876600000396138
+        },
+        "F2": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "seconds": 0.009115099999689846
+        },
+        "F3": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 11,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.20379339999999502
+        },
+        "H1_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 21,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.01491119999991497
+        },
+        "H2_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 20,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.319626700000299
+        },
+        "H3_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 21,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.7980351000005612
+        },
+        "H4_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 28,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.43609770000057324
+        },
+        "H5_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 27,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.8985693000004176
+        },
+        "H5_no_author_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 28,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.9469527999999627
+        },
+        "H5_no_history_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 25,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.9086488000002646
+        },
+        "H5_no_minilm_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 28,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.44276690000060626
+        },
+        "H5_no_tfidf_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 27,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.22015389999978652
+        },
+        "H5_no_denis": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 27,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.9327184000003399
+        },
+        "H7_without_tone": {
+          "status": "complete",
+          "completed_iterations": 400,
+          "seconds": 7.761115299999801
+        },
+        "Denis_market": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 25,
+          "seconds": 0.01138489999993908
+        },
+        "Denis_picks": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 51,
+          "seconds": 0.02038009999978385
+        },
+        "Denis_text": {
+          "status": "unavailable",
+          "reason": "The local Harvard IV dictionary is missing"
+        },
+        "Denis_text_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 46,
+          "seconds": 0.018676499999855878
+        }
+      },
+      "2425": {
+        "F0": {
+          "status": "complete",
+          "seconds": 2.599999788799323e-06
+        },
+        "F1": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 11,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.01047740000012709
+        },
+        "F2": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.012300199999117467
+        },
+        "F3": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 12,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.30397699999957695
+        },
+        "H1_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 22,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.021227999999609892
+        },
+        "H2_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.5378353000005518
+        },
+        "H3_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.2232074000003195
+        },
+        "H4_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.6584541000001991
+        },
+        "H5_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 30,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.5070979000001898
+        },
+        "H5_no_author_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 30,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.4294794999996157
+        },
+        "H5_no_history_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 27,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.3367060000000492
+        },
+        "H5_no_minilm_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 28,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.658049700000447
+        },
+        "H5_no_tfidf_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 29,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 0.41310470000007626
+        },
+        "H5_no_denis": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 30,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "seconds": 1.4921947000002547
+        },
+        "H7_without_tone": {
+          "status": "complete",
+          "completed_iterations": 400,
+          "seconds": 9.34487480000007
+        },
+        "Denis_market": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 23,
+          "seconds": 0.01694560000032652
+        },
+        "Denis_picks": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 47,
+          "seconds": 0.03151400000024296
+        },
+        "Denis_text": {
+          "status": "unavailable",
+          "reason": "The local Harvard IV dictionary is missing"
+        },
+        "Denis_text_without_tone": {
+          "status": "complete",
+          "converged": true,
+          "iterations": 51,
+          "seconds": 0.032464599999912025
+        }
+      }
+    }
+  }
+}

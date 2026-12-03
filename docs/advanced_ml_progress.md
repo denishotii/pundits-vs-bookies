@@ -131,12 +131,12 @@ The early cohort is conditional on estimated pre-snapshot article availability.
 ## Phase 10 historical evaluation complete
 
 - `kalshi_experiments` binds matched kickoff transfer and Phase 08/10 approvals separately from the original group protocol.
-- The comparative report and historical results are available through authorized private handover.
+- The internal package includes the comparative report and historical results.
 
 ## Phase 11 authorized historical evaluation complete
 
 - `hybrid_experiments` scored the approved no-tone hybrids and fixed-weight pools under the verified Phase 11 binding.
-- The hybrid report, executed notebook, standalone HTML and snapshot are local. Regenerate the presentation
+- The internal package includes the hybrid report, executed notebook, standalone HTML and snapshot. Regenerate the presentation
   from the saved snapshot with `python -m pvb.advanced.research_notebook`.
 - Harvard IV tone remains pending the original dictionary. The original Kalshi group protocol still needs independent confirmation.
 
@@ -144,4 +144,4 @@ The early cohort is conditional on estimated pre-snapshot article availability.
 
 - CI installs the base requirements with `constraints-research.txt` on CPython 3.11.9 and checks the Phase 08 freeze before pytest.
 - Windows and clean Ubuntu 24.04 passed `pip check` and the freeze check. Pytest passed 373 with 1 skipped on Windows and 372 with 2 skipped on Ubuntu.
-- The [reproduction guide](advanced_reproduction.md) lists the available artifacts. Confirm redistribution permission before sharing the local Kalshi outputs.
+- The [reproduction guide](advanced_reproduction.md#internal-research-artifacts) inventories the original package. Confirm repository privacy and Kalshi internal sharing permission before pushing.

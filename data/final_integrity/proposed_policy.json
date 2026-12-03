@@ -1,0 +1,69 @@
+{
+  "approved_at": null,
+  "approved_by": null,
+  "audit_sha256": "8e3cfd75e56dda49f5322e423536573b1c4e8e00f63bc20aa7b7c40c22e8778d",
+  "candidate_sensitivity_rules": {
+    "A": {
+      "closing": [
+        "confirmed_outcome_information_contamination"
+      ],
+      "early": [
+        "confirmed_outcome_information_contamination"
+      ]
+    },
+    "A_and_B": {
+      "closing": [
+        "confirmed_outcome_information_contamination",
+        "potential_post_prediction_content_modification"
+      ],
+      "early": [
+        "confirmed_outcome_information_contamination",
+        "potential_post_prediction_content_modification"
+      ]
+    },
+    "A_and_B_and_C": {
+      "closing": [
+        "confirmed_outcome_information_contamination",
+        "potential_post_prediction_content_modification",
+        "metadata_missing",
+        "metadata_unverifiable",
+        "timestamp_conflict"
+      ],
+      "early": [
+        "confirmed_outcome_information_contamination",
+        "potential_post_prediction_content_modification",
+        "metadata_missing",
+        "metadata_unverifiable",
+        "timestamp_conflict"
+      ]
+    },
+    "A_and_C": {
+      "closing": [
+        "confirmed_outcome_information_contamination",
+        "metadata_missing",
+        "metadata_unverifiable",
+        "timestamp_conflict"
+      ],
+      "early": [
+        "confirmed_outcome_information_contamination",
+        "metadata_missing",
+        "metadata_unverifiable",
+        "timestamp_conflict"
+      ]
+    }
+  },
+  "exclude_if_any": {
+    "closing": [
+      "confirmed_outcome_information_contamination"
+    ],
+    "early": [
+      "confirmed_outcome_information_contamination"
+    ]
+  },
+  "freeze_sha256": "db9346b6728d14dc33413a080ed9d1d20fd3ea1c96594092866901fa54081705",
+  "input_sha256": {
+    "matches": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9",
+    "previews": "bcb8e4004022c67b99828774169e65f49f5c7db39729e9d4458fdb756fecb25f"
+  },
+  "status": "proposed"
+}

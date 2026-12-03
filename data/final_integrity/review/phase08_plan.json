@@ -1,0 +1,51 @@
+{
+  "holdout_outcomes_evaluated": false,
+  "freeze_sha256": "db9346b6728d14dc33413a080ed9d1d20fd3ea1c96594092866901fa54081705",
+  "markets": [
+    "early",
+    "closing"
+  ],
+  "models": [
+    "F0",
+    "F1",
+    "F2",
+    "F3"
+  ],
+  "development_seasons": [
+    "2122",
+    "2223",
+    "2324",
+    "2425"
+  ],
+  "historical_test": "2526",
+  "historical_check": "2627",
+  "fits_per_market": {
+    "F0": 0,
+    "F1": 1,
+    "F2": 1,
+    "F3": 1
+  },
+  "protocol": "results/advanced/final/evaluation_protocol.md",
+  "data_fingerprints": {
+    "markets": {
+      "early": {
+        "development_matches": 7364,
+        "development_inputs_sha256": "13465ee4e5f9e644c5541a315c864a1d7e93a9a893259d0bb5ff21b55893a26b",
+        "validation_ids_sha256": "18f37bc50497646e8da6ba340bb91f9c24402888c49f421591a298f15d470210"
+      },
+      "closing": {
+        "development_matches": 9355,
+        "development_inputs_sha256": "25b614ef2aef427d9af9e0e3be5c3b61930317a10785205e10541ccc724868d8",
+        "validation_ids_sha256": "ad07c3e7da2bba1dfe72ee0bb1d5c3f22e6c284d0ae46dcb425b6a1faf2bc7a5"
+      }
+    },
+    "development_attribution_sha256": "59b8b9690b6aa604775d2fd844bae3612dc1599eca8379072bf3fdf9889946d5"
+  },
+  "integrity_policy_approved": false,
+  "audit_sha256": "ff23c9f15f6754c422db4b62384028f094bd3f2c50638cbce32a9474d17bc809",
+  "input_sha256": {
+    "matches": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9",
+    "previews": "bcb8e4004022c67b99828774169e65f49f5c7db39729e9d4458fdb756fecb25f"
+  },
+  "development_fingerprints_verified": true
+}

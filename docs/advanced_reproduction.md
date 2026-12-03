@@ -34,8 +34,8 @@ Use `--archive` to point at an extracted tree elsewhere. Supply `--zip` when
 available to verify the given checksum prefix and the extracted members against
 the ZIP inventory. Rerunning `summarize` reuses the private page diagnostics.
 The Phase 09 outputs are `results/advanced/integrity/{report.md,summary.json}`.
-The regenerated CSV, page diagnostics, market audit and draft policy live under
-the ignored `data/final_integrity/` directory. The development verifier checks
+The regenerated CSV, page diagnostics and market audit stay in the local
+`data/final_integrity/` directory. The development verifier checks
 fingerprints without fitting. See the [evaluation protocol](../results/advanced/final/evaluation_protocol.md)
 for approval and scoring requirements.
 
@@ -69,34 +69,30 @@ Earlier article versions, exact odds capture and result-release times, and
 human verification of team attribution remain outstanding. The November 2026
 download verifies the supplied snapshot and its recorded metadata.
 
-## Artifact availability
+## Internal research artifacts
 
-GitHub contains the source and protocols for all phases, the Phase 08 freeze,
-aggregate bookmaker-only development results and the Phase 09 integrity report.
-Bookmaker-only aggregate tables and summaries can be reviewed for separate
-publication when they contain only cohort-level results. The Phase 08 historical
-manifest in `results/advanced/final/evaluation/` combines bookmaker evaluation
-with approval details and stays local.
+The package preserves the saved files for an authorized private team repository.
+Confirm internal data-use permission for the Kalshi-derived artifacts before
+sharing. The recorded approvals cover the historical scoring runs.
 
-The following artifacts stay local while the research group confirms Kalshi
-redistribution permission:
+| Phase | Saved deliverables |
+| --- | --- |
+| 01–02 | [Cohort and pilot summary](../results/advanced/final/research_summary.md), plus the [pilot audit aggregates](../results/advanced/html_integrity/) |
+| 03–07 | [Early](../results/advanced/early/) and [closing](../results/advanced/closing/) bookmaker baselines, [classical NLP](../results/advanced/nlp/), [contextual NLP](../results/advanced/contextual/), [diagnostics](../results/advanced/diagnostics/), [team and history](../results/advanced/team_historical/), and [nonlinear models](../results/advanced/nonlinear/) |
+| 08 | [Frozen specification and protocol](../results/advanced/final/), plus the [historical evaluation](../results/advanced/final/evaluation/) with early and closing metrics, calibration, classwise scores, paired contrasts and bootstrap intervals for both seasons and both cohorts |
+| 09 | [Integrity audit report and summary](../results/advanced/integrity/) and [review aggregates and replay records](../data/final_integrity/) |
+| 10 | [Comparative report](../results/advanced/kalshi/comparative_report.md), development tables, and [historical evaluation](../results/advanced/kalshi/evaluation/) with calibration and comparison figures in PDF and PNG |
+| 11 | [Hybrid report](../results/advanced/hybrid/report.md), development tables and [historical evaluation](../results/advanced/hybrid/evaluation/) with coverage, calibration and paired bootstrap tables |
+| Notebook | [Executed Jupyter notebook](../notebooks/advanced_ml_research.ipynb), [standalone HTML report](../notebooks/advanced_ml_research.html) and [aggregate snapshot](../results/advanced/hybrid/notebook_aggregates.json) with embedded notebook charts for both historical and development comparisons |
 
-- Executed notebook and standalone HTML in `notebooks/advanced_ml_research.ipynb`
-  and `notebooks/advanced_ml_research.html`.
-- Curated aggregate snapshot in `results/advanced/hybrid/notebook_aggregates.json`.
-- Phase 10 comparative report and historical tables in
-  `results/advanced/kalshi/comparative_report.md` and `results/advanced/kalshi/evaluation/`.
-- Phase 11 hybrid report and historical tables in `results/advanced/hybrid/report.md`
-  and `results/advanced/hybrid/evaluation/`.
-
-Authorized group members and examiners can ask the research group for the
-appropriate files through its existing private handover channel. Scoring
-approval and redistribution permission are separate. Raw articles, raw HTML,
-row-level research outputs, and approvals remain private.
+Use the research group's private handover channel for the article archive,
+match-level audit evidence, adjudications, and prediction or paired-loss rows.
+The package includes the aggregate audit summaries, evaluation plans, and
+byte-exact approval records used by the reproduction commands.
 
 ## Phase 11 hybrid benchmarks and notebook
 
-The walkthrough runs entirely from the curated local aggregate
+The walkthrough runs entirely from the saved aggregate
 `results/advanced/hybrid/notebook_aggregates.json`. Alongside the notebook,
 this is the only research result file needed to execute the narrative cells
 in a fresh checkout. Use the environment above. A Jupyter Python kernel can
@@ -109,7 +105,7 @@ the Jupyter outputs and standalone HTML without needing a Jupyter install.
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
-With the earlier aggregate reports available locally, refresh the snapshot
+With the earlier aggregate reports available, refresh the snapshot
 after a new approved result with
 `.\.venv\Scripts\python.exe -m pvb.advanced.research_notebook --refresh-aggregates`.
 The report links to repository-relative implementations and result files.
@@ -154,5 +150,5 @@ A freshly fitted development manifest has its own binding.
 The original group Kalshi protocol remains pending separate group approval.
 Its execution instructions are in the [Phase 10 protocol](advanced_kalshi_protocol.md).
 
-See the [protocol](advanced_hybrid_protocol.md) and the local hybrid report
+See the [protocol](advanced_hybrid_protocol.md) and the [hybrid report](../results/advanced/hybrid/report.md)
 for cohort and inference details.

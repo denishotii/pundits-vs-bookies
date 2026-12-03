@@ -1,0 +1,259 @@
+{
+  "approved_at": null,
+  "approved_by": null,
+  "attribution_optional_sample": {
+    "adjudicated": 0,
+    "agreement_on_adjudicated": null,
+    "annotated": 0,
+    "annotation_coverage": 0.0,
+    "classwise": null,
+    "confusion_matrix_human_rows_proposed_columns": null,
+    "coverage_by_proposed_label": {
+      "away": {
+        "adjudicated": 0,
+        "annotated": 0,
+        "total": 6
+      },
+      "both": {
+        "adjudicated": 0,
+        "annotated": 0,
+        "total": 6
+      },
+      "home": {
+        "adjudicated": 0,
+        "annotated": 0,
+        "total": 6
+      },
+      "neither": {
+        "adjudicated": 0,
+        "annotated": 0,
+        "total": 6
+      }
+    },
+    "interpretation": "Descriptive agreement on adjudicated sentences in the proposal-, season-, and flag-stratified sample. It does not estimate corpus-wide agreement.",
+    "matrix_labels": [
+      "home",
+      "away",
+      "both",
+      "neither"
+    ],
+    "total": 24,
+    "uncertain": 0,
+    "unreviewed": 24
+  },
+  "audit_sha256": "ff23c9f15f6754c422db4b62384028f094bd3f2c50638cbce32a9474d17bc809",
+  "automated_assessment": {
+    "archive_adjudication": {
+      "no_evidence": 20
+    },
+    "attribution": {
+      "checked": 192,
+      "different_phase06a_proposal": 0,
+      "explicit_proposal_disagreement": 3,
+      "name_role_conflict": 3,
+      "neighbor_only_team_reference": 22,
+      "optional_sample": 24,
+      "optional_sample_by_proposal": {
+        "away": 6,
+        "both": 6,
+        "home": 6,
+        "neither": 6
+      },
+      "reproduced": 192,
+      "shared_name": 0,
+      "unresolved_reference": 31
+    },
+    "content": {
+      "flagged": {
+        "frozen_input_attention": 0,
+        "overlapping_reasons": {
+          "current_fixture_outcome_claim": 1,
+          "different_fixture_day": 16,
+          "different_opponent": 4,
+          "earlier_result_in_pre_match_setup": 6,
+          "explicit_prediction": 2,
+          "explicit_prior_fixture": 43,
+          "linked_historical_context": 2,
+          "recurring_head_to_head_results": 31,
+          "time_or_fixture_unresolved": 23
+        },
+        "status": {
+          "context_explained": 124,
+          "uncertain": 4
+        }
+      },
+      "negative_controls": {
+        "frozen_input_attention": 0,
+        "overlapping_reasons": {},
+        "status": {
+          "no_evidence_detected": 12
+        }
+      }
+    },
+    "frozen_input_queue_by_partition": {},
+    "ruleset": "phase09b-context-v1"
+  },
+  "automated_review_sha256": "c9799e107ffd9e004a51f0a3054e4a174f636287b48e9ec25090d1426a063dc5",
+  "confirmed_input_blockers": {
+    "confirmed_development_market_rows": 0,
+    "confirmed_holdout_market_rows": 0,
+    "scope_pending_development_market_rows": 0,
+    "scope_pending_holdout_market_rows": 0
+  },
+  "contamination": {
+    "flagged": {
+      "confirmed": 0,
+      "no_evidence": 1,
+      "reviewed": 1,
+      "total": 128,
+      "uncertain": 0,
+      "unreviewed": 127
+    },
+    "interpretation": "The two controls per season are a small diagnostic sample. Findings cannot rule out missed cases.",
+    "negative_controls": {
+      "confirmed": 0,
+      "no_evidence": 0,
+      "reviewed": 0,
+      "total": 12,
+      "uncertain": 0,
+      "unreviewed": 12
+    }
+  },
+  "exclude_if_any": {
+    "closing": [
+      "confirmed_outcome_information_contamination",
+      "potential_post_prediction_content_modification",
+      "metadata_missing",
+      "metadata_unverifiable",
+      "timestamp_conflict"
+    ],
+    "early": [
+      "confirmed_outcome_information_contamination",
+      "potential_post_prediction_content_modification",
+      "metadata_missing",
+      "metadata_unverifiable",
+      "timestamp_conflict"
+    ]
+  },
+  "feature_eligible_cohorts": {
+    "closing/2122": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 2376,
+      "original_ids_sha256": "55e10b9a0fd6b7af7880263eef8f1606187d07dbeb03b52953230e95915b66cf",
+      "proposed_screened": 2376,
+      "screened_ids_sha256": "55e10b9a0fd6b7af7880263eef8f1606187d07dbeb03b52953230e95915b66cf",
+      "unresolved_content": 0
+    },
+    "closing/2223": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 2376,
+      "original_ids_sha256": "330b0ea07dd4d7fc8b6ec350795ed1481a4c5cdd9065c0d42416afad4e88b32a",
+      "proposed_screened": 2376,
+      "screened_ids_sha256": "330b0ea07dd4d7fc8b6ec350795ed1481a4c5cdd9065c0d42416afad4e88b32a",
+      "unresolved_content": 0
+    },
+    "closing/2324": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 2303,
+      "original_ids_sha256": "0176cf682a98d8bd31faae985d14834025b2ce7fd4de5deb1262ebd61486900a",
+      "proposed_screened": 2303,
+      "screened_ids_sha256": "0176cf682a98d8bd31faae985d14834025b2ce7fd4de5deb1262ebd61486900a",
+      "unresolved_content": 0
+    },
+    "closing/2425": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 2300,
+      "original_ids_sha256": "0f06b91e66ee93533d71ba85499f2c164810db2cc12b9ceba3807efdf59d5f63",
+      "proposed_screened": 2300,
+      "screened_ids_sha256": "0f06b91e66ee93533d71ba85499f2c164810db2cc12b9ceba3807efdf59d5f63",
+      "unresolved_content": 0
+    },
+    "closing/2526": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 2271,
+      "original_ids_sha256": "c9ae427f6007cdf846d10111d3947d30c61ac9903e6d28a45a66e6dbc47f2264",
+      "proposed_screened": 1928,
+      "screened_ids_sha256": "5dec21be5b268e49629584e6ee540375d8432bc0dd4bf168d3c5d5cc7dccc2d7",
+      "unresolved_content": 0
+    },
+    "closing/2627": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 676,
+      "original_ids_sha256": "064c650739e4bef14ab71a871a9425a597b3fce2c536c1b900aa6ae76eece04f",
+      "proposed_screened": 536,
+      "screened_ids_sha256": "dc71f76758d5acdfe3ab9d12960ffe13dc82e17c88d8094869b6f660ac9c0ac6",
+      "unresolved_content": 0
+    },
+    "early/2122": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 1880,
+      "original_ids_sha256": "508793bcc55377b5575c4c6d06e2548b1b19528e67729bc382fb7829fe5ce783",
+      "proposed_screened": 1880,
+      "screened_ids_sha256": "508793bcc55377b5575c4c6d06e2548b1b19528e67729bc382fb7829fe5ce783",
+      "unresolved_content": 0
+    },
+    "early/2223": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 1868,
+      "original_ids_sha256": "e142801ac36a53ddd8fd1b247461f10a5dd3e3556639e284b3b34d554f34792d",
+      "proposed_screened": 1868,
+      "screened_ids_sha256": "e142801ac36a53ddd8fd1b247461f10a5dd3e3556639e284b3b34d554f34792d",
+      "unresolved_content": 0
+    },
+    "early/2324": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 1792,
+      "original_ids_sha256": "9ec437e1f5744a9edb68ed9d31ac94a1941c09f13f3f6c0e61038cbe1957b806",
+      "proposed_screened": 1792,
+      "screened_ids_sha256": "9ec437e1f5744a9edb68ed9d31ac94a1941c09f13f3f6c0e61038cbe1957b806",
+      "unresolved_content": 0
+    },
+    "early/2425": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 1824,
+      "original_ids_sha256": "720fa26796ee1b20baab20e4dac57a8b20c97108e87d85b4ba3c8d7fc1328501",
+      "proposed_screened": 1824,
+      "screened_ids_sha256": "720fa26796ee1b20baab20e4dac57a8b20c97108e87d85b4ba3c8d7fc1328501",
+      "unresolved_content": 0
+    },
+    "early/2526": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 1784,
+      "original_ids_sha256": "0a33b07613325331cd21c38daf735392dcaefdf77c27602decd67902f7466777",
+      "proposed_screened": 1242,
+      "screened_ids_sha256": "6ffffb1012e608ac87bd2e0180b6e1f4680d700df2f84ea589c76d86b401f88b",
+      "unresolved_content": 0
+    },
+    "early/2627": {
+      "confirmed_contamination": 0,
+      "needs_input_scope_review": 0,
+      "original": 548,
+      "original_ids_sha256": "0e822ad4d0f0fda1b23d85f5fd15d191cf24d12e1049d804e9820988274b9d73",
+      "proposed_screened": 375,
+      "screened_ids_sha256": "852eff7553a66adcc96b828647445c8d84d53886f0b28345851501d34272ea1b",
+      "unresolved_content": 0
+    }
+  },
+  "freeze_sha256": "db9346b6728d14dc33413a080ed9d1d20fd3ea1c96594092866901fa54081705",
+  "holdout_outcomes_evaluated": false,
+  "human_review_snapshot_sha256": "0c06a16c2c82f3795b523befca4e94d412621824b119f4b98687530bc24a6b67",
+  "input_sha256": {
+    "matches": "63542bf407722b133b2c849827983f26500723b36d2622193c6dcbe3b7537cb9",
+    "previews": "bcb8e4004022c67b99828774169e65f49f5c7db39729e9d4458fdb756fecb25f"
+  },
+  "integrity_policy_approved": false,
+  "review_evidence_sha256": "0d45ad0f6bceb923f374daea407e6448b5cec97232d2be8aad4d881485f2b577",
+  "status": "proposed",
+  "unresolved_eligible_content_articles": 0
+}

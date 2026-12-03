@@ -1,0 +1,11 @@
+{
+  "status": "approved",
+  "approved_by": "Herman",
+  "approved_at": "2026-12-03T13:05:08+00:00",
+  "experiment": "phase10-kalshi-transfer-v1",
+  "phase08_freeze_sha256": "db9346b6728d14dc33413a080ed9d1d20fd3ea1c96594092866901fa54081705",
+  "protocol_sha256": "99af0c318d4255af19a0f8f64ea3a18eaeffd46b09d0751b4a15affdc2b66520",
+  "audit_sha256": "ff23c9f15f6754c422db4b62384028f094bd3f2c50638cbce32a9474d17bc809",
+  "input_sha256": "656d1b237981f874f73918020a5d460b60fb002129b4a6ff890c6448e9868cc2",
+  "configuration_sha256": "528ec57cdb54b4b54a0b61023f103f4f7ccb38b10b09e48c5c73add803d5377d"
+}
