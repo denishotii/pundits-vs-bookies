@@ -57,9 +57,9 @@ The backtest stakes 1 on each bet on the test and check seasons, at the average 
 
 The best odds are the highest quote from any bookmaker, stale quotes included, so treat them as an optimistic upper bound. Retired tennis matches count as played, although bookmakers' rules on retirements differ. With few bets, the intervals are wide.
 
-## Part 2: the Kalshi tests (`kalshi_*`, not run yet)
+## Part 2: the Kalshi tests (`kalshi_*`)
 
-`python -m pvb kalshi-analyse` will write these. The rules are in [docs/plan.md](../docs/plan.md#part-2-the-kalshi-tests), and the code is in `pvb/kalshi_analysis.py`.
+Made by `python -m pvb kalshi-analyse` (code in `pvb/kalshi_analysis.py`). The rules were fixed before the run, and they and the result are in [docs/plan.md](../docs/plan.md#part-2-the-kalshi-tests). In short: prices move towards the pick after the preview, but even more in the 24 hours before it, so the preview is not what moves them.
 
 - `kalshi_reaction.csv` and `.png`: did Kalshi's price move towards the pick? `excess_pp` means the same as in `odds_movement.csv`. One row per window: the first 24 hours after publication (the main test), publication to kick-off, and the 24 hours before publication (the placebo).
 - `kalshi_text.csv`: test 1 with Kalshi's last price in place of the closing odds. `change_vs_kalshi` below 0, with the whole interval below 0, means the pick or the text knows something Kalshi's price doesn't.

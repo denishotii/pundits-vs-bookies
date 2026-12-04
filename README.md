@@ -28,7 +28,7 @@ The full plan, with scope, strategy and timeline, is in [docs/plan.md](docs/plan
 | 7. Analysis: the three tests | `python -m pvb analyse` | `results/` (tables and charts) | Working |
 | Part 2: Kalshi price history | `python -m pvb kalshi` | `data/raw/kalshi/` | Working (takes hours) |
 | Part 2: Kalshi prices per game | `python -m pvb kalshi-prices` (after step 5) | `data/processed/kalshi_football.csv`, `kalshi_tennis.csv` | Working |
-| Part 2: the Kalshi tests | `python -m pvb kalshi-analyse` | `results/kalshi_*` | Ready; run once the group agrees on the rules in [docs/plan.md](docs/plan.md#part-2-the-kalshi-tests) |
+| Part 2: the Kalshi tests | `python -m pvb kalshi-analyse` | `results/kalshi_*` | Run once on 4 December 2026, after the group had agreed on the rules in [docs/plan.md](docs/plan.md#part-2-the-kalshi-tests) |
 
 ## Getting started
 

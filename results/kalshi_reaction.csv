@@ -1,0 +1,4 @@
+window,games,pick_move_pp,excess_pp,ci_low,ci_high,p_value
+First 24 hours after publication (main test),2525,0.040817,0.082421,0.020263,0.14458,0.009352
+Publication to kick-off,2575,0.044805,0.128271,-0.039802,0.296343,0.134694
+24 hours before publication (placebo),2233,0.122063,0.192697,0.12717,0.258224,0.0

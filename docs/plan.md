@@ -53,7 +53,7 @@ Why adapt the dictionary: Loughran and McDonald (2011) showed that a general dic
 
 Football pundits pick a draw in 31% of previews, but only 25% of games end in one, and the market almost never makes a draw the favourite. The three tests are in [results/](../results/README.md), made by `python -m pvb analyse`.
 
-The text measures are not noise. On the training seasons, the tone towards each side correlates 0.25 with the odds and the Naive Bayes log odds 0.52. Yet adding them to the odds and the pick doesn't predict the 2025/26 results any better (test 1), nor 2026/27 so far, nor tennis 2026. So far, what the previews know, the odds already know. Richer text models give the same answer (see the appendix in the [README](../README.md#appendix-richer-text-models)).
+The text measures are not noise. On the training seasons, the tone towards each side correlates 0.25 with the odds and the Naive Bayes log odds 0.52. Yet adding them to the odds and the pick doesn't predict the 2025/26 results any better (test 1), nor 2026/27 so far, nor tennis 2026. So far, what the previews know, the odds already know. Richer text models give the same answer (see the appendix in the [README](../README.md#appendix-richer-text-models)), and so do Kalshi's prices ([part 2](#part-2-the-kalshi-tests)).
 
 ## Part 2: the Kalshi tests
 
@@ -72,6 +72,14 @@ The text measures are not noise. On the training seasons, the tone towards each 
 
 **What we can find.** We ran the code 200 times on the real prices with the picks shuffled between games. It raised a false alarm in 4% to 7% of the runs, as a 5% test should. It would find a real effect in 8 of 10 cases if it is at least 0.075 points in the main test and 0.2 points up to kick-off. The movement in the bookmakers' odds (test 2) was 0.09 points. So if the window to kick-off shows nothing, that is no proof that nothing happened.
 
+### Result (run once on 4 December 2026, with the code of commit `b51950f`)
+
+1. **The price moves towards the pick, but it starts before the preview.** In the 24 hours after publication, the pick gains 0.08 points more than comparable outcomes (95% interval 0.02 to 0.14), so the main test finds a movement. But in the 24 hours before publication it gains 0.19 points (0.13 to 0.26). By our rule, shared news explains the movement, not the preview. Pundits may also look at the odds while they write. A small extra effect of the preview can't be ruled out. Up to kick-off the movement is 0.13 points, but too uncertain to tell from zero (−0.04 to 0.30).
+2. **The text adds nothing to Kalshi's price.** The log loss changes by −0.0003 (−0.0014 to 0.0008).
+3. **Kalshi is at least as good as the closing odds.** Its log loss is 0.0014 lower (the interval just excludes zero). The advantage comes mostly from 2026/27, and it is no longer clear when only prices at most 15 minutes old count.
+
+The tables are in [results/](../results/README.md). This was the last experiment.
+
 ## Roles
 
 Five roles, one per person: scraper, odds and matching, text analysis, part 2 (Kalshi), analysis and writing. Who owns which files is in the [README](../README.md#team).
@@ -83,7 +91,7 @@ Five roles, one per person: scraper, odds and matching, text analysis, part 2 (K
 | 17 Nov | Agree topic and roles |
 | 18–22 Nov | Full scrape finished (about 25 hours of downloading) |
 | 23–29 Nov | Matching, text features, analysis |
-| 2–4 Dec | Agree on the Kalshi rules and run the tests once, the last experiment; proposal and slides started |
+| 2–4 Dec | Kalshi rules agreed and the tests run once, the last experiment; proposal and slides drafted |
 | 5–8 Dec | Full drafts of the proposal and slides |
 | 9 Dec | Last code change |
 | 10–12 Dec | Review, test on a fresh copy, submit on the 12th |
