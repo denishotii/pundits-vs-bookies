@@ -125,7 +125,10 @@ def parse_pick(verdict: str | None, sport: str | None) -> dict:
 
 
 def parse_all() -> pd.DataFrame:
-    """Parse every saved page in data/raw/sportsmole/ and write previews.csv and picks.csv."""
+    """Parse every saved page in data/raw/sportsmole/ and write previews.csv and picks.csv.
+
+    Without saved pages nothing is written, so a previews.csv you got from someone else stays.
+    """
     rows, failed = [], 0
     for path in sorted(config.SPORTSMOLE_RAW.glob("*.html")):
         try:
@@ -135,13 +138,13 @@ def parse_all() -> pd.DataFrame:
             log.warning("%s: %s", path.name, exc)
 
     df = pd.DataFrame(rows)
-    if not df.empty:
-        df[["pick_home_goals", "pick_away_goals"]] = df[["pick_home_goals", "pick_away_goals"]].astype("Int64")
+    if df.empty:
+        return df
+    df[["pick_home_goals", "pick_away_goals"]] = df[["pick_home_goals", "pick_away_goals"]].astype("Int64")
     config.INTERIM.mkdir(parents=True, exist_ok=True)
     df.to_csv(PREVIEWS_CSV, index=False)
     log.info("parsed %d previews (%d failed) -> %s", len(df), failed, PREVIEWS_CSV)
-    if not df.empty:
-        write_picks(df)
+    write_picks(df)
     return df
 
 

@@ -135,7 +135,6 @@ pundits-vs-bookies/
 │   ├── kalshi.py         part 2: download Kalshi's hourly prices
 │   ├── kalshi_prices.py  part 2: Kalshi prices around publication and kick-off, per game
 │   ├── kalshi_analysis.py  part 2: the three Kalshi tests -> results/
-│   ├── polymarket.py     an earlier idea for part 2, not used
 │   ├── analysis.py       the three tests -> results/
 │   └── advanced/         appendix: richer text models, not needed for the main project
 ├── tests/                tests, no internet needed

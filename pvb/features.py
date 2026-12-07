@@ -374,6 +374,8 @@ def read_matched() -> dict[str, pd.DataFrame]:
 def build() -> pd.DataFrame:
     """Write features.csv, and the dictionary review next to it (see sentiment.py)."""
     matched = read_matched()
+    if not PREVIEWS_CSV.exists():
+        raise FileNotFoundError(f"No {PREVIEWS_CSV}. Run `python -m pvb parse` first, or unzip previews_full_text.zip there (see README.md).")
     previews = pd.read_csv(PREVIEWS_CSV)
     positive, negative = sentiment.word_lists(sentiment.HARVARD_FILE)
     aliases = learn_aliases(previews[previews["sport"] == "football"])

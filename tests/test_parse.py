@@ -4,6 +4,7 @@ We don't keep real Sports Mole pages in the repo (their terms forbid
 republishing), so these fixtures are invented text in the same structure.
 """
 
+from pvb import config, parse
 from pvb.parse import SHAREABLE_COLUMNS, TEXT_COLUMNS, parse_pick, parse_preview
 
 FOOTBALL_URL = "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-leeds-prediction-team-news-lineups_604333.html"
@@ -124,3 +125,28 @@ def test_title_variants():
         page = FOOTBALL_PAGE.replace("Preview: Brighton &amp; Hove Albion vs Leeds United - prediction, team news, lineups", title)
         r = parse_preview(page, FOOTBALL_URL)
         assert (r["side_a"], r["side_b"]) == sides, title
+
+
+def test_parse_without_saved_pages_keeps_the_files_you_have(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "SPORTSMOLE_RAW", tmp_path / "no_pages")
+    monkeypatch.setattr(config, "INTERIM", tmp_path)
+    monkeypatch.setattr(config, "PROCESSED", tmp_path)
+    for name in ["PREVIEWS_CSV", "PICKS_CSV"]:
+        path = tmp_path / f"{name}.csv"
+        path.write_text("the team's file")
+        monkeypatch.setattr(parse, name, path)
+    assert parse.parse_all().empty
+    assert all((tmp_path / f"{name}.csv").read_text() == "the team's file" for name in ["PREVIEWS_CSV", "PICKS_CSV"])
+
+
+def test_parse_writes_one_row_per_saved_page(tmp_path, monkeypatch):
+    page = FOOTBALL_PAGE.replace("<head>", f'<head><link rel="canonical" href="{FOOTBALL_URL}">')
+    (tmp_path / "604333.html").write_text(page, encoding="utf-8")
+    monkeypatch.setattr(config, "SPORTSMOLE_RAW", tmp_path)
+    monkeypatch.setattr(config, "INTERIM", tmp_path)
+    monkeypatch.setattr(config, "PROCESSED", tmp_path)
+    monkeypatch.setattr(parse, "PREVIEWS_CSV", tmp_path / "previews.csv")
+    monkeypatch.setattr(parse, "PICKS_CSV", tmp_path / "picks.csv")
+    assert len(parse.parse_all()) == 1
+    picks = (tmp_path / "picks.csv").read_text(encoding="utf-8")
+    assert "text_" not in picks and picks.count("\n") == 2  # the header and one preview

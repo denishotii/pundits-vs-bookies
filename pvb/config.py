@@ -18,7 +18,6 @@ PROCESSED = ROOT / "data" / "processed"
 
 SPORTSMOLE_RAW = RAW / "sportsmole"
 ODDS_RAW = RAW / "odds"
-POLYMARKET_RAW = RAW / "polymarket"
 KALSHI_RAW = RAW / "kalshi"  # Kalshi's hourly price history (pvb/kalshi.py), read by pvb/kalshi_prices.py
 
 # Sources -------------------------------------------------------------------
@@ -26,9 +25,7 @@ KALSHI_RAW = RAW / "kalshi"  # Kalshi's hourly price history (pvb/kalshi.py), re
 SPORTSMOLE = "https://www.sportsmole.co.uk"
 FOOTBALL_DATA_CSV = "https://www.football-data.co.uk/mmz4281/{season}/{league}.csv"
 TENNIS_DATA_INDEX = "https://www.tennis-data.co.uk/alldata.php"
-POLYMARKET_GAMMA = "https://gamma-api.polymarket.com"
-POLYMARKET_CLOB = "https://clob.polymarket.com"
-KALSHI_API = "https://external-api.kalshi.com/trade-api/v2"  
+KALSHI_API = "https://external-api.kalshi.com/trade-api/v2"
 HARVARD_IV = "https://inquirer.sites.fas.harvard.edu/inqtabs.txt"  # the sentiment dictionary (pvb/sentiment.py)
 
 # Scope (see docs/plan.md) ----------------------------------------------------
@@ -69,6 +66,6 @@ SPLITS = {
 # Polite scraping -------------------------------------------------------------
 
 REQUEST_DELAY = float(os.getenv("PVB_DELAY", "2.0"))  # seconds between requests to one site
-KALSHI_DELAY = float(os.getenv("PVB_KALSHI_DELAY", "1.5"))  
+KALSHI_DELAY = float(os.getenv("PVB_KALSHI_DELAY", "1.5"))
 CONTACT = os.getenv("PVB_CONTACT", "student research project, KU Eichstaett-Ingolstadt")
 USER_AGENT = f"pundits-vs-bookies/0.1 ({CONTACT})"

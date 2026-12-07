@@ -190,6 +190,13 @@ def test_missing_dictionary_says_where_to_get_it(tmp_path):
         sentiment.harvard(tmp_path / "missing.txt")
 
 
+def test_build_without_previews_says_what_to_do(tmp_path, monkeypatch):
+    monkeypatch.setattr(features, "read_matched", dict)
+    monkeypatch.setattr(features, "PREVIEWS_CSV", tmp_path / "previews.csv")
+    with pytest.raises(FileNotFoundError, match="python -m pvb parse"):
+        features.build()
+
+
 # Naive Bayes --------------------------------------------------------------------------------
 
 

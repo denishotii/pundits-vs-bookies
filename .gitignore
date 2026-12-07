@@ -251,3 +251,6 @@ venv/
 .spyproject/
 .DS_Store
 Thumbs.db
+
+# The ZIP files we hand in (tools/make_submission.py)
+submission/
