@@ -66,7 +66,7 @@ python -m pvb parse
 python -m pvb odds football --seasons 2526
 ```
 
-Run every command from the project folder. The sample `parse` overwrites `data/processed/picks.csv` with a 20-row table: undo it with `git restore data/processed/` and don't commit it.
+Run every command from the project folder. The sample `parse` writes its 20 previews to `data/interim/previews.csv`, but it keeps the shared `data/processed/picks.csv` with all 44,948 previews, because that table is bigger. To replace it after a full scrape, run `python -m pvb parse --replace`.
 
 **Spyder:** select the `pvb` Python interpreter and add the project folder under Tools > PYTHONPATH manager. Then you can import `from pvb.parse import parse_all`.
 

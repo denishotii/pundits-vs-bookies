@@ -4,6 +4,8 @@ We don't keep real Sports Mole pages in the repo (their terms forbid
 republishing), so these fixtures are invented text in the same structure.
 """
 
+import pandas as pd
+
 from pvb import config, parse
 from pvb.parse import SHAREABLE_COLUMNS, TEXT_COLUMNS, parse_pick, parse_preview
 
@@ -150,3 +152,20 @@ def test_parse_writes_one_row_per_saved_page(tmp_path, monkeypatch):
     assert len(parse.parse_all()) == 1
     picks = (tmp_path / "picks.csv").read_text(encoding="utf-8")
     assert "text_" not in picks and picks.count("\n") == 2  # the header and one preview
+
+
+def test_a_small_trial_run_keeps_the_bigger_shared_table(tmp_path, monkeypatch):
+    page = FOOTBALL_PAGE.replace("<head>", f'<head><link rel="canonical" href="{FOOTBALL_URL}">')
+    (tmp_path / "604333.html").write_text(page, encoding="utf-8")
+    for name, value in [("SPORTSMOLE_RAW", tmp_path), ("INTERIM", tmp_path), ("PROCESSED", tmp_path)]:
+        monkeypatch.setattr(config, name, value)
+    monkeypatch.setattr(parse, "PREVIEWS_CSV", tmp_path / "previews.csv")
+    monkeypatch.setattr(parse, "PICKS_CSV", tmp_path / "picks.csv")
+    shared = "article_id\n1\n2\n3\n"
+    (tmp_path / "picks.csv").write_text(shared)
+    assert parse.parse_all().attrs["picks_kept"] == 3
+    assert (tmp_path / "picks.csv").read_text() == shared  # the team's table is untouched
+    assert (tmp_path / "previews.csv").exists()  # the trial run is still saved
+    assert "picks_kept" not in parse.parse_all(replace=True).attrs
+    assert len(pd.read_csv(tmp_path / "picks.csv")) == 1
+

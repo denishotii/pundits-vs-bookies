@@ -124,10 +124,13 @@ def parse_pick(verdict: str | None, sport: str | None) -> dict:
     return pick
 
 
-def parse_all() -> pd.DataFrame:
+def parse_all(replace: bool = False) -> pd.DataFrame:
     """Parse every saved page in data/raw/sportsmole/ and write previews.csv and picks.csv.
 
     Without saved pages nothing is written, so a previews.csv you got from someone else stays.
+    picks.csv is shared with the team and holds all previews, so a small trial run (the
+    README's 20 pages) doesn't replace a bigger one unless `replace` is set.
+    `.attrs["picks_kept"]` then says how many previews the kept table has.
     """
     rows, failed = [], 0
     for path in sorted(config.SPORTSMOLE_RAW.glob("*.html")):
@@ -144,7 +147,11 @@ def parse_all() -> pd.DataFrame:
     config.INTERIM.mkdir(parents=True, exist_ok=True)
     df.to_csv(PREVIEWS_CSV, index=False)
     log.info("parsed %d previews (%d failed) -> %s", len(df), failed, PREVIEWS_CSV)
-    write_picks(df)
+    existing = len(pd.read_csv(PICKS_CSV, usecols=[0])) if PICKS_CSV.exists() else 0
+    if existing > len(df) and not replace:
+        df.attrs["picks_kept"] = existing
+    else:
+        write_picks(df)
     return df
 
 

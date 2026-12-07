@@ -86,11 +86,16 @@ def cmd_scrape(args) -> None:
 def cmd_parse(args) -> None:
     from .parse import PICKS_CSV, PREVIEWS_CSV, parse_all
 
-    df = parse_all()
+    df = parse_all(replace=args.replace)
     if df.empty:
         sys.exit(f"No saved pages in {config.SPORTSMOLE_RAW}. Run `python -m pvb scrape` first.")
     has_pick = df["pick_result"].notna() | df["pick_winner"].notna()
-    print(f"{len(df)} previews parsed, {has_pick.sum()} with a readable pick -> {PREVIEWS_CSV} and {PICKS_CSV}")
+    print(f"{len(df)} previews parsed, {has_pick.sum()} with a readable pick -> {PREVIEWS_CSV}")
+    if "picks_kept" in df.attrs:
+        print(f"Kept {PICKS_CSV}: it has {df.attrs['picks_kept']:,} previews and this run only {len(df):,}. "
+              "Run `python -m pvb parse --replace` to replace it.")
+    else:
+        print(f"Text-free table -> {PICKS_CSV}")
 
 
 def cmd_odds(args) -> None:
@@ -219,6 +224,7 @@ def main(argv=None) -> None:
     p.set_defaults(func=cmd_scrape)
 
     p = sub.add_parser("parse", parents=[common], help="saved pages -> data/interim/previews.csv and data/processed/picks.csv")
+    p.add_argument("--replace", action="store_true", help="replace picks.csv even if it holds more previews than were parsed")
     p.set_defaults(func=cmd_parse)
 
     p = sub.add_parser("odds", parents=[common], help="download football-data or tennis-data files")
