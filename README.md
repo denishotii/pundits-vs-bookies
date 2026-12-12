@@ -153,7 +153,9 @@ pundits-vs-bookies/
 
 ## Team
 
-| Part | Files | Responsible |
+All four of us took part in the decisions on every part of the project and checked each other's work. The table names the member primarily responsible for each part.
+
+| Part | Files | Primarily responsible |
 | --- | --- | --- |
 | Research question and related literature | proposal, slides part 1 | Leon Haack |
 | Finding and downloading the pages | `http.py`, `sportsmole.py` | Denis Hoti and Leon Haack |
@@ -167,7 +169,7 @@ pundits-vs-bookies/
 
 Beman first built the Kalshi data collection in his own repository, [kalshi-sports-edge](https://github.com/BemanZayed/kalshi-sports-edge): it collects Kalshi's football and tennis markets, builds a research calendar and the historical price tables. `pvb/kalshi.py` brings its historical downloader into this package.
 
-Most `.py` files name their owner in their first line (`# Responsible: …`), and tests belong to the owner of the module they test. The appendix's recorded runs check the exact bytes of some files by SHA-256 (see `results/advanced/`). Those files are left unchanged so the checks still pass, and this table and `pvb/__init__.py` name their owners.
+Most `.py` files name their primarily responsible member in their first line (`# Responsible: …`), and tests belong to the member responsible for the module they test. The appendix's recorded runs check the exact bytes of some files by SHA-256 (see `results/advanced/`). Those files are left unchanged so the checks still pass, and this table and `pvb/__init__.py` name who is responsible for them.
 
 ## Working together
 

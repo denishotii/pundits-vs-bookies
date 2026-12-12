@@ -1,6 +1,7 @@
 """Can pundits beat the bookies? Scraping and text analysis of match previews.
 
-Who is responsible for which part (group 6, Odyssey):
+Who is primarily responsible for which part (group 6, Odyssey). All four of us took part in the
+decisions on every part and checked each other's work.
 
     http.py, sportsmole.py           finding and downloading the pages   Denis Hoti and Leon Haack
     parse.py                         reading the saved pages             Leon Haack
