@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Review frozen research inputs privately in a local PowerShell terminal."""
 from __future__ import annotations
 

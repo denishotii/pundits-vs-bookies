@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 from types import SimpleNamespace
 
 import numpy as np

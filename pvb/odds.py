@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti
 """Download and load the free odds files.
 
 - football-data.co.uk: one CSV per league and season, with results, earlier

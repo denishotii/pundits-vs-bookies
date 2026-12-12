@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Inspect a saved preview and compare it with its recorded fixture and parse."""
 
 from __future__ import annotations

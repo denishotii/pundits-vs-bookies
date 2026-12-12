@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 import json
 
 import pandas as pd

@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti
 """Command line: run each step of the pipeline from the project folder.
 
     python -m pvb urls --years 2021-2026      # 1. find preview URLs in the sitemaps

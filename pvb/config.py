@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti
 """Project-wide settings: folders, data sources and polite-scraping defaults.
 
 Everything that might change between team members (delay, contact) can be set

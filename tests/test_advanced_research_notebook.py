@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 import re
 
 import pandas as pd

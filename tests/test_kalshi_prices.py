@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti
 """Linking Kalshi's price history to our games (pvb/kalshi_prices.py)."""
 
 import logging

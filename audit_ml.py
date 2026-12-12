@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 
 import pandas as pd
 import numpy as np

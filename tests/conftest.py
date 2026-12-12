@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti
 """Shared test setup."""
 
 import json

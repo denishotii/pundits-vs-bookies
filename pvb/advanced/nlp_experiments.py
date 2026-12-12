@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Run preliminary classical NLP experiments on football development folds."""
 
 import argparse

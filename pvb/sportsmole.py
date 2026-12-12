@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti and Leon Haack
 """Find Sports Mole match previews and download them.
 
 Sports Mole lists every article in yearly sitemaps

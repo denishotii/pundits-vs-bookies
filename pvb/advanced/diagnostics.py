@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Run Phase 06A signal diagnostics on football development seasons, offline."""
 
 import argparse

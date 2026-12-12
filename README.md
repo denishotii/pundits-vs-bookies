@@ -153,13 +153,21 @@ pundits-vs-bookies/
 
 ## Team
 
-| Role | Owns | Hands over | Person |
-| --- | --- | --- | --- |
-| Scraper | `sportsmole.py`, `parse.py` | `previews.csv` | |
-| Odds and matching | `odds.py`, `matching.py` | `matched_*.csv` | |
-| Text analysis | `features.py`, `sentiment.py` | `features.csv` | |
-| Part 2 (Kalshi) | `kalshi.py`, `kalshi_prices.py`, `kalshi_analysis.py` | `kalshi_*.csv`, part 2 results | |
-| Analysis and writing | `analysis.py`, proposal, slides | Proposal and slides | |
+| Part | Files | Responsible |
+| --- | --- | --- |
+| Research question and related literature | proposal, slides part 1 | Leon Haack |
+| Finding and downloading the pages | `http.py`, `sportsmole.py` | Denis Hoti and Leon Haack |
+| Reading the saved pages | `parse.py` | Denis Hoti |
+| Odds and linking previews to games | `odds.py`, `matching.py` | Denis Hoti |
+| Text features and the three tests | `features.py`, `sentiment.py`, `analysis.py` | Denis Hoti |
+| Command line and settings | `__main__.py`, `config.py` | Denis Hoti |
+| Part 2: Kalshi price download | `kalshi.py`, from his repository [kalshi-sports-edge](https://github.com/BemanZayed/kalshi-sports-edge) | Beman Moqbel Maknoota |
+| Part 2: Kalshi prices per game and tests | `kalshi_prices.py`, `kalshi_analysis.py` | Denis Hoti |
+| Appendix: richer text models | `pvb/advanced/`, `audit_data.py`, `audit_ml.py`, `notebooks/` | Herman Dihtenko |
+
+Beman first built the Kalshi data collection in his own repository, [kalshi-sports-edge](https://github.com/BemanZayed/kalshi-sports-edge): it collects Kalshi's football and tennis markets, builds a research calendar and the historical price tables. `pvb/kalshi.py` brings its historical downloader into this package.
+
+Most `.py` files name their owner in their first line (`# Responsible: …`), and tests belong to the owner of the module they test. The appendix's recorded runs check the exact bytes of some files by SHA-256 (see `results/advanced/`). Those files are left unchanged so the checks still pass, and this table and `pvb/__init__.py` name their owners.
 
 ## Working together
 

@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Run a bounded retrieval pilot or audit saved football previews offline."""
 
 from __future__ import annotations

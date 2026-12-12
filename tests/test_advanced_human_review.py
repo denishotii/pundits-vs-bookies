@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 import csv
 import json
 from contextlib import closing

@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Build blinded review cases from the frozen article and fixture inputs."""
 from __future__ import annotations
 

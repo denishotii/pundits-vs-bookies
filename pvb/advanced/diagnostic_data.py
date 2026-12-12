@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Development-only cohorts and conservative sentence attribution."""
 
 from collections import Counter

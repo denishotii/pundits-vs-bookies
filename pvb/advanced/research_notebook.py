@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Build the executed research notebook and standalone HTML from aggregate results."""
 
 import argparse

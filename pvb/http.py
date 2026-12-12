@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti and Leon Haack
 """A small, polite HTTP client.
 
 It identifies itself, waits between requests, retries temporary errors and

@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Run the local Phase 09 integrity audit without historical scoring."""
 from __future__ import annotations
 

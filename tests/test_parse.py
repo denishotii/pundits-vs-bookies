@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti
 """Parser tests on small hand-written pages that copy Sports Mole's layout.
 
 We don't keep real Sports Mole pages in the repo (their terms forbid

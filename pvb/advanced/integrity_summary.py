@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Summarize local archive evidence against the frozen, outcome-blind fixture cohorts."""
 from __future__ import annotations
 

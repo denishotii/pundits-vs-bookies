@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Stream the supplied archive through the unchanged preview extraction rules."""
 from __future__ import annotations
 

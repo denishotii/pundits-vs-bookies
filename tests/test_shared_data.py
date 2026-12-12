@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti
 """The tables in data/processed/ go on GitHub, so they must never hold Sports Mole text.
 
 These tests check the committed files themselves, so GitHub runs them on every push.

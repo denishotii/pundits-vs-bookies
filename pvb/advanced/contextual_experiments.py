@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Select separate numerical and text penalties on football development folds."""
 
 import argparse

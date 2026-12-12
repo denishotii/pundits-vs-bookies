@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Bind local archive-backed content adjudications to the Phase 09B inputs."""
 from __future__ import annotations
 

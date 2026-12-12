@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Save human review decisions and prepare an unapproved integrity policy snapshot."""
 from __future__ import annotations
 

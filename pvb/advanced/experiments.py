@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Run development-period selection for one football odds market."""
 
 import argparse

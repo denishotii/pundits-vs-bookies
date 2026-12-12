@@ -1,3 +1,5 @@
+# Responsible: Beman Moqbel Maknoota. First written in his own repository,
+# https://github.com/BemanZayed/kalshi-sports-edge (src/kalshi/history.py, build_history_tables.py).
 """Kalshi price history for football and tennis: raw JSON download -> CSV tables.
 
 Two steps, both resumable and safe to re-run:

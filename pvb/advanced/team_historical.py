@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Run the Phase 06B development diagnostics and controlled residual comparison."""
 
 import argparse

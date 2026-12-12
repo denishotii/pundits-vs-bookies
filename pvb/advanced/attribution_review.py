@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Validate and score a locally annotated attribution review sample."""
 from __future__ import annotations
 

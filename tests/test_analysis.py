@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti
 """Analysis tests: the building blocks on numbers worked out by hand, the models on
 simulated games where we know the answer, and the committed results/ against a fresh run."""
 

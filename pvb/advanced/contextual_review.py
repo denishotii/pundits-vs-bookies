@@ -1,3 +1,4 @@
+# Responsible: Herman Dihtenko
 """Deterministic, outcome-blind checks for the private Phase 09B queues."""
 from __future__ import annotations
 

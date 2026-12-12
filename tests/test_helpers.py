@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti
 """Tests for the small helpers: URL filtering, sitemaps, odds, text counts, the CLI."""
 
 import argparse

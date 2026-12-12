@@ -1,3 +1,4 @@
+# Responsible: Denis Hoti
 """Tests for the text features (pvb/features.py) and the word lists (pvb/sentiment.py).
 
 The examples are short texts written for the tests, so the answers can be worked out by hand.
