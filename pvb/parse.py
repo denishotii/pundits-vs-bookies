@@ -1,4 +1,4 @@
-# Responsible: Denis Hoti
+# Responsible: Leon Haack
 """Turn saved Sports Mole preview pages into one table, one row per preview.
 
 A preview page has a short intro, then sections under <h2> headings:

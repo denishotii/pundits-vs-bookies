@@ -157,12 +157,12 @@ pundits-vs-bookies/
 | --- | --- | --- |
 | Research question and related literature | proposal, slides part 1 | Leon Haack |
 | Finding and downloading the pages | `http.py`, `sportsmole.py` | Denis Hoti and Leon Haack |
-| Reading the saved pages | `parse.py` | Denis Hoti |
+| Reading the saved pages | `parse.py` | Leon Haack |
 | Odds and linking previews to games | `odds.py`, `matching.py` | Denis Hoti |
 | Text features and the three tests | `features.py`, `sentiment.py`, `analysis.py` | Denis Hoti |
 | Command line and settings | `__main__.py`, `config.py` | Denis Hoti |
 | Part 2: Kalshi price download | `kalshi.py`, from his repository [kalshi-sports-edge](https://github.com/BemanZayed/kalshi-sports-edge) | Beman Moqbel Maknoota |
-| Part 2: Kalshi prices per game and tests | `kalshi_prices.py`, `kalshi_analysis.py` | Denis Hoti |
+| Part 2: Kalshi prices per game and tests | `kalshi_prices.py`, `kalshi_analysis.py` | Beman Moqbel Maknoota |
 | Appendix: richer text models | `pvb/advanced/`, `audit_data.py`, `audit_ml.py`, `notebooks/` | Herman Dihtenko |
 
 Beman first built the Kalshi data collection in his own repository, [kalshi-sports-edge](https://github.com/BemanZayed/kalshi-sports-edge): it collects Kalshi's football and tennis markets, builds a research calendar and the historical price tables. `pvb/kalshi.py` brings its historical downloader into this package.

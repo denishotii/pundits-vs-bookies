@@ -3,13 +3,13 @@
 Who is responsible for which part (group 6, Odyssey):
 
     http.py, sportsmole.py           finding and downloading the pages   Denis Hoti and Leon Haack
-    parse.py                         reading the saved pages             Denis Hoti
+    parse.py                         reading the saved pages             Leon Haack
     odds.py, matching.py             odds and linking previews to games  Denis Hoti
     features.py, sentiment.py        text features                       Denis Hoti
     analysis.py                      the three tests                     Denis Hoti
     __main__.py, config.py           command line and settings           Denis Hoti
     kalshi.py                        Kalshi price download               Beman Moqbel Maknoota
-    kalshi_prices.py,                Kalshi prices per game and tests    Denis Hoti
+    kalshi_prices.py,                Kalshi prices per game and tests    Beman Moqbel Maknoota
     kalshi_analysis.py
     advanced/                        appendix: richer text models        Herman Dihtenko
 

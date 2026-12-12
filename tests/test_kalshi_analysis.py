@@ -1,4 +1,4 @@
-# Responsible: Denis Hoti
+# Responsible: Beman Moqbel Maknoota
 """The three Kalshi tests (pvb/kalshi_analysis.py), on made-up games where the right answer is known."""
 
 from pathlib import Path
